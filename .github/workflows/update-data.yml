@@ -5,7 +5,7 @@ name: Update data liga
 # jadi GitHub Pages tidak rebuild percuma saat tidak ada pertandingan.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: {}
 
 permissions:
