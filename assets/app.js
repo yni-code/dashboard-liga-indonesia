@@ -1,8 +1,12 @@
 "use strict";
-/* Dashboard Liga Indonesia — rotasi otomatis 12 detik per liga,
+/* Dashboard Liga Indonesia — slide 12 detik per grup klasemen
+   (Championship Grup A->B, Liga Nusantara Grup A->B->C),
    polling data.json tiap menit, tanpa klik. */
 
 const ROTATE_MS = 12000;
+// Liga multi-grup (Championship, Liga Nusantara) tiap slide grupnya
+// ditampilkan lebih lama supaya klasemen tiap grup sempat dibaca.
+const GROUP_ROTATE_MS = 20000;
 const POLL_MS = Math.max(1000, parseInt(new URLSearchParams(location.search).get("pollms") || "60000", 10) || 60000);
 const params = new URLSearchParams(location.search);
 
@@ -139,7 +143,9 @@ function standingsRow(league, row, total, leaderPoints, delay, twoCol) {
 function renderStandings(league, group) {
   const rows = group.standings;
   const leaderPoints = rows.length ? rows[0].points : 0;
-  $("standings-group").textContent = group.name || league.full_name;
+  $("standings-group").textContent = league.groups.length > 1
+    ? `${group.name} • ${league.groups.indexOf(group) + 1}/${league.groups.length}`
+    : (group.name || league.full_name);
   const box = $("standings");
   if (rows.length > 10) {
     const half = Math.ceil(rows.length / 2);
@@ -336,10 +342,15 @@ function render(animate) {
 /* ---------- Rotasi ---------- */
 function advance() {
   const league = currentLeague();
-  // Grup berikutnya untuk liga ini pada putaran selanjutnya.
-  state.groupIndex[league.key] =
-    ((state.groupIndex[league.key] || 0) + 1) % league.groups.length;
-  state.leagueIndex = (state.leagueIndex + 1) % state.data.leagues.length;
+  const groupIdx = (state.groupIndex[league.key] || 0) % league.groups.length;
+  if (groupIdx < league.groups.length - 1) {
+    // Masih ada grup lain di liga ini: slide ke grup berikutnya.
+    state.groupIndex[league.key] = groupIdx + 1;
+  } else {
+    // Grup terakhir selesai: reset ke Grup A, lanjut liga berikutnya.
+    state.groupIndex[league.key] = 0;
+    state.leagueIndex = (state.leagueIndex + 1) % state.data.leagues.length;
+  }
   state.startedAt = Date.now();
   render(true);
 }
@@ -347,8 +358,9 @@ function advance() {
 setInterval(() => {
   if (!state.data || params.get("static") === "1") return;
   const elapsed = Date.now() - state.startedAt;
-  $("progress").style.width = Math.min(100, (elapsed / ROTATE_MS) * 100) + "%";
-  if (elapsed >= ROTATE_MS) advance();
+  const duration = currentLeague().groups.length > 1 ? GROUP_ROTATE_MS : ROTATE_MS;
+  $("progress").style.width = Math.min(100, (elapsed / duration) * 100) + "%";
+  if (elapsed >= duration) advance();
 }, 100);
 
 /* ---------- Ambil & polling data.json ---------- */
