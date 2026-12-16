@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:14:54+07:00",
+ "generated_at": "2026-12-16T17:55:29+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -9,6 +9,7 @@
    "slug": "BRI_SUPER_LEAGUE_2026-27",
    "comp_id": 95,
    "accent": "#22c55e",
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/95.png",
    "current_week": 15,
    "groups": [
     {
@@ -16,6 +17,26 @@
      "standings": [
       {
        "pos": 1,
+       "club": "PERSIJA JAKARTA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
+       "played": 15,
+       "won": 10,
+       "drawn": 2,
+       "lost": 3,
+       "gf": 29,
+       "ga": 11,
+       "gd": 18,
+       "points": 32,
+       "form": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
        "club": "DEWA UNITED BANTEN FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
        "played": 14,
@@ -32,26 +53,6 @@
         "D",
         "W",
         "L"
-       ]
-      },
-      {
-       "pos": 2,
-       "club": "PERSIJA JAKARTA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
-       "played": 14,
-       "won": 9,
-       "drawn": 2,
-       "lost": 3,
-       "gf": 28,
-       "ga": 11,
-       "gd": 17,
-       "points": 29,
-       "form": [
-        "W",
-        "L",
-        "D",
-        "W",
-        "D"
        ]
       },
       {
@@ -98,20 +99,20 @@
        "pos": 5,
        "club": "MADURA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
-       "played": 14,
+       "played": 15,
        "won": 7,
        "drawn": 3,
-       "lost": 4,
+       "lost": 5,
        "gf": 21,
-       "ga": 15,
-       "gd": 6,
+       "ga": 16,
+       "gd": 5,
        "points": 24,
        "form": [
         "L",
+        "L",
         "W",
         "D",
-        "D",
-        "L"
+        "D"
        ]
       },
       {
@@ -505,10 +506,10 @@
      "away": "MADURA UNITED FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
      "venue": "Jakarta International Stadium",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
     },
     {
      "date": "2026-12-17",
@@ -778,8 +779,7 @@
      "photo": "https://assets.ileague.id/uploads/images/player/95/1819851379/PE23294530.jpg",
      "goals": 7
     }
-   ],
-   "logo": "https://assets.ileague.id/assets/img/competition-logo/95.png"
+   ]
   },
   {
    "key": "championship",
@@ -788,6 +788,7 @@
    "slug": "PEGADAIAN_CHAMPIONSHIP_2026-27",
    "comp_id": 96,
    "accent": "#38bdf8",
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/96.png",
    "current_week": 14,
    "groups": [
     {
@@ -1649,8 +1650,7 @@
      "photo": "https://assets.ileague.id/uploads/images/player/96/2/PE26154338.jpg",
      "goals": 11
     }
-   ],
-   "logo": "https://assets.ileague.id/assets/img/competition-logo/96.png"
+   ]
   },
   {
    "key": "nusantara",
@@ -1659,6 +1659,7 @@
    "slug": "LIGA_NUSANTARA_2026-27",
    "comp_id": 101,
    "accent": "#f59e0b",
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/101.png",
    "current_week": 9,
    "groups": [
     {
@@ -1706,6 +1707,26 @@
       },
       {
        "pos": 3,
+       "club": "PERSIKOTAS NUSANTARA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
+       "played": 7,
+       "won": 3,
+       "drawn": 2,
+       "lost": 2,
+       "gf": 14,
+       "ga": 9,
+       "gd": 5,
+       "points": 11,
+       "form": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+       ]
+      },
+      {
+       "pos": 4,
        "club": "PERSIKOTA KOTA TANGERANG",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/17.png",
        "played": 7,
@@ -1725,7 +1746,7 @@
        ]
       },
       {
-       "pos": 4,
+       "pos": 5,
        "club": "PESIK KUNINGAN",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png",
        "played": 7,
@@ -1745,42 +1766,22 @@
        ]
       },
       {
-       "pos": 5,
+       "pos": 6,
        "club": "BATAVIA FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517965.png",
-       "played": 7,
+       "played": 8,
        "won": 3,
        "drawn": 0,
-       "lost": 4,
+       "lost": 5,
        "gf": 17,
-       "ga": 9,
-       "gd": 8,
+       "ga": 11,
+       "gd": 6,
        "points": 9,
        "form": [
+        "L",
         "W",
         "L",
         "L",
-        "L",
-        "L"
-       ]
-      },
-      {
-       "pos": 6,
-       "club": "PERSIKOTAS NUSANTARA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
-       "played": 6,
-       "won": 2,
-       "drawn": 2,
-       "lost": 2,
-       "gf": 12,
-       "ga": 9,
-       "gd": 3,
-       "points": 8,
-       "form": [
-        "D",
-        "W",
-        "W",
-        "D",
         "L"
        ]
       },
@@ -1813,17 +1814,17 @@
        "pos": 1,
        "club": "GRESIK UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/69.png",
-       "played": 8,
-       "won": 4,
+       "played": 9,
+       "won": 5,
        "drawn": 4,
        "lost": 0,
-       "gf": 11,
-       "ga": 4,
-       "gd": 7,
-       "points": 16,
+       "gf": 14,
+       "ga": 5,
+       "gd": 9,
+       "points": 19,
        "form": [
-        "D",
         "W",
+        "D",
         "W",
         "W",
         "W"
@@ -1873,20 +1874,20 @@
        "pos": 4,
        "club": "PERSIBA BANTUL",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png",
-       "played": 8,
+       "played": 9,
        "won": 3,
        "drawn": 2,
-       "lost": 3,
-       "gf": 13,
-       "ga": 10,
-       "gd": 3,
+       "lost": 4,
+       "gf": 14,
+       "ga": 13,
+       "gd": 1,
        "points": 11,
        "form": [
+        "L",
         "W",
         "W",
         "L",
-        "W",
-        "L"
+        "W"
        ]
       },
       {
@@ -1911,42 +1912,42 @@
       },
       {
        "pos": 6,
-       "club": "PERSIBANGGA PURBALINGGA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
-       "played": 8,
+       "club": "PERSINGA NGAWI",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png",
+       "played": 9,
        "won": 2,
-       "drawn": 2,
+       "drawn": 3,
        "lost": 4,
        "gf": 9,
-       "ga": 13,
-       "gd": -4,
-       "points": 8,
+       "ga": 11,
+       "gd": -2,
+       "points": 9,
        "form": [
+        "W",
         "D",
         "L",
-        "W",
-        "L",
+        "D",
         "L"
        ]
       },
       {
        "pos": 7,
-       "club": "PERSINGA NGAWI",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png",
-       "played": 8,
-       "won": 1,
-       "drawn": 3,
-       "lost": 4,
-       "gf": 6,
-       "ga": 10,
-       "gd": -4,
-       "points": 6,
+       "club": "PERSIBANGGA PURBALINGGA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
+       "played": 9,
+       "won": 2,
+       "drawn": 2,
+       "lost": 5,
+       "gf": 10,
+       "ga": 16,
+       "gd": -6,
+       "points": 8,
        "form": [
-        "D",
         "L",
         "D",
         "L",
-        "W"
+        "W",
+        "L"
        ]
       },
       {
@@ -2285,15 +2286,28 @@
     {
      "date": "2026-12-16",
      "week": 9,
+     "home": "PERSIKOTAS NUSANTARA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
+     "away": "BATAVIA FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517965.png",
+     "venue": "Arcamanik",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 0
+    },
+    {
+     "date": "2026-12-16",
+     "week": 9,
      "home": "PERSIBANGGA PURBALINGGA",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
      "away": "GRESIK UNITED FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/69.png",
      "venue": "Stadion Goentoer Darjono",
-     "status": "scheduled",
-     "time": "15:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 3
     },
     {
      "date": "2026-12-16",
@@ -2303,23 +2317,10 @@
      "away": "PERSIBA BANTUL",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png",
      "venue": "Stadion Ketonggo Ngawi",
-     "status": "scheduled",
-     "time": "15:00",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2026-12-16",
-     "week": 9,
-     "home": "PERSIKOTAS NUSANTARA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
-     "away": "BATAVIA FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517965.png",
-     "venue": "Arcamanik",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 3,
+     "score_away": 1
     },
     {
      "date": "2026-12-17",
@@ -2603,7 +2604,7 @@
      "slug": "ahmad_farid_fauzi",
      "club": "PERSEKABPAS",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png",
-     "photo": null,
+     "photo": "https://assets.ileague.id/uploads/images/player/101/39/PE22187028.jpg",
      "goals": 5
     },
     {
@@ -2615,8 +2616,7 @@
      "photo": "https://assets.ileague.id/uploads/images/player/101/1819851408/PE1612983093.jpg",
      "goals": 5
     }
-   ],
-   "logo": "https://assets.ileague.id/assets/img/competition-logo/101.png"
+   ]
   },
   {
    "key": "women",
@@ -2625,6 +2625,7 @@
    "slug": "INDONESIA_WOMENS_LEAGUE_2026-27",
    "comp_id": 97,
    "accent": "#ec4899",
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/97.png",
    "current_week": 10,
    "groups": [
     {
@@ -2919,8 +2920,7 @@
      "photo": "https://assets.ileague.id/uploads/images/player/97/1819851430/PE26170930.jpg",
      "goals": 4
     }
-   ],
-   "logo": "https://assets.ileague.id/assets/img/competition-logo/97.png"
+   ]
   }
  ]
 }
