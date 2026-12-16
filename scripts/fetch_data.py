@@ -349,6 +349,7 @@ def build_league(cfg, existing_league):
 
     return {
         **cfg,
+        "logo": f"https://assets.ileague.id/assets/img/competition-logo/{cfg['comp_id']}.png",
         "current_week": week,
         "groups": groups,
         "matches": unique_matches,

@@ -778,7 +778,8 @@
      "photo": "https://assets.ileague.id/uploads/images/player/95/1819851379/PE23294530.jpg",
      "goals": 7
     }
-   ]
+   ],
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/95.png"
   },
   {
    "key": "championship",
@@ -1648,7 +1649,8 @@
      "photo": "https://assets.ileague.id/uploads/images/player/96/2/PE26154338.jpg",
      "goals": 11
     }
-   ]
+   ],
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/96.png"
   },
   {
    "key": "nusantara",
@@ -2613,7 +2615,8 @@
      "photo": "https://assets.ileague.id/uploads/images/player/101/1819851408/PE1612983093.jpg",
      "goals": 5
     }
-   ]
+   ],
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/101.png"
   },
   {
    "key": "women",
@@ -2916,7 +2919,8 @@
      "photo": "https://assets.ileague.id/uploads/images/player/97/1819851430/PE26170930.jpg",
      "goals": 4
     }
-   ]
+   ],
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/97.png"
   }
  ]
 }

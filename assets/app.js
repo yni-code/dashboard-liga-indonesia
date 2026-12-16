@@ -306,6 +306,11 @@ function render(animate) {
   const group = league.groups[groupIdx];
 
   $("league-name").textContent = league.name;
+  const logoEl = $("league-logo");
+  if (league.logo && logoEl.getAttribute("src") !== league.logo) {
+    logoEl.style.visibility = "visible";
+    logoEl.src = league.logo;
+  }
   $("league-subtitle").textContent =
     league.full_name + (group.name ? ` • ${group.name}` : "") +
     (league.current_week ? ` • Pekan ${league.current_week}` : "");
