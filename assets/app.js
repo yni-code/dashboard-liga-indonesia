@@ -4,9 +4,9 @@
    polling data.json tiap menit, tanpa klik. */
 
 const ROTATE_MS = 12000;
-// Liga multi-grup (Championship, Liga Nusantara) tiap slide grupnya
-// ditampilkan lebih lama supaya klasemen tiap grup sempat dibaca.
-const GROUP_ROTATE_MS = 20000;
+// Liga multi-grup (Championship, Liga Nusantara) total tampil 20 detik,
+// dibagi rata ke slide tiap grup di panel klasemen saja.
+const GROUP_TOTAL_MS = 20000;
 const POLL_MS = Math.max(1000, parseInt(new URLSearchParams(location.search).get("pollms") || "60000", 10) || 60000);
 const params = new URLSearchParams(location.search);
 
@@ -375,7 +375,8 @@ function advance() {
 setInterval(() => {
   if (!state.data || params.get("static") === "1") return;
   const elapsed = Date.now() - state.startedAt;
-  const duration = currentLeague().groups.length > 1 ? GROUP_ROTATE_MS : ROTATE_MS;
+  const groups = currentLeague().groups.length;
+  const duration = groups > 1 ? GROUP_TOTAL_MS / groups : ROTATE_MS;
   $("progress").style.width = Math.min(100, (elapsed / duration) * 100) + "%";
   if (elapsed >= duration) advance();
 }, 100);
