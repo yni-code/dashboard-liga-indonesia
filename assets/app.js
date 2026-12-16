@@ -1,0 +1,383 @@
+"use strict";
+/* Dashboard Liga Indonesia — rotasi otomatis 12 detik per liga,
+   polling data.json tiap menit, tanpa klik. */
+
+const ROTATE_MS = 12000;
+const POLL_MS = Math.max(1000, parseInt(new URLSearchParams(location.search).get("pollms") || "60000", 10) || 60000);
+const params = new URLSearchParams(location.search);
+
+const state = {
+  data: null,
+  leagueIndex: Math.max(0, parseInt(params.get("league") || "0", 10) || 0),
+  groupIndex: {}, // key liga -> grup berikutnya yang ditampilkan
+  startedAt: Date.now(),
+  fetchFailed: false,
+};
+if (params.get("group")) {
+  state.forcedGroup = parseInt(params.get("group"), 10) || 0;
+}
+
+const $ = (id) => document.getElementById(id);
+/* Gambar ileague.id kadang gagal sesaat: coba sekali lagi sebelum fallback. */
+window.__imgRetry = function (el, fallback) {
+  if (!el.dataset.retried) {
+    el.dataset.retried = "1";
+    const src = el.src.split("?")[0];
+    setTimeout(() => { el.src = src + "?r=" + Date.now(); }, 800);
+  } else if (fallback) {
+    el.onerror = null;
+    el.src = fallback;
+    el.classList.add("crest");
+  } else {
+    el.style.visibility = "hidden";
+  }
+};
+
+const esc = (s) =>
+  String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+  }[c]));
+const longClass = (name, limit) => (String(name || "").length > limit ? " long" : "");
+
+/* ---------- Skala 16:9 ke ukuran TV apa pun ---------- */
+function fitStage() {
+  const scale = Math.min(innerWidth / 1920, innerHeight / 1080);
+  $("stage").style.transform = `translate(-50%, -50%) scale(${scale})`;
+}
+addEventListener("resize", fitStage);
+fitStage();
+
+/* ---------- Jam WIB ---------- */
+const clockFmt = new Intl.DateTimeFormat("id-ID", {
+  timeZone: "Asia/Jakarta", hour: "2-digit", minute: "2-digit",
+  second: "2-digit", hour12: false,
+});
+const dateFmt = new Intl.DateTimeFormat("id-ID", {
+  timeZone: "Asia/Jakarta", weekday: "long", day: "numeric",
+  month: "long", year: "numeric",
+});
+function todayWIB() {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Jakarta", year: "numeric", month: "2-digit", day: "2-digit",
+  }).format(new Date());
+  return parts; // YYYY-MM-DD
+}
+function tickClock() {
+  const now = new Date();
+  $("clock").textContent = clockFmt.format(now).replace(/\./g, ":") + " WIB";
+  $("date-line").textContent = dateFmt.format(now);
+}
+setInterval(tickClock, 1000);
+tickClock();
+
+/* ---------- Zona klasemen per liga ---------- */
+function zoneClass(leagueKey, pos, total) {
+  switch (leagueKey) {
+    case "super":
+      if (pos >= total - 2) return "zone-down"; // 3 terbawah degradasi
+      return "";
+    case "championship":
+      if (pos === 1) return "zone-up"; // final + promosi
+      if (pos === 2) return "zone-playoff"; // playoff promosi
+      if (pos === total) return "zone-down"; // degradasi
+      if (pos === total - 1) return "zone-down-soft"; // playoff degradasi
+      return "";
+    case "nusantara":
+      if (pos <= 2) return "zone-up"; // babak 8 besar
+      if (pos === 3) return "zone-maybe"; // peluang peringkat 3 terbaik
+      return "";
+    case "women":
+      if (pos <= 4) return "zone-up"; // semifinal
+      return "";
+    default:
+      return "";
+  }
+}
+const ZONE_LEGENDS = {
+  super: [["#22c55e", "Pemuncak"], ["#ef4444", "Zona degradasi"]],
+  championship: [
+    ["#22c55e", "Final & promosi"], ["#38bdf8", "Playoff promosi"],
+    ["rgba(239,68,68,.45)", "Playoff degradasi"], ["#ef4444", "Degradasi"],
+  ],
+  nusantara: [["#22c55e", "Babak 8 besar"], ["#f59e0b", "Peluang 3 terbaik"]],
+  women: [["#22c55e", "Zona semifinal"]],
+};
+
+/* ---------- Render ---------- */
+function formDots(form) {
+  return `<span class="st-form">${(form || [])
+    .slice(-5)
+    .map((f) => `<span class="form-dot form-${f}">${f}</span>`)
+    .join("")}</span>`;
+}
+
+function standingsRow(league, row, total, leaderPoints, delay, twoCol) {
+  const zone = zoneClass(league.key, row.pos, total);
+  const barPct = leaderPoints > 0
+    ? Math.max(0, Math.min(100, (row.points / leaderPoints) * 100))
+    : 0;
+  const deduct = row.deduction
+    ? ` <span class="deduct">(${row.deduction})</span>` : "";
+  const cols = twoCol
+    ? "32px 40px 1fr 42px 112px 56px"
+    : "48px 56px 1fr 54px 64px 150px 78px";
+  return `
+  <div class="st-row ${zone} ${row.pos === 1 ? "leader" : ""}"
+       style="flex:1;grid-template-columns:${cols};animation-delay:${delay}ms">
+    <span class="st-pos">${row.pos}</span>
+    <img class="st-logo" src="${esc(row.logo)}" alt="" loading="eager"
+         onerror="__imgRetry(this)">
+    <span class="st-club${longClass(row.club, twoCol ? 21 : 30)}">${esc(row.club)}${deduct}</span>
+    ${twoCol ? "" : `<span class="st-num" title="Main">${row.played}</span>`}
+    <span class="st-num" title="Selisih gol">${row.gd > 0 ? "+" : ""}${row.gd}</span>
+    ${formDots(row.form)}
+    <span class="st-points">${row.points}</span>
+    <span class="points-bar" style="width:${barPct}%"></span>
+  </div>`;
+}
+
+function renderStandings(league, group) {
+  const rows = group.standings;
+  const leaderPoints = rows.length ? rows[0].points : 0;
+  $("standings-group").textContent = group.name || league.full_name;
+  const box = $("standings");
+  if (rows.length > 10) {
+    const half = Math.ceil(rows.length / 2);
+    const col = (slice, offset) =>
+      `<div style="display:flex;flex-direction:column;height:100%">` +
+      slice.map((row, i) =>
+        `<div style="flex:1;display:flex;flex-direction:column;justify-content:stretch">
+           ${standingsRow(league, row, rows.length, leaderPoints,
+             (offset + i) * 45, true)}
+         </div>`).join("") +
+      `</div>`;
+    box.innerHTML =
+      `<div class="standings-cols">${col(rows.slice(0, half), 0)}` +
+      `${col(rows.slice(half), half)}</div>`;
+  } else {
+    box.innerHTML =
+      `<div class="standings-single">` +
+      rows.map((row, i) =>
+        `<div style="flex:1;display:flex;flex-direction:column">
+           ${standingsRow(league, row, rows.length, leaderPoints, i * 45, false)}
+         </div>`).join("") +
+      `</div>`;
+  }
+  $("zone-legend").innerHTML = (ZONE_LEGENDS[league.key] || [])
+    .map(([color, label]) =>
+      `<span><i style="background:${color}"></i>${esc(label)}</span>`)
+    .join("");
+}
+
+function matchCentre(match) {
+  if (match.status === "finished") {
+    return `<span class="match-centre">${match.score_home} - ${match.score_away}</span>`;
+  }
+  if (match.status === "live") {
+    return `<span class="match-centre live">${match.score_home} - ${match.score_away}</span>`;
+  }
+  return `<span class="match-centre time">${esc(match.time || "—")}</span>`;
+}
+
+function renderMatches(league) {
+  const today = todayWIB();
+  const todays = league.matches.filter((m) => m.date === today);
+  let shown, title, dateLabel;
+  if (todays.length) {
+    shown = todays;
+    title = "Hasil Hari Ini";
+    dateLabel = dateFmt.format(new Date());
+  } else {
+    const upcoming = league.matches.filter((m) => m.date > today);
+    const nextDate = upcoming.length ? upcoming[0].date : null;
+    shown = nextDate ? upcoming.filter((m) => m.date === nextDate) : [];
+    title = "Jadwal Terdekat";
+    dateLabel = nextDate
+      ? new Intl.DateTimeFormat("id-ID", {
+          weekday: "long", day: "numeric", month: "long", year: "numeric",
+          timeZone: "UTC",
+        }).format(new Date(nextDate + "T00:00:00Z"))
+      : "";
+  }
+  $("matches-title").textContent = title;
+  $("matches-date").textContent = dateLabel;
+  const box = $("matches");
+  if (!shown.length) {
+    box.innerHTML = `<div class="match-empty">Belum ada jadwal terdekat</div>`;
+    return;
+  }
+  box.innerHTML = shown.slice(0, 6).map((m, i) => `
+    <div class="match-row" style="animation-delay:${i * 60}ms">
+      <span class="match-team home${longClass(m.home, 18)}">${esc(m.home)}</span>
+      <img class="match-logo" src="${esc(m.home_logo)}" alt=""
+           onerror="__imgRetry(this)">
+      ${matchCentre(m)}
+      <img class="match-logo" src="${esc(m.away_logo)}" alt=""
+           onerror="__imgRetry(this)">
+      <span class="match-team${longClass(m.away, 18)}">${esc(m.away)}</span>
+    </div>${shown.length <= 2 && m.venue
+      ? `<div class="match-venue">${esc(m.venue)}</div>` : ""}`).join("");
+}
+
+function renderScorers(league) {
+  const [first, ...rest] = league.top_scorers;
+  if (!first) { $("scorers").innerHTML = ""; return; }
+  const heroImg = first.photo
+    ? `<img class="photo" src="${esc(first.photo)}" alt="${esc(first.name)}"
+            onerror="if(this.dataset.retried){this.classList.add('crest-fallback');this.classList.remove('photo')}__imgRetry(this,'${esc(first.club_logo)}')">`
+    : `<img class="crest-fallback" src="${esc(first.club_logo)}" alt="">`;
+  const rows = rest.slice(0, 4).map((s, i) => {
+    const img = s.photo
+      ? `<img class="scorer-photo" src="${esc(s.photo)}" alt="${esc(s.name)}"
+              onerror="__imgRetry(this,'${esc(s.club_logo)}')">`
+      : `<img class="scorer-photo crest" src="${esc(s.club_logo)}" alt="">`;
+    return `
+    <div class="scorer-row" style="animation-delay:${120 + i * 70}ms">
+      <span class="scorer-pos">${s.pos}</span>
+      ${img}
+      <span>
+        <span class="scorer-name${longClass(s.name, 17)}">${esc(s.name)}</span>
+        <div class="scorer-club">${esc(s.club || "")}</div>
+      </span>
+      <span class="scorer-goals">${s.goals}</span>
+    </div>`;
+  }).join("");
+  $("scorers").innerHTML = `
+    <div class="scorer-hero">
+      ${heroImg}
+      <div class="hero-info">
+        <span class="hero-rank">#1 TOP SKOR</span>
+        <div class="hero-name${longClass(first.name, 9)}">${esc(first.name)}</div>
+        <div class="hero-club">${esc(first.club || "")}</div>
+        <div class="hero-goals">${first.goals} gol</div>
+      </div>
+    </div>
+    <div class="scorer-list">${rows}</div>`;
+}
+
+function renderTicker(data) {
+  const today = todayWIB();
+  const items = [];
+  for (const league of data.leagues) {
+    const todays = league.matches.filter((m) => m.date === today);
+    const upcoming = league.matches.filter((m) => m.date > today);
+    const nextDate = upcoming.length ? upcoming[0].date : null;
+    const shown = todays.length
+      ? todays
+      : (nextDate ? upcoming.filter((m) => m.date === nextDate) : []);
+    for (const m of shown.slice(0, 6)) {
+      const centre = m.status === "scheduled"
+        ? (m.time || "")
+        : `${m.score_home}-${m.score_away}`;
+      items.push(
+        `<span class="tick-league">${esc(league.name.toUpperCase())}</span> ` +
+        `${esc(m.home)} <b>${esc(centre)}</b> ${esc(m.away)}`);
+    }
+  }
+  const line = items.join('<span class="tick-sep">•</span>');
+  $("ticker").innerHTML =
+    `<span>${line}</span><span class="tick-sep">•</span><span>${line}</span>`;
+}
+
+function renderDataLine() {
+  const el = $("data-line");
+  if (!state.data) return;
+  const when = new Date(state.data.generated_at);
+  const label = new Intl.DateTimeFormat("id-ID", {
+    timeZone: "Asia/Jakarta", day: "numeric", month: "short",
+    hour: "2-digit", minute: "2-digit", hour12: false,
+  }).format(when).replace(/\./g, ":");
+  el.textContent = state.fetchFailed
+    ? `data per ${label} WIB • menunggu koneksi`
+    : `data per ${label} WIB • ileague.id`;
+  el.classList.toggle("stale", state.fetchFailed);
+}
+
+function currentLeague() {
+  return state.data.leagues[state.leagueIndex % state.data.leagues.length];
+}
+
+function render(animate) {
+  if (!state.data) return;
+  const league = currentLeague();
+  const groupIdx = state.forcedGroup != null
+    ? state.forcedGroup % league.groups.length
+    : (state.groupIndex[league.key] || 0) % league.groups.length;
+  const group = league.groups[groupIdx];
+
+  $("league-name").textContent = league.name;
+  $("league-subtitle").textContent =
+    league.full_name + (group.name ? ` • ${group.name}` : "") +
+    (league.current_week ? ` • Pekan ${league.current_week}` : "");
+  $("league-accent").style.background = league.accent;
+  $("progress").style.background = league.accent;
+  $("league-segments").innerHTML = state.data.leagues.map((l, i) =>
+    `<span class="segment ${i === state.leagueIndex ? "active" : ""}">${esc(l.name)}</span>`
+  ).join("");
+
+  renderStandings(league, group);
+  renderMatches(league);
+  renderScorers(league);
+  renderDataLine();
+
+  if (animate) {
+    const content = $("content");
+    content.classList.remove("switching");
+    void content.offsetWidth; // restart animasi
+    content.classList.add("switching");
+  }
+}
+
+/* ---------- Rotasi ---------- */
+function advance() {
+  const league = currentLeague();
+  // Grup berikutnya untuk liga ini pada putaran selanjutnya.
+  state.groupIndex[league.key] =
+    ((state.groupIndex[league.key] || 0) + 1) % league.groups.length;
+  state.leagueIndex = (state.leagueIndex + 1) % state.data.leagues.length;
+  state.startedAt = Date.now();
+  render(true);
+}
+
+setInterval(() => {
+  if (!state.data || params.get("static") === "1") return;
+  const elapsed = Date.now() - state.startedAt;
+  $("progress").style.width = Math.min(100, (elapsed / ROTATE_MS) * 100) + "%";
+  if (elapsed >= ROTATE_MS) advance();
+}, 100);
+
+/* ---------- Ambil & polling data.json ---------- */
+async function loadData(isPoll) {
+  try {
+    const resp = await fetch(`data.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    const fresh = await resp.json();
+    const changed = !state.data ||
+      fresh.generated_at !== state.data.generated_at;
+    state.fetchFailed = false;
+    if (changed) {
+      const first = !state.data;
+      state.data = fresh;
+      renderTicker(fresh);
+      render(!first);
+      if (first) {
+        state.startedAt = Date.now();
+        $("loading").classList.add("hidden");
+      }
+    } else if (isPoll) {
+      renderDataLine();
+    }
+  } catch (err) {
+    state.fetchFailed = true;
+    if (state.data) {
+      renderDataLine(); // tetap tampilkan data terakhir yang bagus
+    } else {
+      $("loading").textContent = "Menunggu data… periksa koneksi internet TV";
+    }
+  }
+}
+
+loadData(false);
+if (params.get("poll") !== "0") {
+  setInterval(() => loadData(true), POLL_MS);
+}

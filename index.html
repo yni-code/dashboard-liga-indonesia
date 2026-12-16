@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Liga Indonesia</title>
+<meta name="description" content="Dashboard TV informasi Super League, Championship, Liga Nusantara, dan Women's League.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2746%27 fill=%27%2322c55e%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <header id="header">
+      <div class="league-title">
+        <div id="league-accent"></div>
+        <div>
+          <h1 id="league-name">Memuat…</h1>
+          <div id="league-subtitle">Dashboard Liga Indonesia</div>
+        </div>
+      </div>
+      <nav id="league-segments" aria-hidden="true"></nav>
+      <div class="clock-box">
+        <div id="clock">--:--:--</div>
+        <div id="date-line">—</div>
+        <div id="data-line">data per —</div>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="panel" id="standings-panel">
+        <div class="panel-head">
+          <h2>Klasemen</h2>
+          <span id="standings-group"></span>
+        </div>
+        <div id="standings"></div>
+        <div id="zone-legend"></div>
+      </section>
+
+      <div id="side-column">
+        <section class="panel" id="matches-panel">
+          <div class="panel-head">
+            <h2 id="matches-title">Jadwal Terdekat</h2>
+            <span id="matches-date"></span>
+          </div>
+          <div id="matches"></div>
+        </section>
+
+        <section class="panel" id="scorers-panel">
+          <div class="panel-head">
+            <h2>Top Skor</h2>
+            <span>gol</span>
+          </div>
+          <div id="scorers"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer id="ticker-bar">
+      <div id="ticker-label">LIGA&nbsp;INDONESIA</div>
+      <div id="ticker-window"><div id="ticker"></div></div>
+    </footer>
+    <div id="progress-track"><div id="progress"></div></div>
+    <div id="loading">Memuat data liga…</div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
