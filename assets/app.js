@@ -339,20 +339,37 @@ function render(animate) {
   }
 }
 
+/* Slide grup di liga yang sama: hanya panel klasemen yang berganti,
+   header, jadwal, dan top skor tetap diam. */
+function renderGroupSlide() {
+  const league = currentLeague();
+  const groupIdx = (state.groupIndex[league.key] || 0) % league.groups.length;
+  const group = league.groups[groupIdx];
+  $("league-subtitle").textContent =
+    league.full_name + (group.name ? ` • ${group.name}` : "") +
+    (league.current_week ? ` • Pekan ${league.current_week}` : "");
+  renderStandings(league, group);
+  const panel = $("standings-panel");
+  panel.classList.remove("switching");
+  void panel.offsetWidth; // restart animasi
+  panel.classList.add("switching");
+}
+
 /* ---------- Rotasi ---------- */
 function advance() {
   const league = currentLeague();
   const groupIdx = (state.groupIndex[league.key] || 0) % league.groups.length;
+  state.startedAt = Date.now();
   if (groupIdx < league.groups.length - 1) {
-    // Masih ada grup lain di liga ini: slide ke grup berikutnya.
+    // Masih ada grup lain di liga ini: hanya klasemen yang slide.
     state.groupIndex[league.key] = groupIdx + 1;
+    renderGroupSlide();
   } else {
     // Grup terakhir selesai: reset ke Grup A, lanjut liga berikutnya.
     state.groupIndex[league.key] = 0;
     state.leagueIndex = (state.leagueIndex + 1) % state.data.leagues.length;
+    render(true);
   }
-  state.startedAt = Date.now();
-  render(true);
 }
 
 setInterval(() => {
