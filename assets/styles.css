@@ -105,6 +105,18 @@ html, body {
 .panel-head span { font-size: 20px; color: #93a7c4; font-weight: 600; }
 
 #side-column { display: grid; grid-template-rows: 322px 1fr; gap: 28px; min-height: 0; }
+#side-column.many-matches { grid-template-rows: 438px 1fr; }
+#side-column.many-matches .scorer-photo { width: 56px; height: 56px; }
+#side-column.many-matches .scorer-row { padding: 4px; }
+#side-column.many-matches .scorer-name { font-size: 23px; }
+#side-column.many-matches .scorer-goals { font-size: 30px; }
+#matches.compact { gap: 0; justify-content: flex-start; }
+#matches.compact .match-row { padding: 4px 6px; grid-template-columns: 1fr 34px 92px 34px 1fr; }
+#matches.compact .match-team { font-size: 18px; }
+#matches.compact .match-team.long { font-size: 16px; }
+#matches.compact .match-logo { width: 32px; height: 32px; }
+#matches.compact .match-centre { font-size: 21px; padding: 3px 0; }
+#matches.compact .match-centre.time { font-size: 19px; }
 
 /* Transisi ganti liga */
 #content.switching, #standings-panel.switching { animation: content-in .75s ease both; }
