@@ -244,7 +244,7 @@ function renderScorers(league) {
       <span class="scorer-pos">${s.pos}</span>
       ${img}
       <span>
-        <span class="scorer-name${longClass(s.name, 17)}">${esc(s.name)}</span>
+        <span class="scorer-name${s.name.length > 13 ? " xlong" : longClass(s.name, 10)}">${esc(s.name)}</span>
         <div class="scorer-club">${esc(s.club || "")}</div>
       </span>
       <span class="scorer-goals">${s.goals}</span>
