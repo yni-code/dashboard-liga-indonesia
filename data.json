@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:17:13+07:00",
+ "generated_at": "2026-12-17T17:36:21+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1669,14 +1669,14 @@
        "pos": 1,
        "club": "PEKANBARU FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517284.png",
-       "played": 7,
-       "won": 6,
+       "played": 8,
+       "won": 7,
        "drawn": 0,
        "lost": 1,
-       "gf": 16,
-       "ga": 3,
-       "gd": 13,
-       "points": 18,
+       "gf": 18,
+       "ga": 4,
+       "gd": 14,
+       "points": 21,
        "form": [
         "W",
         "L",
@@ -1707,6 +1707,26 @@
       },
       {
        "pos": 3,
+       "club": "PERSIKOTA KOTA TANGERANG",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/17.png",
+       "played": 8,
+       "won": 4,
+       "drawn": 1,
+       "lost": 3,
+       "gf": 13,
+       "ga": 6,
+       "gd": 7,
+       "points": 13,
+       "form": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 4,
        "club": "PERSIKOTAS NUSANTARA",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
        "played": 7,
@@ -1718,30 +1738,10 @@
        "gd": 5,
        "points": 11,
        "form": [
-        "W",
         "D",
         "W",
         "W",
-        "D"
-       ]
-      },
-      {
-       "pos": 4,
-       "club": "PERSIKOTA KOTA TANGERANG",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/17.png",
-       "played": 7,
-       "won": 3,
-       "drawn": 1,
-       "lost": 3,
-       "gf": 12,
-       "ga": 6,
-       "gd": 6,
-       "points": 10,
-       "form": [
-        "L",
         "D",
-        "W",
-        "W",
         "L"
        ]
       },
@@ -1749,13 +1749,13 @@
        "pos": 5,
        "club": "PESIK KUNINGAN",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png",
-       "played": 7,
+       "played": 8,
        "won": 3,
        "drawn": 1,
-       "lost": 3,
+       "lost": 4,
        "gf": 11,
-       "ga": 10,
-       "gd": 1,
+       "ga": 11,
+       "gd": 0,
        "points": 10,
        "form": [
         "L",
@@ -1789,13 +1789,13 @@
        "pos": 7,
        "club": "PERSITARA JAKARTA UTARA",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/13.png",
-       "played": 7,
+       "played": 8,
        "won": 0,
        "drawn": 0,
-       "lost": 7,
-       "gf": 3,
-       "ga": 42,
-       "gd": -39,
+       "lost": 8,
+       "gf": 4,
+       "ga": 44,
+       "gd": -40,
        "points": 0,
        "form": [
         "L",
@@ -2000,24 +2000,64 @@
        "pos": 2,
        "club": "PERSEKABPAS",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png",
-       "played": 8,
-       "won": 4,
+       "played": 9,
+       "won": 5,
        "drawn": 2,
        "lost": 2,
-       "gf": 12,
-       "ga": 10,
-       "gd": 2,
-       "points": 14,
+       "gf": 21,
+       "ga": 13,
+       "gd": 8,
+       "points": 17,
        "form": [
+        "W",
         "W",
         "D",
         "L",
-        "L",
-        "D"
+        "L"
        ]
       },
       {
        "pos": 3,
+       "club": "PASURUAN UNITED",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png",
+       "played": 9,
+       "won": 4,
+       "drawn": 1,
+       "lost": 4,
+       "gf": 15,
+       "ga": 13,
+       "gd": 2,
+       "points": 13,
+       "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 4,
+       "club": "PERSIPANI PANIAI",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408341.png",
+       "played": 9,
+       "won": 2,
+       "drawn": 5,
+       "lost": 2,
+       "gf": 12,
+       "ga": 13,
+       "gd": -1,
+       "points": 11,
+       "form": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "D"
+       ]
+      },
+      {
+       "pos": 5,
        "club": "DONGGALA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
        "played": 8,
@@ -2037,62 +2077,22 @@
        ]
       },
       {
-       "pos": 4,
+       "pos": 6,
        "club": "PERSIKUTIM PATRIOT UNITED",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408207.png",
-       "played": 8,
+       "played": 9,
        "won": 2,
        "drawn": 4,
-       "lost": 2,
-       "gf": 12,
-       "ga": 10,
-       "gd": 2,
-       "points": 10,
-       "form": [
-        "L",
-        "D",
-        "W",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "pos": 5,
-       "club": "PASURUAN UNITED",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png",
-       "played": 8,
-       "won": 3,
-       "drawn": 1,
-       "lost": 4,
+       "lost": 3,
        "gf": 13,
        "ga": 12,
        "gd": 1,
        "points": 10,
        "form": [
-        "W",
         "L",
         "L",
-        "W",
-        "D"
-       ]
-      },
-      {
-       "pos": 6,
-       "club": "PERSIPANI PANIAI",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408341.png",
-       "played": 8,
-       "won": 2,
-       "drawn": 4,
-       "lost": 2,
-       "gf": 12,
-       "ga": 13,
-       "gd": -1,
-       "points": 10,
-       "form": [
-        "L",
-        "W",
-        "W",
         "D",
+        "W",
         "D"
        ]
       },
@@ -2100,19 +2100,19 @@
        "pos": 7,
        "club": "PERSINAB FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png",
-       "played": 8,
+       "played": 9,
        "won": 1,
-       "drawn": 4,
+       "drawn": 5,
        "lost": 3,
        "gf": 8,
        "ga": 15,
        "gd": -7,
-       "points": 7,
+       "points": 8,
        "form": [
+        "D",
         "L",
         "W",
         "L",
-        "D",
         "D"
        ]
       },
@@ -2120,20 +2120,20 @@
        "pos": 8,
        "club": "PS. NGADA",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png",
-       "played": 8,
+       "played": 9,
        "won": 0,
        "drawn": 5,
-       "lost": 3,
-       "gf": 10,
-       "ga": 16,
-       "gd": -6,
+       "lost": 4,
+       "gf": 13,
+       "ga": 25,
+       "gd": -12,
        "points": 5,
        "form": [
         "L",
+        "L",
         "D",
         "L",
-        "L",
-        "D"
+        "L"
        ]
       }
      ]
@@ -2330,10 +2330,10 @@
      "away": "PERSITARA JAKARTA UTARA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/13.png",
      "venue": "Mini Gelora Hang Tuah",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 1
     },
     {
      "date": "2026-12-17",
@@ -2343,10 +2343,49 @@
      "away": "PERSIKOTA KOTA TANGERANG",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/17.png",
      "venue": "Kebogiro",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 1
+    },
+    {
+     "date": "2026-12-17",
+     "week": 9,
+     "home": "PASURUAN UNITED",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png",
+     "away": "PERSIKUTIM PATRIOT UNITED",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408207.png",
+     "venue": "UNS",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 1
+    },
+    {
+     "date": "2026-12-17",
+     "week": 9,
+     "home": "PERSINAB FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png",
+     "away": "PERSIPANI PANIAI",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408341.png",
+     "venue": "Brawijaya",
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 0
+    },
+    {
+     "date": "2026-12-17",
+     "week": 9,
+     "home": "PS. NGADA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png",
+     "away": "PERSEKABPAS",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png",
+     "venue": "Gelora Joko Samudro",
+     "status": "finished",
+     "time": null,
+     "score_home": 3,
+     "score_away": 9
     },
     {
      "date": "2026-12-17",
@@ -2369,45 +2408,6 @@
      "away": "PUTRA SANG FAJAR FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png",
      "venue": "Letjen H. Soedirman",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PASURUAN UNITED",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png",
-     "away": "PERSIKUTIM PATRIOT UNITED",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408207.png",
-     "venue": "UNS",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PERSINAB FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png",
-     "away": "PERSIPANI PANIAI",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408341.png",
-     "venue": "Brawijaya",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PS. NGADA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png",
-     "away": "PERSEKABPAS",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png",
-     "venue": "Gelora Joko Samudro",
      "status": "scheduled",
      "time": "15:30",
      "score_home": null,
@@ -2591,6 +2591,15 @@
     },
     {
      "pos": 3,
+     "name": "AM.ICHSAN",
+     "slug": "ali_muhamad_ichsan",
+     "club": "PEKANBARU FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517284.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/101/2517284/PE25183474.jpg",
+     "goals": 6
+    },
+    {
+     "pos": 4,
      "name": "JOHAN YOGA",
      "slug": "johan_yoga_utama",
      "club": "PUTRA SANG FAJAR FC",
@@ -2599,21 +2608,12 @@
      "goals": 6
     },
     {
-     "pos": 4,
+     "pos": 5,
      "name": "FARID. F",
      "slug": "ahmad_farid_fauzi",
      "club": "PERSEKABPAS",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png",
      "photo": "https://assets.ileague.id/uploads/images/player/101/39/PE22187028.jpg",
-     "goals": 5
-    },
-    {
-     "pos": 5,
-     "name": "IMAM WITOYO",
-     "slug": "imam_witoyo",
-     "club": "PERSEKAT",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851408.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/101/1819851408/PE1612983093.jpg",
      "goals": 5
     }
    ]
