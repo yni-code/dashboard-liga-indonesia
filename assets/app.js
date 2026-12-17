@@ -191,7 +191,8 @@ function renderMatches(league) {
   let shown, title, dateLabel;
   if (todays.length) {
     shown = todays;
-    title = "Hasil Hari Ini";
+    title = todays.some((m) => m.status !== "scheduled")
+      ? "Hasil Hari Ini" : "Jadwal Hari Ini";
     dateLabel = dateFmt.format(new Date());
   } else {
     const upcoming = league.matches.filter((m) => m.date > today);
