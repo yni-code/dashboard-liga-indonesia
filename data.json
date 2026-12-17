@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:01:32+07:00",
+ "generated_at": "2026-12-17T20:59:45+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1980,20 +1980,20 @@
        "pos": 1,
        "club": "PERSEDEN DENPASAR",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/246.png",
-       "played": 8,
-       "won": 5,
+       "played": 9,
+       "won": 6,
        "drawn": 2,
        "lost": 1,
-       "gf": 10,
+       "gf": 11,
        "ga": 4,
-       "gd": 6,
-       "points": 17,
+       "gd": 7,
+       "points": 20,
        "form": [
+        "W",
         "W",
         "L",
         "W",
-        "W",
-        "D"
+        "W"
        ]
       },
       {
@@ -2060,19 +2060,19 @@
        "pos": 5,
        "club": "DONGGALA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
-       "played": 8,
+       "played": 9,
        "won": 2,
        "drawn": 4,
-       "lost": 2,
+       "lost": 3,
        "gf": 20,
-       "ga": 17,
-       "gd": 3,
+       "ga": 18,
+       "gd": 2,
        "points": 10,
        "form": [
+        "L",
         "W",
         "D",
         "W",
-        "D",
         "D"
        ]
       },
@@ -2421,10 +2421,10 @@
      "away": "DONGGALA UNITED FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
      "venue": "I Gusti Ngurah Rai",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
     },
     {
      "date": "2026-12-20",
