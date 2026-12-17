@@ -418,3 +418,16 @@ loadData(false);
 if (params.get("poll") !== "0") {
   setInterval(() => loadData(true), POLL_MS);
 }
+
+/* Musik latar: coba putar otomatis, ulangi tiap ada interaksi
+   (browser memblokir suara sebelum user berinteraksi). */
+(function initBgm() {
+  const bgm = document.getElementById("bgm");
+  if (!bgm) return;
+  bgm.volume = 0.35;
+  const tryPlay = () => { if (bgm.paused) bgm.play().catch(() => {}); };
+  tryPlay();
+  ["pointerdown", "keydown", "touchstart"].forEach((ev) =>
+    window.addEventListener(ev, tryPlay));
+  setInterval(tryPlay, 15000);
+})();
