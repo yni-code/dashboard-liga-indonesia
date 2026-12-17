@@ -274,7 +274,7 @@ html, body {
 .scorer-photo.crest { object-fit: contain; padding: 9px; }
 .scorer-name { display: block; font-size: 25px; font-weight: 800; white-space: nowrap;
   overflow: hidden; text-overflow: ellipsis; }
-.scorer-name.long { font-size: 21px; }
+.scorer-name.long { font-size: 19px; letter-spacing: -.3px; }
 .scorer-name.xlong { font-size: 18px; }
 .scorer-club { font-size: 14px; color: #93a7c4; margin-top: 2px;
   line-height: 1.15; white-space: nowrap; overflow: hidden;
