@@ -328,3 +328,12 @@ html, body {
 .match-venue {
   text-align: center; font-size: 17px; color: #647b9c; margin-top: -2px;
 }
+
+#bgm-hint {
+  position: fixed; right: 28px; bottom: 72px; z-index: 50;
+  background: rgba(13, 22, 38, .92); color: #c3d2e8;
+  border: 1px solid rgba(148, 184, 255, .35); border-radius: 999px;
+  padding: 10px 20px; font-size: 19px; font-weight: 700;
+  animation: row-in .6s ease both;
+}
+#bgm-hint.hidden { display: none; }

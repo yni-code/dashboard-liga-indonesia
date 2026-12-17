@@ -424,7 +424,9 @@ if (params.get("poll") !== "0") {
 (function initBgm() {
   const bgm = document.getElementById("bgm");
   if (!bgm) return;
-  bgm.volume = 0.35;
+  bgm.volume = 0.5;
+  const hint = document.getElementById("bgm-hint");
+  bgm.addEventListener("playing", () => hint && hint.classList.add("hidden"));
   const tryPlay = () => { if (bgm.paused) bgm.play().catch(() => {}); };
   tryPlay();
   ["pointerdown", "keydown", "touchstart"].forEach((ev) =>
