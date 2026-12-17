@@ -2,7 +2,7 @@ name: Update data liga
 
 # Jadwal GitHub sering tidak firing untuk repo ini, jadi satu run
 # dibuat hidup ~5 jam 50 menit dan menarik data ileague.id tiap
-# 15 menit di dalam loop. data.json hanya di-commit bila berubah.
+# 10 menit di dalam loop. data.json hanya di-commit bila berubah.
 # Di akhir loop, run menyalakan run berikutnya sendiri (self-restart)
 # supaya rantainya tidak bergantung pada jadwal GitHub.
 on:
@@ -31,11 +31,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Loop update data tiap 15 menit
+      - name: Loop update data tiap 10 menit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for i in $(seq 1 23); do
+          for i in $(seq 1 35); do
             echo "=== Iterasi $i $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M:%S') WIB ==="
             git pull --rebase origin main || true
             python3 scripts/fetch_data.py || echo "fetch gagal, coba lagi iterasi berikutnya"
@@ -46,7 +46,7 @@ jobs:
               git commit -m "Update data liga $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M') WIB"
               git push || echo "push gagal, coba lagi iterasi berikutnya"
             fi
-            if [ "$i" -lt 23 ]; then sleep 900; fi
+            if [ "$i" -lt 35 ]; then sleep 600; fi
           done
 
       - name: Nyalakan loop berikutnya (self-restart)
