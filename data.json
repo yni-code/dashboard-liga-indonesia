@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:31:21+07:00",
+ "generated_at": "2026-12-18T17:42:07+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -139,19 +139,19 @@
        "pos": 7,
        "club": "JAVA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
-       "played": 14,
+       "played": 15,
        "won": 6,
        "drawn": 5,
-       "lost": 3,
-       "gf": 21,
-       "ga": 15,
-       "gd": 6,
+       "lost": 4,
+       "gf": 22,
+       "ga": 17,
+       "gd": 5,
        "points": 21,
        "form": [
         "L",
+        "L",
         "W",
         "W",
-        "D",
         "D"
        ],
        "deduction": -2
@@ -198,6 +198,26 @@
       },
       {
        "pos": 10,
+       "club": "PERSIK KEDIRI",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
+       "played": 15,
+       "won": 6,
+       "drawn": 2,
+       "lost": 7,
+       "gf": 24,
+       "ga": 25,
+       "gd": -1,
+       "points": 20,
+       "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 11,
        "club": "AREMA FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
        "played": 14,
@@ -217,7 +237,7 @@
        ]
       },
       {
-       "pos": 11,
+       "pos": 12,
        "club": "PSM MAKASSAR",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
        "played": 15,
@@ -234,26 +254,6 @@
         "W",
         "D",
         "L"
-       ]
-      },
-      {
-       "pos": 12,
-       "club": "PERSIK KEDIRI",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
-       "played": 14,
-       "won": 5,
-       "drawn": 2,
-       "lost": 7,
-       "gf": 22,
-       "ga": 24,
-       "gd": -2,
-       "points": 17,
-       "form": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "D"
        ]
       },
       {
@@ -540,6 +540,19 @@
     {
      "date": "2026-12-18",
      "week": 15,
+     "home": "PERSIK KEDIRI",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
+     "away": "JAVA UNITED FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
+     "venue": "Brawijaya",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 1
+    },
+    {
+     "date": "2026-12-18",
+     "week": 15,
      "home": "PSS SLEMAN",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/23.png",
      "away": "PERSIJAP JEPARA",
@@ -549,19 +562,6 @@
      "time": null,
      "score_home": 2,
      "score_away": 1
-    },
-    {
-     "date": "2026-12-18",
-     "week": 15,
-     "home": "PERSIK KEDIRI",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
-     "away": "JAVA UNITED FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
-     "venue": "Brawijaya",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
     },
     {
      "date": "2026-12-18",
@@ -1059,6 +1059,26 @@
       },
       {
        "pos": 2,
+       "club": "RANS Nusantara FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
+       "played": 14,
+       "won": 7,
+       "drawn": 4,
+       "lost": 3,
+       "gf": 30,
+       "ga": 23,
+       "gd": 7,
+       "points": 25,
+       "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 3,
        "club": "PS BARITO PUTERA",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/133.png",
        "played": 13,
@@ -1078,7 +1098,7 @@
        ]
       },
       {
-       "pos": 3,
+       "pos": 4,
        "club": "PERSELA LAMONGAN",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
        "played": 13,
@@ -1097,26 +1117,6 @@
         "L"
        ],
        "deduction": -1
-      },
-      {
-       "pos": 4,
-       "club": "RANS Nusantara FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
-       "played": 13,
-       "won": 6,
-       "drawn": 4,
-       "lost": 3,
-       "gf": 27,
-       "ga": 22,
-       "gd": 5,
-       "points": 22,
-       "form": [
-        "L",
-        "W",
-        "L",
-        "W",
-        "D"
-       ]
       },
       {
        "pos": 5,
@@ -1183,20 +1183,20 @@
        "pos": 8,
        "club": "PERSIS SOLO",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/67.png",
-       "played": 13,
+       "played": 14,
        "won": 2,
        "drawn": 7,
-       "lost": 4,
-       "gf": 21,
-       "ga": 19,
-       "gd": 2,
+       "lost": 5,
+       "gf": 22,
+       "ga": 22,
+       "gd": 0,
        "points": 13,
        "form": [
+        "L",
         "D",
         "W",
         "D",
-        "D",
-        "L"
+        "D"
        ]
       },
       {
@@ -1653,7 +1653,7 @@
      "club": "RANS Nusantara FC",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
      "photo": "https://assets.ileague.id/uploads/images/player/96/217/PE26105545.jpg",
-     "goals": 14
+     "goals": 15
     },
     {
      "pos": 3,
