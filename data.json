@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:51:04+07:00",
+ "generated_at": "2026-12-18T21:02:25+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -59,19 +59,19 @@
        "pos": 3,
        "club": "PERSITA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
-       "played": 14,
-       "won": 8,
+       "played": 15,
+       "won": 9,
        "drawn": 4,
        "lost": 2,
-       "gf": 29,
+       "gf": 30,
        "ga": 18,
-       "gd": 11,
-       "points": 28,
+       "gd": 12,
+       "points": 31,
        "form": [
+        "W",
         "D",
         "W",
         "L",
-        "W",
         "W"
        ]
       },
@@ -321,20 +321,20 @@
        "pos": 16,
        "club": "PERSEBAYA SURABAYA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
-       "played": 14,
+       "played": 15,
        "won": 3,
        "drawn": 5,
-       "lost": 6,
+       "lost": 7,
        "gf": 12,
-       "ga": 17,
-       "gd": -5,
+       "ga": 18,
+       "gd": -6,
        "points": 14,
        "form": [
         "L",
         "L",
         "L",
         "L",
-        "D"
+        "L"
        ]
       },
       {
@@ -571,10 +571,10 @@
      "away": "PERSEBAYA SURABAYA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
      "venue": "Banten International Stadium",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
     },
     {
      "date": "2026-12-18",
@@ -889,6 +889,27 @@
       },
       {
        "pos": 4,
+       "club": "SEMEN PADANG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/5.png",
+       "played": 14,
+       "won": 6,
+       "drawn": 4,
+       "lost": 4,
+       "gf": 16,
+       "ga": 13,
+       "gd": 3,
+       "points": 21,
+       "form": [
+        "W",
+        "L",
+        "W",
+        "D",
+        "L"
+       ],
+       "deduction": -1
+      },
+      {
+       "pos": 5,
        "club": "SUMSEL UNITED",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409089.png",
        "played": 13,
@@ -909,7 +930,7 @@
        "deduction": -1
       },
       {
-       "pos": 5,
+       "pos": 6,
        "club": "PERSIKAD",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2208194.png",
        "played": 13,
@@ -927,27 +948,6 @@
         "W",
         "W"
        ]
-      },
-      {
-       "pos": 6,
-       "club": "SEMEN PADANG FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/5.png",
-       "played": 13,
-       "won": 5,
-       "drawn": 4,
-       "lost": 4,
-       "gf": 14,
-       "ga": 12,
-       "gd": 2,
-       "points": 18,
-       "form": [
-        "L",
-        "W",
-        "D",
-        "L",
-        "D"
-       ],
-       "deduction": -1
       },
       {
        "pos": 7,
@@ -974,18 +974,18 @@
        "pos": 8,
        "club": "PSGC Ciamis",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/204.png",
-       "played": 13,
+       "played": 14,
        "won": 3,
        "drawn": 1,
-       "lost": 9,
-       "gf": 11,
-       "ga": 23,
-       "gd": -12,
+       "lost": 10,
+       "gf": 12,
+       "ga": 25,
+       "gd": -13,
        "points": 10,
        "form": [
         "L",
-        "W",
         "L",
+        "W",
         "L",
         "L"
        ]
@@ -1378,6 +1378,19 @@
     {
      "date": "2026-12-18",
      "week": 14,
+     "home": "SEMEN PADANG FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/5.png",
+     "away": "PSGC Ciamis",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/204.png",
+     "venue": "Patriot Chandra Bhaga",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 1
+    },
+    {
+     "date": "2026-12-18",
+     "week": 14,
      "home": "RANS Nusantara FC",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
      "away": "PERSIS SOLO",
@@ -1387,19 +1400,6 @@
      "time": null,
      "score_home": 3,
      "score_away": 1
-    },
-    {
-     "date": "2026-12-18",
-     "week": 14,
-     "home": "SEMEN PADANG FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/5.png",
-     "away": "PSGC Ciamis",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/204.png",
-     "venue": "Patriot Chandra Bhaga",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
     },
     {
      "date": "2026-12-19",
@@ -2152,7 +2152,13 @@
        "ga": 12,
        "gd": 1,
        "points": 10,
-       "form": []
+       "form": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "D"
+       ]
       },
       {
        "pos": 7,
