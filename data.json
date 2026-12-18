@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:13:15+07:00",
+ "generated_at": "2026-12-18T21:24:21+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -77,6 +77,26 @@
       },
       {
        "pos": 4,
+       "club": "BALI UNITED FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
+       "played": 15,
+       "won": 8,
+       "drawn": 2,
+       "lost": 5,
+       "gf": 35,
+       "ga": 19,
+       "gd": 16,
+       "points": 26,
+       "form": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 5,
        "club": "PERSIB BANDUNG",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
        "played": 13,
@@ -96,7 +116,7 @@
        ]
       },
       {
-       "pos": 5,
+       "pos": 6,
        "club": "MADURA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
        "played": 15,
@@ -113,26 +133,6 @@
         "W",
         "D",
         "D"
-       ]
-      },
-      {
-       "pos": 6,
-       "club": "BALI UNITED FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
-       "played": 14,
-       "won": 7,
-       "drawn": 2,
-       "lost": 5,
-       "gf": 32,
-       "ga": 17,
-       "gd": 15,
-       "points": 23,
-       "form": [
-        "L",
-        "L",
-        "D",
-        "W",
-        "L"
        ]
       },
       {
@@ -301,20 +301,20 @@
        "pos": 15,
        "club": "PSIM YOGYAKARTA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/27.png",
-       "played": 14,
+       "played": 15,
        "won": 4,
        "drawn": 3,
-       "lost": 7,
-       "gf": 14,
-       "ga": 19,
-       "gd": -5,
+       "lost": 8,
+       "gf": 16,
+       "ga": 22,
+       "gd": -6,
        "points": 15,
        "form": [
+        "L",
         "W",
         "W",
         "L",
-        "W",
-        "D"
+        "W"
        ]
       },
       {
@@ -584,10 +584,10 @@
      "away": "PSIM YOGYAKARTA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/27.png",
      "venue": "Kapten I Wayan Dipta",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 3,
+     "score_away": 2
     },
     {
      "date": "2026-12-20",
@@ -1192,11 +1192,11 @@
        "gd": 0,
        "points": 13,
        "form": [
+        "L",
         "D",
         "W",
         "D",
-        "D",
-        "L"
+        "D"
        ]
       },
       {
