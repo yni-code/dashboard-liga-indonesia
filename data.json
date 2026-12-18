@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:22:28+07:00",
+ "generated_at": "2026-12-18T15:33:13+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -2852,6 +2852,45 @@
     }
    ],
    "matches": [
+    {
+     "date": "2026-12-16",
+     "week": 10,
+     "home": "PERSITA WOMEN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851433.png",
+     "away": "PERSIJA JAKARTA WOMEN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
+     "venue": "Indomilk Arena",
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 2
+    },
+    {
+     "date": "2026-12-16",
+     "week": 10,
+     "home": "GARUDAYAKSA FC WOMEN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851431.png",
+     "away": "PERSIKAD WOMEN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
+     "venue": "Indomilk Arena",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
+    },
+    {
+     "date": "2026-12-16",
+     "week": 10,
+     "home": "FC BEKASI CITY WOMEN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851434.png",
+     "away": "DEWA UNITED FC WOMEN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851430.png",
+     "venue": "Indomilk Arena",
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 1
+    },
     {
      "date": "2026-12-20",
      "week": 11,
