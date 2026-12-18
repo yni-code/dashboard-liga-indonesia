@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:19:23+07:00",
+ "generated_at": "2026-12-19T06:50:32+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -782,6 +782,12 @@
    ],
    "news": [
     {
+     "title": "Kerendahan Hati Igor Tolic saat Giant Flag Dirinya Berkibar",
+     "date": "19 Desember 2026",
+     "time": "06:02",
+     "url": "https://ileague.id/news/detail/kerendahan-hati-igor-tolic-saat-giant-flag-dirinya-berkibar"
+    },
+    {
      "title": "Persebaya Terjebak di Zona Degradasi, Uston Nawawi Soroti Lini Depan",
      "date": "19 Desember 2026",
      "time": "05:54",
@@ -804,12 +810,6 @@
      "date": "19 Desember 2026",
      "time": "05:16",
      "url": "https://ileague.id/news/detail/igor-tolic-puji-dedikasi-pemain-dan-fans-persib-masih-dijalur-yang-tepat"
-    },
-    {
-     "title": "Catat 8 Kemenangan Kandang, Persija Bersiap Benahi Rekor Tandang",
-     "date": "18 Desember 2026",
-     "time": "12:32",
-     "url": "https://ileague.id/news/detail/catat-8-kemenangan-kandang-persija-bersiap-benahi-rekor-tandang"
     }
    ]
   },
@@ -2172,13 +2172,7 @@
        "ga": 15,
        "gd": -7,
        "points": 8,
-       "form": [
-        "D",
-        "L",
-        "W",
-        "L",
-        "D"
-       ]
+       "form": []
       },
       {
        "pos": 8,
