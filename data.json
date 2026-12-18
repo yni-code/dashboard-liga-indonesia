@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:33:13+07:00",
+ "generated_at": "2026-12-18T17:09:42+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1946,13 +1946,7 @@
        "ga": 7,
        "gd": 0,
        "points": 12,
-       "form": [
-        "W",
-        "D",
-        "L",
-        "W",
-        "W"
-       ]
+       "form": []
       },
       {
        "pos": 5,
@@ -2204,149 +2198,6 @@
     }
    ],
    "matches": [
-    {
-     "date": "2026-12-16",
-     "week": 9,
-     "home": "PERSIKOTAS NUSANTARA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
-     "away": "BATAVIA FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517965.png",
-     "venue": "Arcamanik",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-16",
-     "week": 9,
-     "home": "PERSIBANGGA PURBALINGGA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
-     "away": "GRESIK UNITED FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/69.png",
-     "venue": "Stadion Goentoer Darjono",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 3
-    },
-    {
-     "date": "2026-12-16",
-     "week": 9,
-     "home": "PERSINGA NGAWI",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png",
-     "away": "PERSIBA BANTUL",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png",
-     "venue": "Stadion Ketonggo Ngawi",
-     "status": "finished",
-     "time": null,
-     "score_home": 3,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PEKANBARU FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517284.png",
-     "away": "PERSITARA JAKARTA UTARA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/13.png",
-     "venue": "Mini Gelora Hang Tuah",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PESIK KUNINGAN",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png",
-     "away": "PERSIKOTA KOTA TANGERANG",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/17.png",
-     "venue": "Kebogiro",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PERSIPA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1813607788.png",
-     "away": "PERSIKA KARANGANYAR",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517773.png",
-     "venue": "Moch. Soebroto",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 2
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PERSIBO BOJONEGORO",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/29.png",
-     "away": "PUTRA SANG FAJAR FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png",
-     "venue": "Letjen H. Soedirman",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PASURUAN UNITED",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png",
-     "away": "PERSIKUTIM PATRIOT UNITED",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408207.png",
-     "venue": "UNS",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PERSINAB FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png",
-     "away": "PERSIPANI PANIAI",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408341.png",
-     "venue": "Brawijaya",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PS. NGADA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png",
-     "away": "PERSEKABPAS",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/39.png",
-     "venue": "Gelora Joko Samudro",
-     "status": "finished",
-     "time": null,
-     "score_home": 3,
-     "score_away": 9
-    },
-    {
-     "date": "2026-12-17",
-     "week": 9,
-     "home": "PERSEDEN DENPASAR",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/246.png",
-     "away": "DONGGALA UNITED FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
-     "venue": "I Gusti Ngurah Rai",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 0
-    },
     {
      "date": "2026-12-20",
      "week": 10,
