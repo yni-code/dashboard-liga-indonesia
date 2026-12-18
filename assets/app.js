@@ -269,8 +269,9 @@ function renderTicker(data) {
   for (const league of data.leagues) {
     for (const n of (league.news || []).slice(0, 5)) {
       items.push(
-        `<span class="tick-league">${esc(league.name.toUpperCase())}</span> ` +
-        `${esc(n.title)}`);
+        (league.logo
+          ? `<img class="tick-logo" src="${esc(league.logo)}" alt="">`
+          : "") + `${esc(n.title)}`);
     }
   }
   if (!items.length) {
