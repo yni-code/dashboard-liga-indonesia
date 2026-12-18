@@ -265,27 +265,23 @@ function renderScorers(league) {
 }
 
 function renderTicker(data) {
-  const today = todayWIB();
   const items = [];
   for (const league of data.leagues) {
-    const todays = league.matches.filter((m) => m.date === today);
-    const upcoming = league.matches.filter((m) => m.date > today);
-    const nextDate = upcoming.length ? upcoming[0].date : null;
-    const shown = todays.length
-      ? todays
-      : (nextDate ? upcoming.filter((m) => m.date === nextDate) : []);
-    for (const m of shown.slice(0, 6)) {
-      const centre = m.status === "scheduled"
-        ? (m.time || "")
-        : `${m.score_home}-${m.score_away}`;
+    for (const n of (league.news || []).slice(0, 5)) {
       items.push(
         `<span class="tick-league">${esc(league.name.toUpperCase())}</span> ` +
-        `${esc(m.home)} <b>${esc(centre)}</b> ${esc(m.away)}`);
+        `${esc(n.title)}`);
     }
   }
+  if (!items.length) {
+    items.push("Berita liga Indonesia segera hadir");
+  }
   const line = items.join('<span class="tick-sep">•</span>');
-  $("ticker").innerHTML =
+  const ticker = $("ticker");
+  ticker.innerHTML =
     `<span>${line}</span><span class="tick-sep">•</span><span>${line}</span>`;
+  const chars = items.join("").length;
+  ticker.style.animationDuration = `${Math.max(75, Math.round(chars / 22))}s`;
 }
 
 function renderDataLine() {

@@ -6,6 +6,7 @@ Sumber per liga (halaman publik ileague.id):
   - Klasemen   : /table/index/<SLUG>
   - Jadwal/hasil: /fixtures/index/<SLUG>[/<pekan>]  (pekan sebelum, berjalan, sesudah)
   - Top skor   : widget GOALS di /home/index/<SLUG>
+  - Berita     : /news/index/<SLUG> (5 judul terbaru untuk ticker)
   - Foto pemain: /clubs/singleplayer/<SLUG>/<slug-pemain> (di-cache di data.json)
 
 Hanya memakai standard library Python. Jalankan dari root project:
@@ -300,6 +301,30 @@ def fetch_player_photo(slug, player_slug):
     return m.group(0) if m else None
 
 
+def parse_news(page, limit=5):
+    """Judul berita terbaru dari /news/index/<SLUG> (urut terbaru dulu)."""
+    news = []
+    seen = set()
+    for block in page.split('class="post-item"')[1:]:
+        m = re.search(
+            r'<h2[^>]*>\s*<a href="https://ileague\.id/news/detail/([^"]+)">'
+            r'(.+?)</a>', block, re.S)
+        if not m or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        title = text_of(m.group(2))
+        when = re.search(
+            r'fa-calendar[^>]*></i>\s*([^<]+?)&nbsp.*?fa-clock-o[^>]*></i>\s*([0-9:]+)',
+            block, re.S)
+        date = text_of(when.group(1)) if when else ""
+        clock = when.group(2).strip() if when else ""
+        news.append({"title": title, "date": date, "time": clock,
+                     "url": f"{BASE}/news/detail/{m.group(1)}"})
+        if len(news) >= limit:
+            break
+    return news
+
+
 def load_existing():
     if OUTPUT.exists():
         try:
@@ -347,6 +372,15 @@ def build_league(cfg, existing_league):
     home_page = fetch(f"{BASE}/home/index/{slug}")
     top_scorers = parse_top_scorers(home_page, slug, club_by_logo, photo_cache)
 
+    time.sleep(0.3)
+    try:
+        news = parse_news(fetch(f"{BASE}/news/index/{slug}"))
+    except RuntimeError as err:
+        print(f"  ! berita dilewati: {err}", file=sys.stderr)
+        news = []
+    if not news and existing_league:
+        news = existing_league.get("news", [])
+
     return {
         **cfg,
         "logo": f"https://assets.ileague.id/assets/img/competition-logo/{cfg['comp_id']}.png",
@@ -354,6 +388,7 @@ def build_league(cfg, existing_league):
         "groups": groups,
         "matches": unique_matches,
         "top_scorers": top_scorers,
+        "news": news,
     }
 
 
