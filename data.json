@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:52:51+07:00",
+ "generated_at": "2026-12-19T17:34:11+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1079,6 +1079,27 @@
       },
       {
        "pos": 3,
+       "club": "PERSELA LAMONGAN",
+       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
+       "played": 14,
+       "won": 7,
+       "drawn": 4,
+       "lost": 3,
+       "gf": 27,
+       "ga": 16,
+       "gd": 11,
+       "points": 24,
+       "form": [
+        "D",
+        "L",
+        "D",
+        "W",
+        "W"
+       ],
+       "deduction": -1
+      },
+      {
+       "pos": 4,
        "club": "PS BARITO PUTERA",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/133.png",
        "played": 13,
@@ -1096,27 +1117,6 @@
         "W",
         "D"
        ]
-      },
-      {
-       "pos": 4,
-       "club": "PERSELA LAMONGAN",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
-       "played": 13,
-       "won": 7,
-       "drawn": 3,
-       "lost": 3,
-       "gf": 27,
-       "ga": 16,
-       "gd": 11,
-       "points": 23,
-       "form": [
-        "L",
-        "D",
-        "W",
-        "W",
-        "L"
-       ],
-       "deduction": -1
       },
       {
        "pos": 5,
@@ -1143,20 +1143,20 @@
        "pos": 6,
        "club": "DE RED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409314.png",
-       "played": 13,
+       "played": 14,
        "won": 5,
-       "drawn": 4,
+       "drawn": 5,
        "lost": 4,
        "gf": 21,
        "ga": 14,
        "gd": 7,
-       "points": 19,
+       "points": 20,
        "form": [
+        "D",
         "W",
         "W",
         "L",
-        "D",
-        "W"
+        "D"
        ]
       },
       {
@@ -1409,10 +1409,10 @@
      "away": "PERSELA LAMONGAN",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
      "venue": "Gelora 10 November",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 0
     },
     {
      "date": "2026-12-19",
