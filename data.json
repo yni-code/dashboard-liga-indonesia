@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:14:16+07:00",
+ "generated_at": "2026-12-19T22:59:01+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -830,20 +830,20 @@
        "pos": 1,
        "club": "PSMS MEDAN",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1.png",
-       "played": 13,
+       "played": 14,
        "won": 9,
        "drawn": 3,
-       "lost": 1,
+       "lost": 2,
        "gf": 33,
-       "ga": 10,
-       "gd": 23,
+       "ga": 11,
+       "gd": 22,
        "points": 30,
        "form": [
+        "L",
         "W",
         "W",
         "W",
-        "D",
-        "W"
+        "D"
        ]
       },
       {
@@ -953,20 +953,20 @@
        "pos": 7,
        "club": "PERSIRAJA BANDA ACEH",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/4.png",
-       "played": 13,
-       "won": 4,
+       "played": 14,
+       "won": 5,
        "drawn": 3,
        "lost": 6,
-       "gf": 15,
+       "gf": 16,
        "ga": 20,
-       "gd": -5,
-       "points": 14,
+       "gd": -4,
+       "points": 17,
        "form": [
+        "W",
         "W",
         "D",
         "L",
-        "D",
-        "L"
+        "D"
        ],
        "deduction": -1
       },
@@ -1417,6 +1417,19 @@
     {
      "date": "2026-12-19",
      "week": 14,
+     "home": "PERSIRAJA BANDA ACEH",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/4.png",
+     "away": "PSMS MEDAN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1.png",
+     "venue": "H. Dimurthala",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
+    },
+    {
+     "date": "2026-12-19",
+     "week": 14,
      "home": "DE RED FC",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409314.png",
      "away": "PERSELA LAMONGAN",
@@ -1439,19 +1452,6 @@
      "time": null,
      "score_home": 0,
      "score_away": 4
-    },
-    {
-     "date": "2026-12-19",
-     "week": 14,
-     "home": "PERSIRAJA BANDA ACEH",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/4.png",
-     "away": "PSMS MEDAN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1.png",
-     "venue": "H. Dimurthala",
-     "status": "scheduled",
-     "time": "20:30",
-     "score_home": null,
-     "score_away": null
     },
     {
      "date": "2026-12-20",
