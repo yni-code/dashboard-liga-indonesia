@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:03:44+07:00",
+ "generated_at": "2026-12-19T21:14:16+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -889,6 +889,26 @@
       },
       {
        "pos": 4,
+       "club": "PERSIKAD",
+       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2208194.png",
+       "played": 14,
+       "won": 7,
+       "drawn": 1,
+       "lost": 6,
+       "gf": 23,
+       "ga": 21,
+       "gd": 2,
+       "points": 22,
+       "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 5,
        "club": "SEMEN PADANG FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/5.png",
        "played": 14,
@@ -909,7 +929,7 @@
        "deduction": -1
       },
       {
-       "pos": 5,
+       "pos": 6,
        "club": "SUMSEL UNITED",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409089.png",
        "played": 13,
@@ -928,26 +948,6 @@
         "L"
        ],
        "deduction": -1
-      },
-      {
-       "pos": 6,
-       "club": "PERSIKAD",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2208194.png",
-       "played": 13,
-       "won": 6,
-       "drawn": 1,
-       "lost": 6,
-       "gf": 18,
-       "ga": 21,
-       "gd": -3,
-       "points": 19,
-       "form": [
-        "L",
-        "L",
-        "L",
-        "W",
-        "W"
-       ]
       },
       {
        "pos": 7,
@@ -1014,20 +1014,20 @@
        "pos": 10,
        "club": "PERSIKU KUDUS",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/49.png",
-       "played": 13,
+       "played": 14,
        "won": 1,
        "drawn": 1,
-       "lost": 11,
+       "lost": 12,
        "gf": 10,
-       "ga": 40,
-       "gd": -30,
+       "ga": 45,
+       "gd": -35,
        "points": 2,
        "form": [
         "L",
         "L",
         "L",
-        "W",
-        "L"
+        "L",
+        "W"
        ],
        "deduction": -2
       }
@@ -1040,18 +1040,18 @@
        "pos": 1,
        "club": "KENDAL TORNADO FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
-       "played": 13,
-       "won": 8,
+       "played": 14,
+       "won": 9,
        "drawn": 5,
        "lost": 0,
-       "gf": 34,
+       "gf": 38,
        "ga": 10,
-       "gd": 24,
-       "points": 28,
+       "gd": 28,
+       "points": 31,
        "form": [
         "W",
-        "D",
         "W",
+        "D",
         "W",
         "W"
        ],
@@ -1163,19 +1163,19 @@
        "pos": 7,
        "club": "DELTRAS FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/35.png",
-       "played": 13,
+       "played": 14,
        "won": 4,
        "drawn": 5,
-       "lost": 4,
+       "lost": 5,
        "gf": 20,
-       "ga": 20,
-       "gd": 0,
+       "ga": 24,
+       "gd": -4,
        "points": 17,
        "form": [
         "L",
-        "D",
-        "D",
         "L",
+        "D",
+        "D",
         "L"
        ]
       },
@@ -1404,6 +1404,19 @@
     {
      "date": "2026-12-19",
      "week": 14,
+     "home": "PERSIKU KUDUS",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/49.png",
+     "away": "PERSIKAD",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2208194.png",
+     "venue": "Maguwoharjo",
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 5
+    },
+    {
+     "date": "2026-12-19",
+     "week": 14,
      "home": "DE RED FC",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409314.png",
      "away": "PERSELA LAMONGAN",
@@ -1417,28 +1430,15 @@
     {
      "date": "2026-12-19",
      "week": 14,
-     "home": "PERSIKU KUDUS",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/49.png",
-     "away": "PERSIKAD",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2208194.png",
-     "venue": "Maguwoharjo",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2026-12-19",
-     "week": 14,
      "home": "DELTRAS FC",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/35.png",
      "away": "KENDAL TORNADO FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
      "venue": "Surajaya",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 4
     },
     {
      "date": "2026-12-19",
