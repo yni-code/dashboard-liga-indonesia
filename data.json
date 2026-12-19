@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:11:27+07:00",
+ "generated_at": "2026-12-19T21:03:44+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1666,20 +1666,20 @@
     },
     {
      "pos": 4,
+     "name": "PATRICK CRUZ",
+     "slug": "patrick_dos_santos_cruz",
+     "club": "KENDAL TORNADO FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/96/2408179/PE1811772156.jpg",
+     "goals": 12
+    },
+    {
+     "pos": 5,
      "name": "PHILLERSON",
      "slug": "phillerson_natan_silva_de_oliveira",
      "club": "PSMS MEDAN",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1.png",
      "photo": "https://assets.ileague.id/uploads/images/player/96/1/PE26090172.jpg",
-     "goals": 11
-    },
-    {
-     "pos": 5,
-     "name": "A. GAMARONI",
-     "slug": "antonio_augusto_gamaroni_de_carvalho",
-     "club": "PSPS PEKANBARU",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/96/2/PE26154338.jpg",
      "goals": 11
     }
    ],
