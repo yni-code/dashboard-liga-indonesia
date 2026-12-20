@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:27:01+07:00",
+ "generated_at": "2026-12-20T09:36:18+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -2899,10 +2899,10 @@
      "away": "PERSITA WOMEN",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851433.png",
      "venue": "Indomilk Arena",
-     "status": "scheduled",
-     "time": "07:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 4,
+     "score_away": 0
     },
     {
      "date": "2026-12-20",
