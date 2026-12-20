@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:13:42+07:00",
+ "generated_at": "2026-12-20T13:47:31+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1675,11 +1675,11 @@
     },
     {
      "pos": 5,
-     "name": "PHILLERSON",
-     "slug": "phillerson_natan_silva_de_oliveira",
-     "club": "PSMS MEDAN",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/96/1/PE26090172.jpg",
+     "name": "A. GAMARONI",
+     "slug": "antonio_augusto_gamaroni_de_carvalho",
+     "club": "PSPS PEKANBARU",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/96/2/PE26154338.jpg",
      "goals": 11
     }
    ],
