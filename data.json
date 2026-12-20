@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:24:31+07:00",
+ "generated_at": "2026-12-20T20:34:58+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -614,6 +614,123 @@
      "time": null,
      "score_home": 3,
      "score_away": 6
+    },
+    {
+     "date": "2026-12-21",
+     "week": 16,
+     "home": "ISENMULANG KALTENG FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
+     "away": "PSM MAKASSAR",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
+     "venue": "Tuah Pahoe",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-22",
+     "week": 16,
+     "home": "DEWA UNITED BANTEN FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
+     "away": "BALI UNITED FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
+     "venue": "Banten International Stadium",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-22",
+     "week": 16,
+     "home": "PSIM YOGYAKARTA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/27.png",
+     "away": "GARUDAYAKSA FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1814914856.png",
+     "venue": "Sultan Agung",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-22",
+     "week": 16,
+     "home": "JAVA UNITED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
+     "away": "PSS SLEMAN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/23.png",
+     "venue": "Jatidiri",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-22",
+     "week": 16,
+     "home": "PERSIJAP JEPARA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/21.png",
+     "away": "PERSIJA JAKARTA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
+     "venue": "Gelora Bumi Kartini",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-22",
+     "week": 16,
+     "home": "PERSEBAYA SURABAYA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
+     "away": "PERSIK KEDIRI",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
+     "venue": "Gelora Bung Tomo",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-23",
+     "week": 16,
+     "home": "MADURA UNITED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
+     "away": "PERSITA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
+     "venue": "Gelora Madura Ratu Pamelingan",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-23",
+     "week": 16,
+     "home": "PERSIB BANDUNG",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
+     "away": "BHAYANGKARA LAMPUNG FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
+     "venue": "Gelora Bandung Lautan Api",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-24",
+     "week": 16,
+     "home": "BORNEO FC SAMARINDA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/192.png",
+     "away": "AREMA FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
+     "venue": "Segiri",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
     }
    ],
    "top_scorers": [
