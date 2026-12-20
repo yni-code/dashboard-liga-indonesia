@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:16:15+07:00",
+ "generated_at": "2026-12-20T17:37:42+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -828,6 +828,26 @@
      "standings": [
       {
        "pos": 1,
+       "club": "PSPS PEKANBARU",
+       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2.png",
+       "played": 14,
+       "won": 10,
+       "drawn": 2,
+       "lost": 2,
+       "gf": 25,
+       "ga": 13,
+       "gd": 12,
+       "points": 32,
+       "form": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+       ]
+      },
+      {
+       "pos": 2,
        "club": "PSMS MEDAN",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1.png",
        "played": 14,
@@ -844,26 +864,6 @@
         "W",
         "W",
         "D"
-       ]
-      },
-      {
-       "pos": 2,
-       "club": "PSPS PEKANBARU",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2.png",
-       "played": 13,
-       "won": 9,
-       "drawn": 2,
-       "lost": 2,
-       "gf": 24,
-       "ga": 13,
-       "gd": 11,
-       "points": 29,
-       "form": [
-        "W",
-        "L",
-        "W",
-        "D",
-        "W"
        ]
       },
       {
@@ -932,20 +932,20 @@
        "pos": 6,
        "club": "SUMSEL UNITED",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409089.png",
-       "played": 13,
+       "played": 14,
        "won": 6,
        "drawn": 3,
-       "lost": 4,
+       "lost": 5,
        "gf": 22,
-       "ga": 16,
-       "gd": 6,
+       "ga": 17,
+       "gd": 5,
        "points": 20,
        "form": [
+        "L",
         "W",
         "W",
         "W",
-        "D",
-        "L"
+        "D"
        ],
        "deduction": -1
       },
@@ -1059,6 +1059,26 @@
       },
       {
        "pos": 2,
+       "club": "PS BARITO PUTERA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/133.png",
+       "played": 14,
+       "won": 8,
+       "drawn": 3,
+       "lost": 3,
+       "gf": 29,
+       "ga": 14,
+       "gd": 15,
+       "points": 27,
+       "form": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 3,
        "club": "RANS Nusantara FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
        "played": 14,
@@ -1078,7 +1098,7 @@
        ]
       },
       {
-       "pos": 3,
+       "pos": 4,
        "club": "PERSELA LAMONGAN",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
        "played": 14,
@@ -1097,26 +1117,6 @@
         "W"
        ],
        "deduction": -1
-      },
-      {
-       "pos": 4,
-       "club": "PS BARITO PUTERA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/133.png",
-       "played": 13,
-       "won": 7,
-       "drawn": 3,
-       "lost": 3,
-       "gf": 23,
-       "ga": 14,
-       "gd": 9,
-       "points": 24,
-       "form": [
-        "D",
-        "L",
-        "W",
-        "W",
-        "D"
-       ]
       },
       {
        "pos": 5,
@@ -1224,13 +1224,13 @@
        "pos": 10,
        "club": "PSBS BIAK",
        "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/181.png",
-       "played": 13,
+       "played": 14,
        "won": 0,
        "drawn": 0,
-       "lost": 13,
+       "lost": 14,
        "gf": 3,
-       "ga": 61,
-       "gd": -58,
+       "ga": 67,
+       "gd": -64,
        "points": -4,
        "form": [
         "L",
@@ -1461,10 +1461,10 @@
      "away": "SUMSEL UNITED",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409089.png",
      "venue": "Kaharuddin Nasution",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
     },
     {
      "date": "2026-12-20",
@@ -1474,10 +1474,10 @@
      "away": "PSBS BIAK",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/181.png",
      "venue": "17 Mei Banjarmasin",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 6,
+     "score_away": 0
     },
     {
      "date": "2026-12-20",
@@ -1896,6 +1896,26 @@
       },
       {
        "pos": 2,
+       "club": "PERSIKA KARANGANYAR",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517773.png",
+       "played": 10,
+       "won": 4,
+       "drawn": 4,
+       "lost": 2,
+       "gf": 14,
+       "ga": 11,
+       "gd": 3,
+       "points": 16,
+       "form": [
+        "D",
+        "D",
+        "L",
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
        "club": "PUTRA SANG FAJAR FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png",
        "played": 9,
@@ -1915,47 +1935,47 @@
        ]
       },
       {
-       "pos": 3,
-       "club": "PERSIKA KARANGANYAR",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517773.png",
-       "played": 9,
-       "won": 4,
-       "drawn": 3,
-       "lost": 2,
-       "gf": 12,
-       "ga": 9,
-       "gd": 3,
-       "points": 15,
-       "form": [
-        "D",
-        "L",
-        "W",
-        "L",
-        "D"
-       ]
-      },
-      {
        "pos": 4,
-       "club": "PERSIBO BOJONEGORO",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/29.png",
-       "played": 9,
-       "won": 3,
-       "drawn": 3,
-       "lost": 3,
-       "gf": 7,
-       "ga": 7,
-       "gd": 0,
-       "points": 12,
+       "club": "PERSIBA BANTUL",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png",
+       "played": 10,
+       "won": 4,
+       "drawn": 2,
+       "lost": 4,
+       "gf": 16,
+       "ga": 14,
+       "gd": 2,
+       "points": 14,
        "form": [
         "W",
-        "D",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
        ]
       },
       {
        "pos": 5,
+       "club": "PERSIBO BOJONEGORO",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/29.png",
+       "played": 10,
+       "won": 3,
+       "drawn": 3,
+       "lost": 4,
+       "gf": 8,
+       "ga": 9,
+       "gd": -1,
+       "points": 12,
+       "form": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 6,
        "club": "PERSINGA NGAWI",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png",
        "played": 10,
@@ -1975,43 +1995,23 @@
        ]
       },
       {
-       "pos": 6,
-       "club": "PERSIBA BANTUL",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png",
-       "played": 9,
-       "won": 3,
-       "drawn": 2,
-       "lost": 4,
-       "gf": 14,
-       "ga": 13,
-       "gd": 1,
-       "points": 11,
-       "form": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "W"
-       ]
-      },
-      {
        "pos": 7,
        "club": "PERSIBANGGA PURBALINGGA",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
-       "played": 9,
+       "played": 10,
        "won": 2,
-       "drawn": 2,
+       "drawn": 3,
        "lost": 5,
-       "gf": 10,
-       "ga": 16,
+       "gf": 12,
+       "ga": 18,
        "gd": -6,
-       "points": 8,
+       "points": 9,
        "form": [
+        "D",
         "L",
         "D",
         "L",
-        "W",
-        "L"
+        "W"
        ]
       },
       {
@@ -2368,10 +2368,10 @@
      "away": "PERSIBO BOJONEGORO",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/29.png",
      "venue": "Sultan Agung",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 1
     },
     {
      "date": "2026-12-20",
@@ -2381,10 +2381,10 @@
      "away": "PERSIBANGGA PURBALINGGA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
      "venue": "Manahan",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 2
     },
     {
      "date": "2026-12-20",
@@ -2664,20 +2664,20 @@
     },
     {
      "pos": 4,
+     "name": "USAMA",
+     "slug": "usama_ahmad_raihan",
+     "club": "PERSIBANGGA PURBALINGGA",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/101/200/PE26168708.jpg",
+     "goals": 6
+    },
+    {
+     "pos": 5,
      "name": "R. ILLAHI",
      "slug": "wahyu_rahmat_illahi",
      "club": "DONGGALA UNITED FC",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
      "photo": "https://assets.ileague.id/uploads/images/player/101/301/PE23313128.jpg",
-     "goals": 6
-    },
-    {
-     "pos": 5,
-     "name": "AM.ICHSAN",
-     "slug": "ali_muhamad_ichsan",
-     "club": "PEKANBARU FC",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517284.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/101/2517284/PE25183474.jpg",
      "goals": 6
     }
    ],
