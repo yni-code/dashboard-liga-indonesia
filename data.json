@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:48:07+07:00",
+ "generated_at": "2026-12-20T17:58:33+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -77,6 +77,26 @@
       },
       {
        "pos": 4,
+       "club": "PERSIB BANDUNG",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
+       "played": 14,
+       "won": 9,
+       "drawn": 1,
+       "lost": 4,
+       "gf": 32,
+       "ga": 19,
+       "gd": 13,
+       "points": 28,
+       "form": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 5,
        "club": "BALI UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
        "played": 15,
@@ -93,26 +113,6 @@
         "L",
         "D",
         "W"
-       ]
-      },
-      {
-       "pos": 5,
-       "club": "PERSIB BANDUNG",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
-       "played": 13,
-       "won": 8,
-       "drawn": 1,
-       "lost": 4,
-       "gf": 26,
-       "ga": 16,
-       "gd": 10,
-       "points": 25,
-       "form": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "L"
        ]
       },
       {
@@ -220,18 +220,18 @@
        "pos": 11,
        "club": "AREMA FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
-       "played": 14,
+       "played": 15,
        "won": 5,
        "drawn": 3,
-       "lost": 6,
-       "gf": 25,
-       "ga": 27,
-       "gd": -2,
+       "lost": 7,
+       "gf": 28,
+       "ga": 33,
+       "gd": -5,
        "points": 18,
        "form": [
         "L",
         "L",
-        "W",
+        "L",
         "W",
         "W"
        ]
@@ -610,10 +610,10 @@
      "away": "PERSIB BANDUNG",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
      "venue": "Kanjuruhan",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 3,
+     "score_away": 6
     },
     {
      "date": "2026-12-21",
@@ -745,21 +745,21 @@
     },
     {
      "pos": 2,
+     "name": "CARECA",
+     "slug": "raianderson_da_costa_morais",
+     "club": "AREMA FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/95/32/PE26190610.jpg",
+     "goals": 11
+    },
+    {
+     "pos": 3,
      "name": "DENILSON JR",
      "slug": "denilson_pereira_junior",
      "club": "DEWA UNITED BANTEN FC",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
      "photo": "https://assets.ileague.id/uploads/images/player/95/209/PE26044622.jpg",
      "goals": 10
-    },
-    {
-     "pos": 3,
-     "name": "CARECA",
-     "slug": "raianderson_da_costa_morais",
-     "club": "AREMA FC",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/95/32/PE26190610.jpg",
-     "goals": 9
     },
     {
      "pos": 4,
@@ -769,15 +769,6 @@
      "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
      "photo": "https://assets.ileague.id/uploads/images/player/95/15/PE26130944.jpg",
      "goals": 9
-    },
-    {
-     "pos": 5,
-     "name": "GUSTAVO",
-     "slug": "gustavo_almeida_dos_santos",
-     "club": "JAVA UNITED FC",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/95/1819851379/PE23294530.jpg",
-     "goals": 7
     }
    ],
    "news": [
