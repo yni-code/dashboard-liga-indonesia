@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:21:29+07:00",
+ "generated_at": "2026-12-20T17:05:47+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -2355,10 +2355,10 @@
      "away": "PERSIPA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1813607788.png",
      "venue": "Stadion Ketonggo Ngawi",
-     "status": "scheduled",
-     "time": "15:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 0
     },
     {
      "date": "2026-12-20",
@@ -2751,14 +2751,14 @@
        "pos": 2,
        "club": "PERSIJA JAKARTA WOMEN",
        "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
-       "played": 10,
-       "won": 6,
+       "played": 11,
+       "won": 7,
        "drawn": 2,
        "lost": 2,
-       "gf": 16,
+       "gf": 17,
        "ga": 8,
-       "gd": 8,
-       "points": 20,
+       "gd": 9,
+       "points": 23,
        "form": [
         "W",
         "W",
@@ -2791,20 +2791,20 @@
        "pos": 4,
        "club": "PERSIKAD WOMEN",
        "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
-       "played": 10,
+       "played": 11,
        "won": 4,
        "drawn": 1,
-       "lost": 5,
+       "lost": 6,
        "gf": 15,
-       "ga": 16,
-       "gd": -1,
+       "ga": 17,
+       "gd": -2,
        "points": 10,
        "form": [
         "L",
         "L",
+        "L",
         "W",
-        "W",
-        "L"
+        "W"
        ],
        "deduction": -3
       },
@@ -2912,10 +2912,10 @@
      "away": "PERSIJA JAKARTA WOMEN",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
      "venue": "Indomilk Arena",
-     "status": "scheduled",
-     "time": "15:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 1
     },
     {
      "date": "2026-12-20",
