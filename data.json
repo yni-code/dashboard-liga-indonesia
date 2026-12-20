@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:56:09+07:00",
+ "generated_at": "2026-12-21T00:06:50+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -10,7 +10,7 @@
    "comp_id": 95,
    "accent": "#22c55e",
    "logo": "https://assets.ileague.id/assets/img/competition-logo/95.png",
-   "current_week": 15,
+   "current_week": 16,
    "groups": [
     {
      "name": "",
@@ -382,123 +382,6 @@
    ],
    "matches": [
     {
-     "date": "2026-12-12",
-     "week": 14,
-     "home": "MADURA UNITED FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
-     "away": "ISENMULANG KALTENG FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
-     "venue": "Gelora Madura Ratu Pamelingan",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-12",
-     "week": 14,
-     "home": "PERSIJA JAKARTA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
-     "away": "BALI UNITED FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
-     "venue": "Jakarta International Stadium",
-     "status": "finished",
-     "time": null,
-     "score_home": 3,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-13",
-     "week": 14,
-     "home": "JAVA UNITED FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
-     "away": "PSM MAKASSAR",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
-     "venue": "Jatidiri",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-13",
-     "week": 14,
-     "home": "BORNEO FC SAMARINDA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/192.png",
-     "away": "PERSEBAYA SURABAYA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
-     "venue": "Segiri",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-13",
-     "week": 14,
-     "home": "GARUDAYAKSA FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1814914856.png",
-     "away": "DEWA UNITED BANTEN FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
-     "venue": "Pakansari",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 6
-    },
-    {
-     "date": "2026-12-14",
-     "week": 14,
-     "home": "PSIM YOGYAKARTA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/27.png",
-     "away": "AREMA FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
-     "venue": "Sultan Agung",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-14",
-     "week": 14,
-     "home": "PERSITA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
-     "away": "BHAYANGKARA LAMPUNG FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
-     "venue": "Banten International Stadium",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-14",
-     "week": 14,
-     "home": "PERSIK KEDIRI",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
-     "away": "PERSIJAP JEPARA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/21.png",
-     "venue": "Brawijaya",
-     "status": "finished",
-     "time": null,
-     "score_home": 4,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-14",
-     "week": 14,
-     "home": "PERSIB BANDUNG",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
-     "away": "PSS SLEMAN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/23.png",
-     "venue": "Gelora Bandung Lautan Api",
-     "status": "finished",
-     "time": null,
-     "score_home": 4,
-     "score_away": 2
-    },
-    {
      "date": "2026-12-16",
      "week": 15,
      "home": "PERSIJA JAKARTA",
@@ -731,6 +614,123 @@
      "time": "15:30",
      "score_home": null,
      "score_away": null
+    },
+    {
+     "date": "2026-12-26",
+     "week": 17,
+     "home": "JAVA UNITED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
+     "away": "DEWA UNITED BANTEN FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
+     "venue": "Jatidiri",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-26",
+     "week": 17,
+     "home": "BALI UNITED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
+     "away": "PERSEBAYA SURABAYA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
+     "venue": "Kapten I Wayan Dipta",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-26",
+     "week": 17,
+     "home": "PERSIJAP JEPARA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/21.png",
+     "away": "PSM MAKASSAR",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
+     "venue": "Gelora Bumi Kartini",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-26",
+     "week": 17,
+     "home": "PSS SLEMAN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/23.png",
+     "away": "PERSIJA JAKARTA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
+     "venue": "Maguwoharjo",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-26",
+     "week": 17,
+     "home": "GARUDAYAKSA FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1814914856.png",
+     "away": "ISENMULANG KALTENG FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
+     "venue": "Pakansari",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-27",
+     "week": 17,
+     "home": "BHAYANGKARA LAMPUNG FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
+     "away": "PERSIK KEDIRI",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
+     "venue": "PKOR Sumpah Pemuda",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-27",
+     "week": 17,
+     "home": "PERSIB BANDUNG",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
+     "away": "PSIM YOGYAKARTA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/27.png",
+     "venue": "Gelora Bandung Lautan Api",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-28",
+     "week": 17,
+     "home": "AREMA FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
+     "away": "PERSITA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
+     "venue": "Kanjuruhan",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2026-12-28",
+     "week": 17,
+     "home": "BORNEO FC SAMARINDA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/192.png",
+     "away": "MADURA UNITED FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
+     "venue": "Segiri",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
     }
    ],
    "top_scorers": [
@@ -773,6 +773,12 @@
    ],
    "news": [
     {
+     "title": "Persib Tundukkan Arema FC Lewat Kebangkitan Dramatis",
+     "date": "20 Desember 2026",
+     "time": "23:42",
+     "url": "https://ileague.id/news/detail/persib-tundukkan-arema-fc-lewat-kebangkitan-dramatis"
+    },
+    {
      "title": "Kapten Persib Harap Atmosfer Harmoni Hadapi Arema FC di Kanjuruhan",
      "date": "20 Desember 2026",
      "time": "12:10",
@@ -795,12 +801,6 @@
      "date": "19 Desember 2026",
      "time": "19:19",
      "url": "https://ileague.id/news/detail/menjamu-borneo-fc-bhayangkara-fc-ingin-jaga-tren-positif"
-    },
-    {
-     "title": "Kerendahan Hati Igor Tolic saat Giant Flag Dirinya Berkibar",
-     "date": "19 Desember 2026",
-     "time": "06:02",
-     "url": "https://ileague.id/news/detail/kerendahan-hati-igor-tolic-saat-giant-flag-dirinya-berkibar"
     }
    ]
   },
@@ -812,7 +812,7 @@
    "comp_id": 96,
    "accent": "#38bdf8",
    "logo": "https://assets.ileague.id/assets/img/competition-logo/96.png",
-   "current_week": 14,
+   "current_week": 15,
    "groups": [
     {
      "name": "Grup A",
@@ -1237,136 +1237,6 @@
    ],
    "matches": [
     {
-     "date": "2026-12-11",
-     "week": 13,
-     "home": "PSGC Ciamis",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/204.png",
-     "away": "PERSIRAJA BANDA ACEH",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/4.png",
-     "venue": "Stadion Galuh Ciamis",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 2
-    },
-    {
-     "date": "2026-12-11",
-     "week": 13,
-     "home": "PSIS SEMARANG",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/20.png",
-     "away": "PERSIKU KUDUS",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/49.png",
-     "venue": "Jatidiri",
-     "status": "finished",
-     "time": null,
-     "score_home": 4,
-     "score_away": 2
-    },
-    {
-     "date": "2026-12-11",
-     "week": 13,
-     "home": "PERSIKAD",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2208194.png",
-     "away": "PSMS MEDAN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1.png",
-     "venue": "Pakansari",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 3
-    },
-    {
-     "date": "2026-12-12",
-     "week": 13,
-     "home": "PSPS PEKANBARU",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2.png",
-     "away": "SEMEN PADANG FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/5.png",
-     "venue": "Kaharuddin Nasution",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-12",
-     "week": 13,
-     "home": "SUMSEL UNITED",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409089.png",
-     "away": "ADHYAKSA FC BEKASI",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1817798767.png",
-     "venue": "Gelora Sriwijaya Jakabaring",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-12",
-     "week": 13,
-     "home": "PERSIPURA JAYAPURA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/58.png",
-     "away": "PERSELA LAMONGAN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
-     "venue": "Brawijaya",
-     "status": "finished",
-     "time": null,
-     "score_home": 3,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-12",
-     "week": 13,
-     "home": "DE RED FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409314.png",
-     "away": "DELTRAS FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/35.png",
-     "venue": "Gelora 10 November",
-     "status": "finished",
-     "time": null,
-     "score_home": 3,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-12",
-     "week": 13,
-     "home": "KENDAL TORNADO FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
-     "away": "RANS Nusantara FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
-     "venue": "Sriwedari",
-     "status": "finished",
-     "time": null,
-     "score_home": 4,
-     "score_away": 2
-    },
-    {
-     "date": "2026-12-13",
-     "week": 13,
-     "home": "PSBS BIAK",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/181.png",
-     "away": "PERSIBA BALIKPAPAN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/41.png",
-     "venue": "Sriwedari",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 4
-    },
-    {
-     "date": "2026-12-13",
-     "week": 13,
-     "home": "PERSIS SOLO",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/67.png",
-     "away": "PS BARITO PUTERA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/133.png",
-     "venue": "Manahan",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 1
-    },
-    {
      "date": "2026-12-18",
      "week": 14,
      "home": "SEMEN PADANG FC",
@@ -1625,6 +1495,136 @@
      "time": "19:00",
      "score_home": null,
      "score_away": null
+    },
+    {
+     "date": "2027-01-15",
+     "week": 16,
+     "home": "PSGC Ciamis",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/204.png",
+     "away": "PERSIKAD",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2208194.png",
+     "venue": "Stadion Galuh Ciamis",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-16",
+     "week": 16,
+     "home": "DE RED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409314.png",
+     "away": "PERSIBA BALIKPAPAN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/41.png",
+     "venue": "Gelora 10 November",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-16",
+     "week": 16,
+     "home": "PERSIS SOLO",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/67.png",
+     "away": "PERSIPURA JAYAPURA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/58.png",
+     "venue": "Manahan",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-16",
+     "week": 16,
+     "home": "PSPS PEKANBARU",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2.png",
+     "away": "ADHYAKSA FC BEKASI",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1817798767.png",
+     "venue": "Kaharuddin Nasution",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-16",
+     "week": 16,
+     "home": "PSMS MEDAN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/1.png",
+     "away": "SEMEN PADANG FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/5.png",
+     "venue": "Stadion Utama Sumatera Utara",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-16",
+     "week": 16,
+     "home": "DELTRAS FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/35.png",
+     "away": "RANS Nusantara FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
+     "venue": "Gelora Delta",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-16",
+     "week": 16,
+     "home": "PERSIRAJA BANDA ACEH",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/4.png",
+     "away": "PERSIKU KUDUS",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/49.png",
+     "venue": "H. Dimurthala",
+     "status": "scheduled",
+     "time": "20:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-17",
+     "week": 16,
+     "home": "PSBS BIAK",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/181.png",
+     "away": "PERSELA LAMONGAN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
+     "venue": "Sriwedari",
+     "status": "scheduled",
+     "time": "15:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-17",
+     "week": 16,
+     "home": "PSIS SEMARANG",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/20.png",
+     "away": "SUMSEL UNITED",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409089.png",
+     "venue": "Jatidiri",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-17",
+     "week": 16,
+     "home": "PS BARITO PUTERA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/133.png",
+     "away": "KENDAL TORNADO FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
+     "venue": "17 Mei Banjarmasin",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
     }
    ],
    "top_scorers": [
@@ -1676,6 +1676,12 @@
    ],
    "news": [
     {
+     "title": "Catatan 4 Kemenangan Beruntun Terhenti, Sumsel United Fokus Ke Laga Berikutnya",
+     "date": "20 Desember 2026",
+     "time": "23:35",
+     "url": "https://ileague.id/news/detail/catatan-4-kemenangan-beruntun-terhenti-sumsel-united-fokus-ke-laga-berikutnya"
+    },
+    {
      "title": "Menang Besar Lawan Deltras FC, Kendal Tornado FC Tak Mau Jemawa",
      "date": "20 Desember 2026",
      "time": "05:42",
@@ -1698,12 +1704,6 @@
      "date": "13 Desember 2026",
      "time": "05:22",
      "url": "https://ileague.id/news/detail/hattrick-patrick-cruz-bawa-kendal-tornado-fc-kukuh-di-puncak"
-    },
-    {
-     "title": "Tekuk Adhyaksa FC Bekasi, Sumsel United Tembus 4 Besar",
-     "date": "13 Desember 2026",
-     "time": "05:16",
-     "url": "https://ileague.id/news/detail/tekuk-adhyaksa-fc-bekasi-sumsel-united-tembus-4-besar"
     }
    ]
   },
@@ -2713,7 +2713,7 @@
    "comp_id": 97,
    "accent": "#ec4899",
    "logo": "https://assets.ileague.id/assets/img/competition-logo/97.png",
-   "current_week": 11,
+   "current_week": 12,
    "groups": [
     {
      "name": "",
@@ -2844,45 +2844,6 @@
    ],
    "matches": [
     {
-     "date": "2026-12-16",
-     "week": 10,
-     "home": "PERSITA WOMEN",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851433.png",
-     "away": "PERSIJA JAKARTA WOMEN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
-     "venue": "Indomilk Arena",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 2
-    },
-    {
-     "date": "2026-12-16",
-     "week": 10,
-     "home": "GARUDAYAKSA FC WOMEN",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851431.png",
-     "away": "PERSIKAD WOMEN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
-     "venue": "Indomilk Arena",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-16",
-     "week": 10,
-     "home": "FC BEKASI CITY WOMEN",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851434.png",
-     "away": "DEWA UNITED FC WOMEN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851430.png",
-     "venue": "Indomilk Arena",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 1
-    },
-    {
      "date": "2026-12-20",
      "week": 11,
      "home": "DEWA UNITED FC WOMEN",
@@ -2954,6 +2915,45 @@
      "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851433.png",
      "away": "GARUDAYAKSA FC WOMEN",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851431.png",
+     "venue": "Indomilk Arena",
+     "status": "scheduled",
+     "time": "19:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-03",
+     "week": 13,
+     "home": "FC BEKASI CITY WOMEN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851434.png",
+     "away": "PERSIJA JAKARTA WOMEN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
+     "venue": "Indomilk Arena",
+     "status": "scheduled",
+     "time": "07:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-03",
+     "week": 13,
+     "home": "DEWA UNITED FC WOMEN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851430.png",
+     "away": "GARUDAYAKSA FC WOMEN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851431.png",
+     "venue": "Indomilk Arena",
+     "status": "scheduled",
+     "time": "15:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-03",
+     "week": 13,
+     "home": "PERSITA WOMEN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851433.png",
+     "away": "PERSIKAD WOMEN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
      "venue": "Indomilk Arena",
      "status": "scheduled",
      "time": "19:00",
