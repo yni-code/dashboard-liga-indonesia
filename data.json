@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:37:42+07:00",
+ "generated_at": "2026-12-20T17:48:07+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -137,6 +137,26 @@
       },
       {
        "pos": 7,
+       "club": "BHAYANGKARA LAMPUNG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
+       "played": 15,
+       "won": 5,
+       "drawn": 8,
+       "lost": 2,
+       "gf": 17,
+       "ga": 16,
+       "gd": 1,
+       "points": 23,
+       "form": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "L"
+       ]
+      },
+      {
+       "pos": 8,
        "club": "JAVA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
        "played": 15,
@@ -157,43 +177,23 @@
        "deduction": -2
       },
       {
-       "pos": 8,
+       "pos": 9,
        "club": "BORNEO FC SAMARINDA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/192.png",
-       "played": 13,
+       "played": 14,
        "won": 6,
        "drawn": 2,
-       "lost": 5,
-       "gf": 16,
-       "ga": 15,
-       "gd": 1,
-       "points": 20,
-       "form": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "D"
-       ]
-      },
-      {
-       "pos": 9,
-       "club": "BHAYANGKARA LAMPUNG FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
-       "played": 14,
-       "won": 4,
-       "drawn": 8,
-       "lost": 2,
+       "lost": 6,
        "gf": 16,
        "ga": 16,
        "gd": 0,
        "points": 20,
        "form": [
-        "D",
-        "W",
-        "D",
         "L",
-        "W"
+        "W",
+        "W",
+        "W",
+        "L"
        ]
       },
       {
@@ -597,10 +597,10 @@
      "away": "BORNEO FC SAMARINDA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/192.png",
      "venue": "PKOR Sumpah Pemuda",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
     },
     {
      "date": "2026-12-20",
@@ -839,9 +839,9 @@
        "gd": 12,
        "points": 32,
        "form": [
-        "L",
         "W",
-        "D",
+        "W",
+        "L",
         "W",
         "D"
        ]
@@ -1878,18 +1878,18 @@
        "pos": 1,
        "club": "GRESIK UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/69.png",
-       "played": 9,
-       "won": 5,
+       "played": 10,
+       "won": 6,
        "drawn": 4,
        "lost": 0,
-       "gf": 14,
+       "gf": 15,
        "ga": 5,
-       "gd": 9,
-       "points": 19,
+       "gd": 10,
+       "points": 22,
        "form": [
         "W",
-        "D",
         "W",
+        "D",
         "W",
         "W"
        ]
@@ -1918,20 +1918,20 @@
        "pos": 3,
        "club": "PUTRA SANG FAJAR FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png",
-       "played": 9,
+       "played": 10,
        "won": 5,
        "drawn": 1,
-       "lost": 3,
+       "lost": 4,
        "gf": 11,
-       "ga": 9,
-       "gd": 2,
+       "ga": 10,
+       "gd": 1,
        "points": 16,
        "form": [
         "L",
+        "L",
         "W",
         "L",
-        "L",
-        "D"
+        "L"
        ]
       },
       {
@@ -2394,10 +2394,10 @@
      "away": "PUTRA SANG FAJAR FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png",
      "venue": "Gelora Joko Samudro",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
     },
     {
      "date": "2026-12-21",
