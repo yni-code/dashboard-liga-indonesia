@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:05:47+07:00",
+ "generated_at": "2026-12-20T17:16:15+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1956,6 +1956,26 @@
       },
       {
        "pos": 5,
+       "club": "PERSINGA NGAWI",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png",
+       "played": 10,
+       "won": 3,
+       "drawn": 3,
+       "lost": 4,
+       "gf": 11,
+       "ga": 11,
+       "gd": 0,
+       "points": 12,
+       "form": [
+        "W",
+        "W",
+        "D",
+        "L",
+        "D"
+       ]
+      },
+      {
+       "pos": 6,
        "club": "PERSIBA BANTUL",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png",
        "played": 9,
@@ -1972,26 +1992,6 @@
         "W",
         "L",
         "W"
-       ]
-      },
-      {
-       "pos": 6,
-       "club": "PERSINGA NGAWI",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png",
-       "played": 9,
-       "won": 2,
-       "drawn": 3,
-       "lost": 4,
-       "gf": 9,
-       "ga": 11,
-       "gd": -2,
-       "points": 9,
-       "form": [
-        "W",
-        "D",
-        "L",
-        "D",
-        "L"
        ]
       },
       {
@@ -2018,20 +2018,20 @@
        "pos": 8,
        "club": "PERSIPA",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1813607788.png",
-       "played": 9,
+       "played": 10,
        "won": 1,
        "drawn": 4,
-       "lost": 4,
+       "lost": 5,
        "gf": 7,
-       "ga": 14,
-       "gd": -7,
+       "ga": 16,
+       "gd": -9,
        "points": 4,
        "form": [
+        "L",
         "D",
         "L",
         "W",
-        "D",
-        "L"
+        "D"
        ],
        "deduction": -3
       }
