@@ -213,8 +213,8 @@ function renderMatches(league) {
     box.innerHTML = `<div class="match-empty">Belum ada jadwal terdekat</div>`;
     return;
   }
-  $("side-column").classList.toggle("many-matches", shown.length > 4);
-  box.classList.toggle("compact", shown.length > 4);
+  $("side-column").classList.toggle("many-matches", shown.length >= 4);
+  box.classList.toggle("compact", shown.length >= 4);
   box.innerHTML = shown.map((m, i) => `
     <div class="match-row" style="animation-delay:${i * 60}ms">
       <span class="match-team home${longClass(m.home, 18)}">${esc(m.home)}</span>
