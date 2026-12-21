@@ -484,3 +484,8 @@ if (params.get("poll") !== "0") {
   });
   setInterval(arm, 20000);
 })();
+
+/* ---------- Refresh halaman tiap 25 menit (permintaan user) ---------- */
+if (params.get("static") !== "1") {
+  setTimeout(() => location.reload(), 25 * 60 * 1000);
+}
