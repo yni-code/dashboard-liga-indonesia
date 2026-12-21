@@ -242,6 +242,12 @@ def current_week(page):
     return int(m.group(1)) if m else None
 
 
+# Foto manual dari user untuk pemain yang halaman ileague.id-nya error.
+MANUAL_PHOTOS = {
+    "balŠa_sekulic": "https://assets.ileague.id/uploads/images/player/95/11/PE26011898.jpg",
+}
+
+
 def parse_top_scorers(home_page, slug, club_by_logo, photo_cache):
     start = home_page.find('id="goals"')
     if start < 0:
@@ -269,7 +275,7 @@ def parse_top_scorers(home_page, slug, club_by_logo, photo_cache):
         club_logo_match = re.search(r'<img[^>]+src="([^"]+)"', anchor)
         club_logo = club_logo_match.group(1) if club_logo_match else None
         club_info = club_by_logo.get(logo_id(club_logo), {})
-        photo = photo_cache.get(player_slug)  # sudah terverifikasi run lalu
+        photo = MANUAL_PHOTOS.get(player_slug) or photo_cache.get(player_slug)
         if photo is None:
             if int(pos) == 1 and hero_photo:
                 photo = hero_photo
