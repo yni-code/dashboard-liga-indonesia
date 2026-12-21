@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:38:07+07:00",
+ "generated_at": "2026-12-21T17:48:50+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -2162,41 +2162,41 @@
       },
       {
        "pos": 7,
-       "club": "PERSINAB FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png",
-       "played": 9,
+       "club": "PS. NGADA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png",
+       "played": 10,
        "won": 1,
        "drawn": 5,
-       "lost": 3,
-       "gf": 8,
-       "ga": 15,
-       "gd": -7,
+       "lost": 4,
+       "gf": 14,
+       "ga": 25,
+       "gd": -11,
        "points": 8,
        "form": [
-        "D",
-        "L",
         "W",
         "L",
-        "D"
+        "L",
+        "D",
+        "L"
        ]
       },
       {
        "pos": 8,
-       "club": "PS. NGADA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png",
-       "played": 9,
-       "won": 0,
+       "club": "PERSINAB FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png",
+       "played": 10,
+       "won": 1,
        "drawn": 5,
        "lost": 4,
-       "gf": 13,
-       "ga": 25,
-       "gd": -12,
-       "points": 5,
+       "gf": 8,
+       "ga": 16,
+       "gd": -8,
+       "points": 8,
        "form": [
-        "L",
         "L",
         "D",
         "L",
+        "W",
         "L"
        ]
       }
@@ -2454,6 +2454,19 @@
     {
      "date": "2026-12-21",
      "week": 10,
+     "home": "PERSINAB FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png",
+     "away": "PS. NGADA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png",
+     "venue": "Brawijaya",
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 1
+    },
+    {
+     "date": "2026-12-21",
+     "week": 10,
      "home": "PERSIPANI PANIAI",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408341.png",
      "away": "PERSEKABPAS",
@@ -2463,19 +2476,6 @@
      "time": null,
      "score_home": 0,
      "score_away": 1
-    },
-    {
-     "date": "2026-12-21",
-     "week": 10,
-     "home": "PERSINAB FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517664.png",
-     "away": "PS. NGADA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/248.png",
-     "venue": "Brawijaya",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
     },
     {
      "date": "2026-12-21",
