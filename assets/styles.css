@@ -266,7 +266,7 @@ html, body {
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .scorer-hero .hero-goals { font-size: 25px; font-weight: 800; color: #4ade80; margin-top: 5px; }
 
-.scorer-list { display: flex; flex-direction: column; justify-content: space-between; }
+.scorer-list { display: flex; flex-direction: column; justify-content: center; gap: 4px; }
 .scorer-row {
   display: grid; grid-template-columns: 36px 72px minmax(0, 1fr) 62px;
   align-items: center; gap: 14px;
