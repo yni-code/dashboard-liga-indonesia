@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:26:17+07:00",
+ "generated_at": "2026-12-21T21:18:40+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -2102,6 +2102,26 @@
       },
       {
        "pos": 4,
+       "club": "PERSIKUTIM PATRIOT UNITED",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408207.png",
+       "played": 10,
+       "won": 3,
+       "drawn": 4,
+       "lost": 3,
+       "gf": 15,
+       "ga": 13,
+       "gd": 2,
+       "points": 13,
+       "form": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 5,
        "club": "PERSIPANI PANIAI",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408341.png",
        "played": 10,
@@ -2121,43 +2141,23 @@
        ]
       },
       {
-       "pos": 5,
+       "pos": 6,
        "club": "DONGGALA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
-       "played": 9,
+       "played": 10,
        "won": 2,
        "drawn": 4,
-       "lost": 3,
-       "gf": 20,
-       "ga": 18,
-       "gd": 2,
-       "points": 10,
-       "form": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "D"
-       ]
-      },
-      {
-       "pos": 6,
-       "club": "PERSIKUTIM PATRIOT UNITED",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2408207.png",
-       "played": 9,
-       "won": 2,
-       "drawn": 4,
-       "lost": 3,
-       "gf": 13,
-       "ga": 12,
+       "lost": 4,
+       "gf": 21,
+       "ga": 20,
        "gd": 1,
        "points": 10,
        "form": [
         "L",
         "L",
-        "D",
         "W",
-        "D"
+        "D",
+        "W"
        ]
       },
       {
@@ -2485,10 +2485,10 @@
      "away": "DONGGALA UNITED FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
      "venue": "Kudungga Sangatta",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 1
     },
     {
      "date": "2027-01-05",
@@ -2651,7 +2651,7 @@
      "club": "DONGGALA UNITED FC",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/301.png",
      "photo": "https://assets.ileague.id/uploads/images/player/101/301/PE1819364929.jpg",
-     "goals": 7
+     "goals": 8
     },
     {
      "pos": 3,
@@ -4016,31 +4016,31 @@
    ],
    "news": [
     {
-     "title": "Ricky Nelson Jaga Daya Saing Persija Women Menuju Target Musim Ini",
-     "date": "19 Desember 2026",
+     "title": "19 December 2026 19:27 Read More",
+     "date": "19 December 2026",
      "time": "19:27",
      "url": "https://ileague.id/news/detail/ricky-nelson-jaga-daya-saing-persija-women-menuju-target-musim-ini"
     },
     {
-     "title": "Persija Women Bidik Kemenangan Keempat Beruntun",
-     "date": "12 Desember 2026",
+     "title": "Persija Women Target Fourth Consecutive Victory",
+     "date": "12 December 2026",
      "time": "06:07",
      "url": "https://ileague.id/news/detail/persija-women-bidik-kemenangan-keempat-beruntun"
     },
     {
-     "title": "Vivi Oktavia Jalani Peran Baru dan Sumbang Gol untuk Timnas Wanita Indonesia",
+     "title": "30 November 2026 20:26 Read More",
      "date": "30 November 2026",
      "time": "20:26",
      "url": "https://ileague.id/news/detail/vivi-oktavia-jalani-peran-baru-dan-sumbang-gol-untuk-timnas-wanita-indonesia"
     },
     {
-     "title": "Persita Women Bangga Dua Pemainnya Dipanggil Timnas Wanita Indonesia",
+     "title": "25 November 2026 18:43 Read More",
      "date": "25 November 2026",
      "time": "18:43",
      "url": "https://ileague.id/news/detail/persita-women-bangga-dua-pemainnya-dipanggil-timnas-wanita-indonesia"
     },
     {
-     "title": "Persita Women Fokus Benahi Kombinasi Serangan dan Penyelesaian Akhir",
+     "title": "Persita Women Focus on Improving Attacking Combinations and Finishing",
      "date": "24 November 2026",
      "time": "07:06",
      "url": "https://ileague.id/news/detail/persita-women-fokus-benahi-kombinasi-serangan-dan-penyelesaian-akhir"
