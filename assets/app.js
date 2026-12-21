@@ -93,6 +93,9 @@ function zoneClass(leagueKey, pos, total) {
     case "women":
       if (pos <= 4) return "zone-up"; // semifinal
       return "";
+    case "cup":
+      if (pos === 1) return "zone-up"; // juara grup lolos 12 besar
+      return "";
     default:
       return "";
   }
@@ -105,6 +108,7 @@ const ZONE_LEGENDS = {
   ],
   nusantara: [["#22c55e", "Babak 8 besar"], ["#f59e0b", "Peluang 3 terbaik"]],
   women: [["#22c55e", "Zona semifinal"]],
+  cup: [["#22c55e", "Juara grup • lolos 12 besar"]],
 };
 
 /* ---------- Render ---------- */
@@ -141,6 +145,30 @@ function standingsRow(league, row, total, leaderPoints, delay, twoCol) {
 }
 
 function renderStandings(league, group) {
+  if (league.key === "cup") {
+    $("standings-group").textContent = `${league.groups.length} Grup • Fase Grup`;
+    $("standings").innerHTML =
+      `<div class="cup-grid">` +
+      league.groups.map((g, gi) =>
+        `<div class="cup-group">
+           <div class="cup-group-name">${esc(g.name)}</div>` +
+           g.standings.map((row) =>
+             `<div class="cup-row ${row.pos === 1 ? "zone-up" : ""}">
+                <span class="st-pos">${row.pos}</span>
+                <img class="st-logo" src="${esc(row.logo)}" alt=""
+                     onerror="__imgRetry(this)">
+                <span class="st-club${longClass(row.club, 13)}">${esc(row.club)}</span>
+                <span class="st-num">${row.played}</span>
+                <span class="st-points">${row.points}</span>
+              </div>`).join("") +
+        `</div>`).join("") +
+      `</div>`;
+    $("zone-legend").innerHTML = (ZONE_LEGENDS.cup || [])
+      .map(([color, label]) =>
+        `<span><i style="background:${color}"></i>${esc(label)}</span>`)
+      .join("");
+    return;
+  }
   const rows = group.standings;
   const leaderPoints = rows.length ? rows[0].points : 0;
   $("standings-group").textContent = league.groups.length > 1
@@ -320,9 +348,10 @@ function render(animate) {
     logoEl.style.visibility = "visible";
     logoEl.src = league.logo;
   }
-  $("league-subtitle").textContent =
-    league.full_name + (group.name ? ` • ${group.name}` : "") +
-    (league.current_week ? ` • Pekan ${league.current_week}` : "");
+  $("league-subtitle").textContent = league.key === "cup"
+    ? league.full_name + " • Fase Grup"
+    : league.full_name + (group.name ? ` • ${group.name}` : "") +
+      (league.current_week ? ` • Pekan ${league.current_week}` : "");
   $("league-accent").style.background = league.accent;
   $("progress").style.background = league.accent;
   $("league-segments").innerHTML = state.data.leagues.map((l, i) =>
@@ -363,7 +392,7 @@ function advance() {
   const league = currentLeague();
   const groupIdx = (state.groupIndex[league.key] || 0) % league.groups.length;
   state.startedAt = Date.now();
-  if (groupIdx < league.groups.length - 1) {
+  if (league.key !== "cup" && groupIdx < league.groups.length - 1) {
     // Masih ada grup lain di liga ini: hanya klasemen yang slide.
     state.groupIndex[league.key] = groupIdx + 1;
     renderGroupSlide();
@@ -378,7 +407,8 @@ function advance() {
 setInterval(() => {
   if (!state.data || params.get("static") === "1") return;
   const elapsed = Date.now() - state.startedAt;
-  const groups = currentLeague().groups.length;
+  const league = currentLeague();
+  const groups = league.key === "cup" ? 1 : league.groups.length;
   const duration = groups > 1 ? GROUP_TOTAL_MS / groups : ROTATE_MS;
   $("progress").style.width = Math.min(100, (elapsed / duration) * 100) + "%";
   if (elapsed >= duration) advance();

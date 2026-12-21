@@ -63,6 +63,14 @@ LEAGUES = [
         "accent": "#f59e0b",
     },
     {
+        "key": "cup",
+        "name": "I.League Cup",
+        "full_name": "I.League Cup 2026-2027",
+        "slug": "I.LEAGUE_CUP_2026-2027",
+        "comp_id": 102,
+        "accent": "#f43f5e",
+    },
+    {
         "key": "women",
         "name": "Women's League",
         "full_name": "Indonesia Women's League 2026-27",
@@ -352,6 +360,10 @@ def build_league(cfg, existing_league):
 
     table_page = fetch(f"{BASE}/table/index/{slug}")
     groups, club_by_logo = parse_standings(table_page)
+    if len(groups) > 1:
+        for i, group in enumerate(groups):
+            if not group["name"]:
+                group["name"] = f"Grup {chr(65 + i)}"
     time.sleep(0.3)
 
     fixtures_page = fetch(f"{BASE}/fixtures/index/{slug}")

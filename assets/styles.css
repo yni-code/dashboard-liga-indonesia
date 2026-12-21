@@ -356,3 +356,18 @@ html, body {
   animation: row-in .6s ease both;
 }
 #bgm-hint.hidden { display: none; }
+
+/* ---------- I.League Cup: 12 grup mini ---------- */
+.cup-grid { display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 10px 26px; height: 100%; align-content: space-evenly; }
+.cup-group-name { font-size: 19px; font-weight: 800; letter-spacing: 2px;
+  color: #f43f5e; margin-bottom: 5px; }
+.cup-row { display: grid; grid-template-columns: 28px 36px minmax(0,1fr) 34px 44px;
+  align-items: center; gap: 10px; padding: 4px 8px; border-radius: 9px;
+  font-size: 20px; }
+.cup-row .st-logo { width: 32px; height: 32px; }
+.cup-row .st-club { font-size: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cup-row .st-club.long { font-size: 16px; letter-spacing: -.3px; }
+.cup-row .st-points { font-size: 26px; }
+.cup-row.zone-up { background: rgba(34, 197, 94, .13);
+  box-shadow: inset 4px 0 0 #22c55e; }

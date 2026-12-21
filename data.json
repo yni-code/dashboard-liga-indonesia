@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:48:48+07:00",
+ "generated_at": "2026-12-21T15:39:19+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -2711,6 +2711,1159 @@
      "date": "30 November 2026",
      "time": "23:24",
      "url": "https://ileague.id/news/detail/gresik-united-berhasil-menang-comeback-lagi"
+    }
+   ]
+  },
+  {
+   "key": "cup",
+   "name": "I.League Cup",
+   "full_name": "I.League Cup 2026-2027",
+   "slug": "I.LEAGUE_CUP_2026-2027",
+   "comp_id": 102,
+   "accent": "#f43f5e",
+   "logo": "https://assets.ileague.id/assets/img/competition-logo/102.png",
+   "current_week": 1,
+   "groups": [
+    {
+     "name": "Grup A",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "PERSIJA JAKARTA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/12.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 1,
+       "lost": 0,
+       "gf": 8,
+       "ga": 1,
+       "gd": 7,
+       "points": 4,
+       "form": [
+        "W",
+        "D"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "SUMSEL UNITED",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2409089.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 2,
+       "ga": 8,
+       "gd": -6,
+       "points": 3,
+       "form": [
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PSMS MEDAN",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 1,
+       "lost": 1,
+       "gf": 2,
+       "ga": 3,
+       "gd": -1,
+       "points": 1,
+       "form": [
+        "L",
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup B",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "BHAYANGKARA LAMPUNG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/30.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 1,
+       "lost": 0,
+       "gf": 4,
+       "ga": 2,
+       "gd": 2,
+       "points": 4,
+       "form": [
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PSPS PEKANBARU",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 4,
+       "ga": 3,
+       "gd": 1,
+       "points": 3,
+       "form": [
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "SEMEN PADANG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/5.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 1,
+       "lost": 1,
+       "gf": 1,
+       "ga": 4,
+       "gd": -3,
+       "points": 1,
+       "form": [
+        "L",
+        "D"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup C",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "DEWA UNITED BANTEN FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/209.png",
+       "played": 2,
+       "won": 2,
+       "drawn": 0,
+       "lost": 0,
+       "gf": 7,
+       "ga": 2,
+       "gd": 5,
+       "points": 6,
+       "form": [
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PERSITA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/15.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 5,
+       "ga": 3,
+       "gd": 2,
+       "points": 3,
+       "form": [
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PERSIRAJA BANDA ACEH",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/4.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 0,
+       "lost": 2,
+       "gf": 1,
+       "ga": 8,
+       "gd": -7,
+       "points": 0,
+       "form": [
+        "L",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup D",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "JAVA UNITED FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1819851379.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 5,
+       "ga": 1,
+       "gd": 4,
+       "points": 3,
+       "form": [
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PSIS SEMARANG",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/20.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 2,
+       "ga": 2,
+       "gd": 0,
+       "points": 3,
+       "form": [
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "ADHYAKSA FC BEKASI",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1817798767.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 2,
+       "ga": 6,
+       "gd": -4,
+       "points": 3,
+       "form": [
+        "W",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup E",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "PERSIKAD",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2208194.png",
+       "played": 2,
+       "won": 2,
+       "drawn": 0,
+       "lost": 0,
+       "gf": 10,
+       "ga": 2,
+       "gd": 8,
+       "points": 6,
+       "form": [
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PSIM YOGYAKARTA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/27.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 2,
+       "ga": 5,
+       "gd": -3,
+       "points": 3,
+       "form": [
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PERSIKU KUDUS",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/49.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 0,
+       "lost": 2,
+       "gf": 3,
+       "ga": 8,
+       "gd": -5,
+       "points": 0,
+       "form": [
+        "L",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup F",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "GARUDAYAKSA FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1814914856.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 1,
+       "lost": 0,
+       "gf": 3,
+       "ga": 1,
+       "gd": 2,
+       "points": 4,
+       "form": [
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PSS SLEMAN",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/23.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 6,
+       "ga": 2,
+       "gd": 4,
+       "points": 3,
+       "form": [
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PSGC Ciamis",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/204.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 1,
+       "lost": 1,
+       "gf": 1,
+       "ga": 7,
+       "gd": -6,
+       "points": 1,
+       "form": [
+        "D",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup G",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "KENDAL TORNADO FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2408179.png",
+       "played": 2,
+       "won": 2,
+       "drawn": 0,
+       "lost": 0,
+       "gf": 10,
+       "ga": 2,
+       "gd": 8,
+       "points": 6,
+       "form": [
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PERSEBAYA SURABAYA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/280.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 7,
+       "ga": 3,
+       "gd": 4,
+       "points": 3,
+       "form": [
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PSBS BIAK",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/181.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 0,
+       "lost": 2,
+       "gf": 0,
+       "ga": 12,
+       "gd": -12,
+       "points": 0,
+       "form": [
+        "L",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup H",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "PERSIK KEDIRI",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/37.png",
+       "played": 2,
+       "won": 2,
+       "drawn": 0,
+       "lost": 0,
+       "gf": 5,
+       "ga": 0,
+       "gd": 5,
+       "points": 6,
+       "form": [
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PERSIS SOLO",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/67.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 3,
+       "ga": 2,
+       "gd": 1,
+       "points": 3,
+       "form": [
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "DELTRAS FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/35.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 0,
+       "lost": 2,
+       "gf": 0,
+       "ga": 6,
+       "gd": -6,
+       "points": 0,
+       "form": [
+        "L",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup I",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "MADURA UNITED FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/40.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 1,
+       "lost": 0,
+       "gf": 7,
+       "ga": 4,
+       "gd": 3,
+       "points": 4,
+       "form": [
+        "W",
+        "D"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PERSELA LAMONGAN",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/31.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 1,
+       "lost": 0,
+       "gf": 4,
+       "ga": 2,
+       "gd": 2,
+       "points": 4,
+       "form": [
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PERSIJAP JEPARA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/21.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 0,
+       "lost": 2,
+       "gf": 2,
+       "ga": 7,
+       "gd": -5,
+       "points": 0,
+       "form": [
+        "L",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup J",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "BALI UNITED FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/71.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 1,
+       "lost": 0,
+       "gf": 7,
+       "ga": 2,
+       "gd": 5,
+       "points": 4,
+       "form": [
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PS BARITO PUTERA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/133.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 2,
+       "lost": 0,
+       "gf": 2,
+       "ga": 2,
+       "gd": 0,
+       "points": 2,
+       "form": [
+        "D",
+        "D"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PERSIBA BALIKPAPAN",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/41.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 1,
+       "lost": 1,
+       "gf": 2,
+       "ga": 7,
+       "gd": -5,
+       "points": 1,
+       "form": [
+        "D",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup K",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "PSM MAKASSAR",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/50.png",
+       "played": 2,
+       "won": 2,
+       "drawn": 0,
+       "lost": 0,
+       "gf": 5,
+       "ga": 2,
+       "gd": 3,
+       "points": 6,
+       "form": [
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PERSIPURA JAYAPURA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/58.png",
+       "played": 1,
+       "won": 0,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 2,
+       "ga": 3,
+       "gd": -1,
+       "points": 0,
+       "form": [
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "DE RED FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2409314.png",
+       "played": 1,
+       "won": 0,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 0,
+       "ga": 2,
+       "gd": -2,
+       "points": 0,
+       "form": [
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup L",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "AREMA FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/32.png",
+       "played": 2,
+       "won": 2,
+       "drawn": 0,
+       "lost": 0,
+       "gf": 8,
+       "ga": 1,
+       "gd": 7,
+       "points": 6,
+       "form": [
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "RANS Nusantara FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/217.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 1,
+       "ga": 4,
+       "gd": -3,
+       "points": 3,
+       "form": [
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "ISENMULANG KALTENG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2409755.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 0,
+       "lost": 2,
+       "gf": 1,
+       "ga": 5,
+       "gd": -4,
+       "points": 0,
+       "form": [
+        "L",
+        "L"
+       ]
+      }
+     ]
+    }
+   ],
+   "matches": [
+    {
+     "date": "2026-11-03",
+     "week": 1,
+     "home": "PSMS MEDAN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1.png",
+     "away": "PERSIJA JAKARTA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/12.png",
+     "venue": "Stadion Utama Sumatera Utara",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 1
+    },
+    {
+     "date": "2026-11-03",
+     "week": 1,
+     "home": "DEWA UNITED BANTEN FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/209.png",
+     "away": "PERSITA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/15.png",
+     "venue": "Banten International Stadium",
+     "status": "finished",
+     "time": null,
+     "score_home": 3,
+     "score_away": 1
+    },
+    {
+     "date": "2026-11-03",
+     "week": 1,
+     "home": "KENDAL TORNADO FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2408179.png",
+     "away": "PERSEBAYA SURABAYA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/280.png",
+     "venue": "Sriwedari",
+     "status": "finished",
+     "time": null,
+     "score_home": 3,
+     "score_away": 2
+    },
+    {
+     "date": "2026-11-03",
+     "week": 1,
+     "home": "PERSELA LAMONGAN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/31.png",
+     "away": "PERSIJAP JEPARA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/21.png",
+     "venue": "Surajaya",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 0
+    },
+    {
+     "date": "2026-11-03",
+     "week": 1,
+     "home": "DE RED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2409314.png",
+     "away": "PSM MAKASSAR",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/50.png",
+     "venue": "Gelora 10 November",
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 2
+    },
+    {
+     "date": "2026-11-03",
+     "week": 1,
+     "home": "RANS Nusantara FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/217.png",
+     "away": "AREMA FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/32.png",
+     "venue": "Kanjuruhan",
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 4
+    },
+    {
+     "date": "2026-11-04",
+     "week": 1,
+     "home": "PSPS PEKANBARU",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2.png",
+     "away": "BHAYANGKARA LAMPUNG FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/30.png",
+     "venue": "Kaharuddin Nasution",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 3
+    },
+    {
+     "date": "2026-11-04",
+     "week": 1,
+     "home": "JAVA UNITED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1819851379.png",
+     "away": "ADHYAKSA FC BEKASI",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1817798767.png",
+     "venue": "Jatidiri",
+     "status": "finished",
+     "time": null,
+     "score_home": 5,
+     "score_away": 0
+    },
+    {
+     "date": "2026-11-04",
+     "week": 1,
+     "home": "PERSIKAD",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2208194.png",
+     "away": "PERSIKU KUDUS",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/49.png",
+     "venue": "Pakansari",
+     "status": "finished",
+     "time": null,
+     "score_home": 6,
+     "score_away": 2
+    },
+    {
+     "date": "2026-11-04",
+     "week": 1,
+     "home": "PSS SLEMAN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/23.png",
+     "away": "PSGC Ciamis",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/204.png",
+     "venue": "Maguwoharjo",
+     "status": "finished",
+     "time": null,
+     "score_home": 6,
+     "score_away": 0
+    },
+    {
+     "date": "2026-11-04",
+     "week": 1,
+     "home": "PERSIK KEDIRI",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/37.png",
+     "away": "PERSIS SOLO",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/67.png",
+     "venue": "Brawijaya",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 0
+    },
+    {
+     "date": "2026-11-04",
+     "week": 1,
+     "home": "PERSIBA BALIKPAPAN",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/41.png",
+     "away": "BALI UNITED FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/71.png",
+     "venue": "Manahan",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 6
+    },
+    {
+     "date": "2026-11-24",
+     "week": 2,
+     "home": "PERSIJA JAKARTA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/12.png",
+     "away": "SUMSEL UNITED",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2409089.png",
+     "venue": "Sultan Agung",
+     "status": "finished",
+     "time": null,
+     "score_home": 7,
+     "score_away": 0
+    },
+    {
+     "date": "2026-11-24",
+     "week": 2,
+     "home": "BHAYANGKARA LAMPUNG FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/30.png",
+     "away": "SEMEN PADANG FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/5.png",
+     "venue": "PKOR Sumpah Pemuda",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 1
+    },
+    {
+     "date": "2026-11-24",
+     "week": 2,
+     "home": "PERSIRAJA BANDA ACEH",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/4.png",
+     "away": "DEWA UNITED BANTEN FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/209.png",
+     "venue": "Harapan Bangsa",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 4
+    },
+    {
+     "date": "2026-11-24",
+     "week": 2,
+     "home": "GARUDAYAKSA FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1814914856.png",
+     "away": "PSS SLEMAN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/23.png",
+     "venue": "Pakansari",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 0
+    },
+    {
+     "date": "2026-11-24",
+     "week": 2,
+     "home": "PERSEBAYA SURABAYA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/280.png",
+     "away": "PSBS BIAK",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/181.png",
+     "venue": "Gelora Bung Tomo",
+     "status": "finished",
+     "time": null,
+     "score_home": 5,
+     "score_away": 0
+    },
+    {
+     "date": "2026-11-24",
+     "week": 2,
+     "home": "MADURA UNITED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/40.png",
+     "away": "PERSELA LAMONGAN",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/31.png",
+     "venue": "Gelora Madura Ratu Pamelingan",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 2
+    },
+    {
+     "date": "2026-11-25",
+     "week": 2,
+     "home": "ADHYAKSA FC BEKASI",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1817798767.png",
+     "away": "PSIS SEMARANG",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/20.png",
+     "venue": "Patriot Chandra Bhaga",
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 1
+    },
+    {
+     "date": "2026-11-25",
+     "week": 2,
+     "home": "PERSIKU KUDUS",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/49.png",
+     "away": "PSIM YOGYAKARTA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/27.png",
+     "venue": "Surajaya",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 2
+    },
+    {
+     "date": "2026-11-25",
+     "week": 2,
+     "home": "DELTRAS FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/35.png",
+     "away": "PERSIK KEDIRI",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/37.png",
+     "venue": "Gelora Delta",
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 3
+    },
+    {
+     "date": "2026-11-25",
+     "week": 2,
+     "home": "BALI UNITED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/71.png",
+     "away": "PS BARITO PUTERA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/133.png",
+     "venue": "Kapten I Wayan Dipta",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 1
+    },
+    {
+     "date": "2026-11-25",
+     "week": 2,
+     "home": "PSM MAKASSAR",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/50.png",
+     "away": "PERSIPURA JAYAPURA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/58.png",
+     "venue": "Gelora B. J. Habibie",
+     "status": "finished",
+     "time": null,
+     "score_home": 3,
+     "score_away": 2
+    },
+    {
+     "date": "2026-11-25",
+     "week": 2,
+     "home": "AREMA FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/32.png",
+     "away": "ISENMULANG KALTENG FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2409755.png",
+     "venue": "Kanjuruhan",
+     "status": "finished",
+     "time": null,
+     "score_home": 4,
+     "score_away": 1
+    },
+    {
+     "date": "2027-01-12",
+     "week": 1,
+     "home": "AREMA FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/32.png",
+     "away": "DEWA UNITED BANTEN FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/209.png",
+     "venue": "Kanjuruhan",
+     "status": "scheduled",
+     "time": "16:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-12",
+     "week": 1,
+     "home": "PERSIJA JAKARTA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/12.png",
+     "away": "BALI UNITED FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/71.png",
+     "venue": "Patriot Chandra Bhaga",
+     "status": "scheduled",
+     "time": "19:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-12",
+     "week": 1,
+     "home": "PERSIKAD",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2208194.png",
+     "away": "PERSIK KEDIRI",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/37.png",
+     "venue": "Pakansari",
+     "status": "scheduled",
+     "time": "19:30",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-13",
+     "week": 1,
+     "home": "PSM MAKASSAR",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/50.png",
+     "away": "BHAYANGKARA LAMPUNG FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/30.png",
+     "venue": "Gelora B. J. Habibie",
+     "status": "scheduled",
+     "time": "16:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-13",
+     "week": 1,
+     "home": "KENDAL TORNADO FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2408179.png",
+     "away": "JAVA UNITED FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1819851379.png",
+     "venue": "Sriwedari",
+     "status": "scheduled",
+     "time": "16:00",
+     "score_home": null,
+     "score_away": null
+    },
+    {
+     "date": "2027-01-13",
+     "week": 1,
+     "home": "MADURA UNITED FC",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/40.png",
+     "away": "GARUDAYAKSA FC",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1814914856.png",
+     "venue": "Gelora Madura Ratu Pamelingan",
+     "status": "scheduled",
+     "time": "19:30",
+     "score_home": null,
+     "score_away": null
+    }
+   ],
+   "top_scorers": [
+    {
+     "pos": 1,
+     "name": "DENILSON JR",
+     "slug": "denilson_pereira_junior",
+     "club": "DEWA UNITED BANTEN FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/209.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/102/209/PE26044622.jpg",
+     "goals": 5
+    },
+    {
+     "pos": 2,
+     "name": "OTUSANYA",
+     "slug": "oluwasegun_samuel_otusanya",
+     "club": "AREMA FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/32.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/102/32/PE26150775.jpg",
+     "goals": 4
+    },
+    {
+     "pos": 3,
+     "name": "G. FRANCA",
+     "slug": "gustavo_evaristo_de_franca",
+     "club": "PERSIKAD",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2208194.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/102/2208194/PE26113026.jpg",
+     "goals": 4
+    },
+    {
+     "pos": 4,
+     "name": "G. TOCANTINS",
+     "slug": "gustavo_henrique_barbosa_freire",
+     "club": "PSS SLEMAN",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/23.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/102/23/PE22223115.jpg",
+     "goals": 4
+    },
+    {
+     "pos": 5,
+     "name": "G. FRANÇA",
+     "slug": "gustavo_moreno_de_franca",
+     "club": "JAVA UNITED FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1819851379.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/102/1819851379/PE24099511.jpg",
+     "goals": 3
+    }
+   ],
+   "news": [
+    {
+     "title": "Gagal Lolos 12 Besar, PSIS Tetap Senang Catat Kemenangan dari Java United",
+     "date": "3 Desember 2026",
+     "time": "05:43",
+     "url": "https://ileague.id/news/detail/gagal-lolos-12-besar-psis-tetap-senang-catat-kemenangan-dari-java-united"
+    },
+    {
+     "title": "Meski Kalah, Juan Cortes Senang Persijap Beri Kesempatan Pemain Muda",
+     "date": "2 Desember 2026",
+     "time": "11:08",
+     "url": "https://ileague.id/news/detail/meski-kalah-juan-cortes-senang-persijap-beri-kesempatan-pemain-muda"
+    },
+    {
+     "title": "Madura United Amankan Tiket 12 Besar",
+     "date": "2 Desember 2026",
+     "time": "10:16",
+     "url": "https://ileague.id/news/detail/madura-united-amankan-tiket-12-besar"
+    },
+    {
+     "title": "Sinyal Rotasi Pemain, Persipura Tetap Incar Hasil Positif",
+     "date": "2 Desember 2026",
+     "time": "06:31",
+     "url": "https://ileague.id/news/detail/sinyal-rotasi-pemain-persipura-tetap-incar-hasil-positif"
+    },
+    {
+     "title": "Demi Lolos, Djanur Wajibkan Menang Besar di Derby Borneo",
+     "date": "2 Desember 2026",
+     "time": "06:28",
+     "url": "https://ileague.id/news/detail/demi-lolos-djanur-wajibkan-menang-besar-di-derby-borneo"
     }
    ]
   },
