@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:33:42+07:00",
+ "generated_at": "2026-12-21T11:42:54+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -769,9 +769,24 @@
      "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
      "photo": "https://assets.ileague.id/uploads/images/player/95/15/PE26130944.jpg",
      "goals": 9
+    },
+    {
+     "pos": 5,
+     "name": "BALŠA",
+     "slug": "balŠa_sekulic",
+     "club": "PERSIB BANDUNG",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
+     "photo": null,
+     "goals": 8
     }
    ],
    "news": [
+    {
+     "title": "Perjalanan Arlyansyah Bersama Persija Berlanjut hingga 2028",
+     "date": "21 Desember 2026",
+     "time": "11:29",
+     "url": "https://ileague.id/news/detail/perjalanan-arlyansyah-bersama-persija-berlanjut-hingga-2028"
+    },
     {
      "title": "Comeback di Kanjuruhan, Beckham Putra Puji Mentalitas Persib",
      "date": "20 Desember 2026",
@@ -795,12 +810,6 @@
      "date": "20 Desember 2026",
      "time": "12:10",
      "url": "https://ileague.id/news/detail/kapten-persib-harap-atmosfer-harmoni-hadapi-arema-fc-di-kanjuruhan"
-    },
-    {
-     "title": "Borneo FC Siapkan 3 Skenario untuk Hadapi Bhayangkara FC",
-     "date": "20 Desember 2026",
-     "time": "06:15",
-     "url": "https://ileague.id/news/detail/borneo-fc-siapkan-3-skenario-untuk-hadapi-bhayangkara-fc"
     }
    ]
   },

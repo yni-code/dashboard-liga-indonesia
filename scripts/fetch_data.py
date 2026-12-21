@@ -22,6 +22,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -251,7 +252,7 @@ def parse_top_scorers(home_page, slug, club_by_logo, photo_cache):
     scorers = []
     item_re = re.compile(
         r'<span class="position">\s*(\d+)\s*</span>\s*'
-        r'<a href="https://ileague\.id/clubs/singleplayer/[^/]+/([a-z0-9_-]+)">'
+        r'<a href="https://ileague\.id/clubs/singleplayer/[^/]+/([^"]+)">'
         r'(.*?)</a>\s*<span class="points">\s*(\d+)\s*</span>',
         re.S,
     )
@@ -294,7 +295,8 @@ def parse_top_scorers(home_page, slug, club_by_logo, photo_cache):
 
 def fetch_player_photo(slug, player_slug):
     try:
-        page = fetch(f"{BASE}/clubs/singleplayer/{slug}/{player_slug}")
+        page = fetch(f"{BASE}/clubs/singleplayer/{slug}/"
+                     + urllib.parse.quote(player_slug))
     except RuntimeError:
         return None
     m = re.search(r"https://assets\.ileague\.id/uploads/images/player/[^\"']+", page)
