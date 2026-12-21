@@ -146,29 +146,64 @@ function standingsRow(league, row, total, leaderPoints, delay, twoCol) {
 
 function renderStandings(league, group) {
   if (league.key === "cup") {
-    $("standings-group").textContent = `${league.groups.length} Grup • Fase Grup`;
-    $("standings").innerHTML =
-      `<div class="cup-grid">` +
-      league.groups.map((g, gi) =>
-        `<div class="cup-group">
-           <div class="cup-group-name">${esc(g.name)}</div>` +
-           g.standings.map((row) =>
-             `<div class="cup-row ${row.pos === 1 ? "zone-up" : ""}">
-                <span class="st-pos">${row.pos}</span>
-                <img class="st-logo" src="${esc(row.logo)}" alt=""
-                     onerror="__imgRetry(this)">
-                <span class="st-club${longClass(row.club, 13)}">${esc(row.club)}</span>
-                <span class="st-num">${row.played}</span>
-                <span class="st-points">${row.points}</span>
-              </div>`).join("") +
-        `</div>`).join("") +
-      `</div>`;
-    $("zone-legend").innerHTML = (ZONE_LEGENDS.cup || [])
-      .map(([color, label]) =>
-        `<span><i style="background:${color}"></i>${esc(label)}</span>`)
-      .join("");
+    // Cup sudah masuk babak gugur: panel jadi bagan, bukan klasemen.
+    $("standings-title").textContent = "Bagan";
+    $("standings-group").textContent = "Babak Gugur";
+    const knockout = league.matches.filter((m) => m.date >= "2027-01-01");
+    const winners = knockout
+      .filter((m) => m.status === "finished")
+      .map((m) => (m.score_home > m.score_away ? m.home : m.away));
+    const card = (m) => `
+      <div class="ko-card">
+        <div class="ko-team"><img class="st-logo" src="${esc(m.home_logo)}" alt=""
+             onerror="__imgRetry(this)"><span>${esc(m.home)}</span>
+             ${m.status !== "scheduled" ? `<b>${m.score_home}</b>` : ""}</div>
+        <div class="ko-mid">${m.status === "scheduled"
+          ? `${esc(m.date.slice(8, 10))} Jan • ${esc(m.time || "")} WIB`
+          : m.status === "live" ? "LIVE" : "FT"}</div>
+        <div class="ko-team"><img class="st-logo" src="${esc(m.away_logo)}" alt=""
+             onerror="__imgRetry(this)"><span>${esc(m.away)}</span>
+             ${m.status !== "scheduled" ? `<b>${m.score_away}</b>` : ""}</div>
+      </div>`;
+    // Hasil undian 8 besar (10 Des 2026): Persib & Borneo lolos langsung,
+    // 6 pemenang 12 besar mengisi slot lainnya. 26-27 Jan 2027, satu leg.
+    const win = (home) => {
+      const m = knockout.find((x) => x.home === home);
+      if (!m) return `Pemenang ${home}…`;
+      if (m.status === "finished")
+        return m.score_home > m.score_away ? m.home : m.away;
+      const short = (n) => n.replace(/ (FC|UNITED BANTEN FC|JAKARTA|LAMPUNG FC|TORNADO FC|KEDIRI)$/, "");
+      return `Pemenang ${short(m.home)} / ${short(m.away)}`;
+    };
+    const qf = [
+      ["BORNEO FC", win("PSM MAKASSAR")],
+      [win("PERSIJA JAKARTA"), win("AREMA FC")],
+      [win("KENDAL TORNADO FC"), "PERSIB BANDUNG"],
+      [win("PERSIKAD"), win("MADURA UNITED FC")],
+    ];
+    const qfCard = (pair, i) => `
+      <div class="ko-card qf">
+        <div class="ko-mid qf-label">QF${i + 1} • 26-27 Jan 2027</div>
+        <div class="ko-team qf-team"><span>${esc(pair[0])}</span></div>
+        <div class="ko-team qf-team"><span>${esc(pair[1])}</span></div>
+      </div>`;
+    $("standings").innerHTML = `
+      <div class="ko-bracket">
+        <div class="ko-col">
+          <div class="ko-title">12 BESAR</div>
+          ${knockout.map(card).join("")}
+        </div>
+        <div class="ko-arrow">›</div>
+        <div class="ko-col ko-next">
+          <div class="ko-title">8 BESAR</div>
+          ${qf.map(qfCard).join("")}
+          <div class="ko-note">Persib &amp; Borneo lolos langsung • semifinal 21 Apr • final 19 Mei 2027</div>
+        </div>
+      </div>`;
+    $("zone-legend").innerHTML = "";
     return;
   }
+  $("standings-title").textContent = "Klasemen";
   const rows = group.standings;
   const leaderPoints = rows.length ? rows[0].points : 0;
   $("standings-group").textContent = league.groups.length > 1
@@ -349,7 +384,7 @@ function render(animate) {
     logoEl.src = league.logo;
   }
   $("league-subtitle").textContent = league.key === "cup"
-    ? league.full_name + " • Fase Grup"
+    ? league.full_name + " • Babak 12 Besar"
     : league.full_name + (group.name ? ` • ${group.name}` : "") +
       (league.current_week ? ` • Pekan ${league.current_week}` : "");
   $("league-accent").style.background = league.accent;
