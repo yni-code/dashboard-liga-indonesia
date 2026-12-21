@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:48:50+07:00",
+ "generated_at": "2026-12-21T17:59:39+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -218,6 +218,26 @@
       },
       {
        "pos": 11,
+       "club": "PSM MAKASSAR",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
+       "played": 16,
+       "won": 4,
+       "drawn": 7,
+       "lost": 5,
+       "gf": 19,
+       "ga": 25,
+       "gd": -6,
+       "points": 19,
+       "form": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "D"
+       ]
+      },
+      {
+       "pos": 12,
        "club": "AREMA FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
        "played": 15,
@@ -237,27 +257,28 @@
        ]
       },
       {
-       "pos": 12,
-       "club": "PSM MAKASSAR",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
-       "played": 15,
-       "won": 4,
-       "drawn": 6,
-       "lost": 5,
-       "gf": 17,
-       "ga": 23,
-       "gd": -6,
-       "points": 18,
+       "pos": 13,
+       "club": "ISENMULANG KALTENG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
+       "played": 16,
+       "won": 5,
+       "drawn": 4,
+       "lost": 7,
+       "gf": 15,
+       "ga": 26,
+       "gd": -11,
+       "points": 17,
        "form": [
+        "D",
         "L",
         "W",
         "W",
-        "D",
         "L"
-       ]
+       ],
+       "deduction": -2
       },
       {
-       "pos": 13,
+       "pos": 14,
        "club": "GARUDAYAKSA FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1814914856.png",
        "played": 15,
@@ -275,27 +296,6 @@
         "L",
         "L"
        ]
-      },
-      {
-       "pos": 14,
-       "club": "ISENMULANG KALTENG FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
-       "played": 15,
-       "won": 5,
-       "drawn": 3,
-       "lost": 7,
-       "gf": 13,
-       "ga": 24,
-       "gd": -11,
-       "points": 16,
-       "form": [
-        "L",
-        "W",
-        "W",
-        "L",
-        "W"
-       ],
-       "deduction": -2
       },
       {
        "pos": 15,
@@ -506,10 +506,10 @@
      "away": "PSM MAKASSAR",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
      "venue": "Tuah Pahoe",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 2
     },
     {
      "date": "2026-12-22",
