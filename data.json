@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:39:19+07:00",
+ "generated_at": "2026-12-21T15:49:00+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1653,7 +1653,7 @@
      "club": "RANS Nusantara FC",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
      "photo": "https://assets.ileague.id/uploads/images/player/96/217/PE26105545.jpg",
-     "goals": 15
+     "goals": 14
     },
     {
      "pos": 3,
@@ -1666,20 +1666,20 @@
     },
     {
      "pos": 4,
-     "name": "PATRICK CRUZ",
-     "slug": "patrick_dos_santos_cruz",
-     "club": "KENDAL TORNADO FC",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/96/2408179/PE1811772156.jpg",
-     "goals": 12
-    },
-    {
-     "pos": 5,
      "name": "A. GAMARONI",
      "slug": "antonio_augusto_gamaroni_de_carvalho",
      "club": "PSPS PEKANBARU",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2.png",
      "photo": "https://assets.ileague.id/uploads/images/player/96/2/PE26154338.jpg",
+     "goals": 11
+    },
+    {
+     "pos": 5,
+     "name": "PATRICK CRUZ",
+     "slug": "patrick_dos_santos_cruz",
+     "club": "KENDAL TORNADO FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/96/2408179/PE1811772156.jpg",
      "goals": 11
     }
    ],
