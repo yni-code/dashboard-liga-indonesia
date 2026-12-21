@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:55:41+07:00",
+ "generated_at": "2026-12-21T17:27:39+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -782,6 +782,12 @@
    ],
    "news": [
     {
+     "title": "Arema FC Resmi Tunjuk Mauricio Souza Gantikan Andre Caldas",
+     "date": "21 Desember 2026",
+     "time": "17:15",
+     "url": "https://ileague.id/news/detail/arema-fc-resmi-tunjuk-mauricio-souza-gantikan-andre-caldas"
+    },
+    {
      "title": "Perjalanan Arlyansyah Bersama Persija Berlanjut hingga 2028",
      "date": "21 Desember 2026",
      "time": "11:29",
@@ -804,12 +810,6 @@
      "date": "20 Desember 2026",
      "time": "23:42",
      "url": "https://ileague.id/news/detail/persib-tundukkan-arema-fc-lewat-kebangkitan-dramatis"
-    },
-    {
-     "title": "Kapten Persib Harap Atmosfer Harmoni Hadapi Arema FC di Kanjuruhan",
-     "date": "20 Desember 2026",
-     "time": "12:10",
-     "url": "https://ileague.id/news/detail/kapten-persib-harap-atmosfer-harmoni-hadapi-arema-fc-di-kanjuruhan"
     }
    ]
   },
@@ -1733,19 +1733,19 @@
        "pos": 1,
        "club": "PEKANBARU FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517284.png",
-       "played": 8,
+       "played": 9,
        "won": 7,
-       "drawn": 0,
+       "drawn": 1,
        "lost": 1,
        "gf": 18,
        "ga": 4,
        "gd": 14,
-       "points": 21,
+       "points": 22,
        "form": [
+        "D",
         "W",
         "W",
         "L",
-        "W",
         "W"
        ]
       },
@@ -1753,79 +1753,79 @@
        "pos": 2,
        "club": "PERSEKAT",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851408.png",
-       "played": 7,
+       "played": 8,
        "won": 4,
-       "drawn": 2,
+       "drawn": 3,
        "lost": 1,
        "gf": 15,
        "ga": 7,
        "gd": 8,
-       "points": 14,
+       "points": 15,
        "form": [
+        "D",
         "W",
         "W",
         "L",
-        "W",
-        "D"
+        "W"
        ]
       },
       {
        "pos": 3,
        "club": "PERSIKOTA KOTA TANGERANG",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/17.png",
-       "played": 8,
+       "played": 9,
        "won": 4,
-       "drawn": 1,
+       "drawn": 2,
        "lost": 3,
        "gf": 13,
        "ga": 6,
        "gd": 7,
-       "points": 13,
+       "points": 14,
        "form": [
+        "D",
         "W",
         "L",
         "D",
-        "W",
         "W"
        ]
       },
       {
        "pos": 4,
-       "club": "PERSIKOTAS NUSANTARA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
-       "played": 7,
-       "won": 3,
-       "drawn": 2,
-       "lost": 2,
-       "gf": 14,
-       "ga": 9,
-       "gd": 5,
-       "points": 11,
+       "club": "PESIK KUNINGAN",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png",
+       "played": 9,
+       "won": 4,
+       "drawn": 1,
+       "lost": 4,
+       "gf": 13,
+       "ga": 11,
+       "gd": 2,
+       "points": 13,
        "form": [
         "W",
-        "D",
+        "L",
+        "L",
         "W",
-        "W",
-        "D"
+        "L"
        ]
       },
       {
        "pos": 5,
-       "club": "PESIK KUNINGAN",
-       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png",
+       "club": "PERSIKOTAS NUSANTARA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
        "played": 8,
        "won": 3,
-       "drawn": 1,
-       "lost": 4,
-       "gf": 11,
-       "ga": 11,
-       "gd": 0,
-       "points": 10,
+       "drawn": 3,
+       "lost": 2,
+       "gf": 14,
+       "ga": 9,
+       "gd": 5,
+       "points": 12,
        "form": [
-        "L",
-        "L",
+        "D",
         "W",
-        "L",
+        "D",
+        "W",
         "W"
        ]
       },
@@ -1853,13 +1853,13 @@
        "pos": 7,
        "club": "PERSITARA JAKARTA UTARA",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/13.png",
-       "played": 8,
+       "played": 9,
        "won": 0,
        "drawn": 0,
-       "lost": 8,
+       "lost": 9,
        "gf": 4,
-       "ga": 44,
-       "gd": -40,
+       "ga": 46,
+       "gd": -42,
        "points": 0,
        "form": [
         "L",
@@ -2044,19 +2044,19 @@
        "pos": 1,
        "club": "PERSEDEN DENPASAR",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/246.png",
-       "played": 9,
+       "played": 10,
        "won": 6,
        "drawn": 2,
-       "lost": 1,
+       "lost": 2,
        "gf": 11,
-       "ga": 4,
-       "gd": 7,
+       "ga": 5,
+       "gd": 6,
        "points": 20,
        "form": [
+        "L",
         "W",
         "W",
         "L",
-        "W",
         "W"
        ]
       },
@@ -2084,20 +2084,20 @@
        "pos": 3,
        "club": "PASURUAN UNITED",
        "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819299011.png",
-       "played": 9,
-       "won": 4,
+       "played": 10,
+       "won": 5,
        "drawn": 1,
        "lost": 4,
-       "gf": 15,
+       "gf": 16,
        "ga": 13,
-       "gd": 2,
-       "points": 13,
+       "gd": 3,
+       "points": 16,
        "form": [
         "W",
         "W",
+        "W",
         "L",
-        "L",
-        "W"
+        "L"
        ]
       },
       {
@@ -2407,10 +2407,10 @@
      "away": "PERSIKOTAS NUSANTARA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851417.png",
      "venue": "Mini Gelora Hang Tuah",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 0
     },
     {
      "date": "2026-12-21",
@@ -2420,10 +2420,10 @@
      "away": "PERSEKAT",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1819851408.png",
      "venue": "Benteng Reborn",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 0
     },
     {
      "date": "2026-12-21",
@@ -2433,10 +2433,10 @@
      "away": "PESIK KUNINGAN",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/74.png",
      "venue": "Arcamanik",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 2
     },
     {
      "date": "2026-12-21",
@@ -2446,10 +2446,10 @@
      "away": "PERSEDEN DENPASAR",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/246.png",
      "venue": "UNS",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 0
     },
     {
      "date": "2026-12-21",
