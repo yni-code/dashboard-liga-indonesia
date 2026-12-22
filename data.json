@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:07:26+07:00",
+ "generated_at": "2026-12-22T21:49:19+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -17,6 +17,26 @@
      "standings": [
       {
        "pos": 1,
+       "club": "PERSIJA JAKARTA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
+       "played": 16,
+       "won": 11,
+       "drawn": 2,
+       "lost": 3,
+       "gf": 33,
+       "ga": 12,
+       "gd": 21,
+       "points": 35,
+       "form": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "D"
+       ]
+      },
+      {
+       "pos": 2,
        "club": "DEWA UNITED BANTEN FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
        "played": 16,
@@ -33,26 +53,6 @@
         "W",
         "W",
         "D"
-       ]
-      },
-      {
-       "pos": 2,
-       "club": "PERSIJA JAKARTA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
-       "played": 15,
-       "won": 10,
-       "drawn": 2,
-       "lost": 3,
-       "gf": 29,
-       "ga": 11,
-       "gd": 18,
-       "points": 32,
-       "form": [
-        "W",
-        "W",
-        "L",
-        "D",
-        "W"
        ]
       },
       {
@@ -361,13 +361,13 @@
        "pos": 18,
        "club": "PERSIJAP JEPARA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/21.png",
-       "played": 15,
+       "played": 16,
        "won": 0,
        "drawn": 2,
-       "lost": 13,
-       "gf": 10,
-       "ga": 34,
-       "gd": -24,
+       "lost": 14,
+       "gf": 11,
+       "ga": 38,
+       "gd": -27,
        "points": 2,
        "form": [
         "L",
@@ -553,6 +553,19 @@
     {
      "date": "2026-12-22",
      "week": 16,
+     "home": "PERSIJAP JEPARA",
+     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/21.png",
+     "away": "PERSIJA JAKARTA",
+     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
+     "venue": "Gelora Bumi Kartini",
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 4
+    },
+    {
+     "date": "2026-12-22",
+     "week": 16,
      "home": "PERSEBAYA SURABAYA",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
      "away": "PERSIK KEDIRI",
@@ -562,19 +575,6 @@
      "time": null,
      "score_home": 0,
      "score_away": 2
-    },
-    {
-     "date": "2026-12-22",
-     "week": 16,
-     "home": "PERSIJAP JEPARA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/21.png",
-     "away": "PERSIJA JAKARTA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
-     "venue": "Gelora Bumi Kartini",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
     },
     {
      "date": "2026-12-23",
@@ -741,7 +741,7 @@
      "club": "PERSIJA JAKARTA",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
      "photo": "https://assets.ileague.id/uploads/images/player/95/12/PE26274135.jpg",
-     "goals": 11
+     "goals": 12
     },
     {
      "pos": 2,
