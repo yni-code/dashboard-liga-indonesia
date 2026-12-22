@@ -375,16 +375,16 @@ html, body {
 /* ---------- I.League Cup: bagan babak gugur ---------- */
 .ko-bracket { display: grid; grid-template-columns: 1.35fr 44px 1fr;
   gap: 6px; height: 100%; align-items: stretch; }
-.ko-col { display: flex; flex-direction: column; gap: 12px; }
-.ko-title { font-size: 24px; font-weight: 900; letter-spacing: 3px;
+.ko-col { display: flex; flex-direction: column; gap: 9px; min-height: 0; }
+.ko-title { font-size: 23px; font-weight: 900; letter-spacing: 3px;
   color: #f43f5e; }
 .ko-card { flex: 1; display: flex; flex-direction: column; justify-content: center;
-  gap: 3px; background: rgba(148, 184, 255, .06);
+  gap: 2px; background: rgba(148, 184, 255, .06);
   border: 1px solid rgba(148, 184, 255, .14); border-radius: 14px;
-  padding: 8px 18px; }
+  padding: 5px 18px; }
 .ko-team { display: grid; grid-template-columns: 40px 1fr 44px;
-  align-items: center; gap: 12px; font-size: 23px; font-weight: 800; }
-.ko-team .st-logo { width: 38px; height: 38px; }
+  align-items: center; gap: 12px; font-size: 22px; font-weight: 800; }
+.ko-team .st-logo { width: 34px; height: 34px; }
 .ko-team span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ko-team b { text-align: right; font-size: 27px; color: #4ade80; }
 .ko-mid { font-size: 16px; font-weight: 700; color: #93a7c4;
