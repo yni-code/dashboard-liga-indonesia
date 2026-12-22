@@ -343,11 +343,20 @@ function renderTicker(data) {
   if (!items.length) {
     items.push("Berita liga Indonesia segera hadir");
   }
-  const line = items.join('<span class="tick-sep">•</span>');
+  // Sisipan tiap 7 berita lewat.
+  const withPromo = [];
+  items.forEach((item, i) => {
+    withPromo.push(item);
+    if ((i + 1) % 7 === 0) {
+      withPromo.push(
+        '<span class="tick-promo">Selengkapnya kunjungi ileague.id</span>');
+    }
+  });
+  const line = withPromo.join('<span class="tick-sep">•</span>');
   const ticker = $("ticker");
   ticker.innerHTML =
     `<span>${line}</span><span class="tick-sep">•</span><span>${line}</span>`;
-  const chars = items.join("").length;
+  const chars = withPromo.join("").length;
   ticker.style.animationDuration = `${Math.max(75, Math.round(chars / 22))}s`;
 }
 

@@ -402,3 +402,5 @@ html, body {
   background: rgba(244, 63, 94, .06); }
 .ko-mid.qf-label { padding-left: 0; color: #f43f5e; }
 .ko-team.qf-team { grid-template-columns: 1fr; font-size: 21px; }
+
+.tick-promo { color: #f5c542; font-weight: 800; }
