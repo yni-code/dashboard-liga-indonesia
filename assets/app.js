@@ -349,7 +349,7 @@ function renderTicker(data) {
     withPromo.push(item);
     if ((i + 1) % 7 === 0) {
       withPromo.push(
-        '<span class="tick-promo">Selengkapnya kunjungi ileague.id</span>');
+        '<span class="tick-promo">Baca berita selengkapnya di ileague.id</span>');
     }
   });
   const line = withPromo.join('<span class="tick-sep">•</span>');
