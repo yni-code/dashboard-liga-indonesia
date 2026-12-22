@@ -550,7 +550,19 @@ if (params.get("poll") !== "0") {
   setInterval(arm, 20000);
 })();
 
-/* ---------- Refresh halaman tiap 25 menit (permintaan user) ---------- */
+/* ---------- Refresh halaman tiap 25 menit (permintaan user) ----------
+   Dicek berkala pakai jam dinding (timer panjang bisa ditahan browser TV),
+   dan reload pakai penanda waktu supaya cache TV tidak menyajikan
+   halaman lama. */
 if (params.get("static") !== "1") {
-  setTimeout(() => location.reload(), 25 * 60 * 1000);
+  const REFRESH_MS =
+    Math.max(5, parseInt(params.get("refreshsec") || "1500", 10) || 1500) * 1000;
+  const loadedAt = Date.now();
+  setInterval(() => {
+    if (Date.now() - loadedAt >= REFRESH_MS) {
+      const url = new URL(location.href);
+      url.searchParams.set("r", String(Date.now()));
+      location.replace(url.toString());
+    }
+  }, 15000);
 }
