@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:43:22+07:00",
+ "generated_at": "2026-12-22T20:04:39+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -3551,84 +3551,6 @@
      "time": null,
      "score_home": 4,
      "score_away": 1
-    },
-    {
-     "date": "2027-01-12",
-     "week": 1,
-     "home": "AREMA FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/32.png",
-     "away": "DEWA UNITED BANTEN FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/209.png",
-     "venue": "Kanjuruhan",
-     "status": "scheduled",
-     "time": "16:00",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2027-01-12",
-     "week": 1,
-     "home": "PERSIJA JAKARTA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/12.png",
-     "away": "BALI UNITED FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/71.png",
-     "venue": "Patriot Chandra Bhaga",
-     "status": "scheduled",
-     "time": "19:30",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2027-01-12",
-     "week": 1,
-     "home": "PERSIKAD",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2208194.png",
-     "away": "PERSIK KEDIRI",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/37.png",
-     "venue": "Pakansari",
-     "status": "scheduled",
-     "time": "19:30",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2027-01-13",
-     "week": 1,
-     "home": "PSM MAKASSAR",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/50.png",
-     "away": "BHAYANGKARA LAMPUNG FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/30.png",
-     "venue": "Gelora B. J. Habibie",
-     "status": "scheduled",
-     "time": "16:00",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2027-01-13",
-     "week": 1,
-     "home": "KENDAL TORNADO FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2408179.png",
-     "away": "JAVA UNITED FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1819851379.png",
-     "venue": "Sriwedari",
-     "status": "scheduled",
-     "time": "16:00",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2027-01-13",
-     "week": 1,
-     "home": "MADURA UNITED FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/40.png",
-     "away": "GARUDAYAKSA FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1814914856.png",
-     "venue": "Gelora Madura Ratu Pamelingan",
-     "status": "scheduled",
-     "time": "19:30",
-     "score_home": null,
-     "score_away": null
     }
    ],
    "top_scorers": [
