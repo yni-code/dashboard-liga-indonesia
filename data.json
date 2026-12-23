@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:55:30+07:00",
+ "generated_at": "2026-12-23T17:51:35+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -59,20 +59,20 @@
        "pos": 3,
        "club": "PERSITA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
-       "played": 15,
+       "played": 16,
        "won": 9,
-       "drawn": 4,
+       "drawn": 5,
        "lost": 2,
-       "gf": 30,
-       "ga": 18,
+       "gf": 31,
+       "ga": 19,
        "gd": 12,
-       "points": 31,
+       "points": 32,
        "form": [
+        "D",
         "W",
         "D",
         "W",
-        "L",
-        "W"
+        "L"
        ]
       },
       {
@@ -119,19 +119,19 @@
        "pos": 6,
        "club": "MADURA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
-       "played": 15,
+       "played": 16,
        "won": 7,
-       "drawn": 3,
+       "drawn": 4,
        "lost": 5,
-       "gf": 21,
-       "ga": 16,
+       "gf": 22,
+       "ga": 17,
        "gd": 5,
-       "points": 24,
+       "points": 25,
        "form": [
+        "D",
         "L",
         "L",
         "W",
-        "D",
         "D"
        ]
       },
@@ -584,10 +584,10 @@
      "away": "PERSITA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
      "venue": "Gelora Madura Ratu Pamelingan",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 1
     },
     {
      "date": "2026-12-23",
