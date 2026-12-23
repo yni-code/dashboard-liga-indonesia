@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:51:16+07:00",
+ "generated_at": "2026-12-23T21:01:59+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -79,20 +79,20 @@
        "pos": 4,
        "club": "PERSIB BANDUNG",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
-       "played": 14,
+       "played": 15,
        "won": 9,
-       "drawn": 1,
+       "drawn": 2,
        "lost": 4,
        "gf": 32,
        "ga": 19,
        "gd": 13,
-       "points": 28,
+       "points": 29,
        "form": [
+        "D",
         "W",
         "W",
         "W",
-        "L",
-        "W"
+        "L"
        ]
       },
       {
@@ -137,6 +137,26 @@
       },
       {
        "pos": 7,
+       "club": "BHAYANGKARA LAMPUNG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
+       "played": 16,
+       "won": 5,
+       "drawn": 9,
+       "lost": 2,
+       "gf": 17,
+       "ga": 16,
+       "gd": 1,
+       "points": 24,
+       "form": [
+        "D",
+        "W",
+        "D",
+        "W",
+        "D"
+       ]
+      },
+      {
+       "pos": 8,
        "club": "PERSIK KEDIRI",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
        "played": 16,
@@ -153,26 +173,6 @@
         "W",
         "L",
         "W"
-       ]
-      },
-      {
-       "pos": 8,
-       "club": "BHAYANGKARA LAMPUNG FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
-       "played": 15,
-       "won": 5,
-       "drawn": 8,
-       "lost": 2,
-       "gf": 17,
-       "ga": 16,
-       "gd": 1,
-       "points": 23,
-       "form": [
-        "W",
-        "D",
-        "W",
-        "D",
-        "L"
        ]
       },
       {
@@ -597,10 +597,10 @@
      "away": "BHAYANGKARA LAMPUNG FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
      "venue": "Gelora Bandung Lautan Api",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 0
     },
     {
      "date": "2026-12-24",
