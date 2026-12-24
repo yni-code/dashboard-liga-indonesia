@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:34:13+07:00",
+ "generated_at": "2026-12-24T17:26:56+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -157,6 +157,26 @@
       },
       {
        "pos": 8,
+       "club": "BORNEO FC SAMARINDA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/192.png",
+       "played": 15,
+       "won": 7,
+       "drawn": 2,
+       "lost": 6,
+       "gf": 20,
+       "ga": 16,
+       "gd": 4,
+       "points": 23,
+       "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 9,
        "club": "PERSIK KEDIRI",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
        "played": 16,
@@ -176,7 +196,7 @@
        ]
       },
       {
-       "pos": 9,
+       "pos": 10,
        "club": "JAVA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
        "played": 16,
@@ -195,26 +215,6 @@
         "W"
        ],
        "deduction": -2
-      },
-      {
-       "pos": 10,
-       "club": "BORNEO FC SAMARINDA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/192.png",
-       "played": 14,
-       "won": 6,
-       "drawn": 2,
-       "lost": 6,
-       "gf": 16,
-       "ga": 16,
-       "gd": 0,
-       "points": 20,
-       "form": [
-        "L",
-        "W",
-        "W",
-        "W",
-        "L"
-       ]
       },
       {
        "pos": 11,
@@ -260,19 +260,19 @@
        "pos": 13,
        "club": "AREMA FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
-       "played": 15,
+       "played": 16,
        "won": 5,
        "drawn": 3,
-       "lost": 7,
+       "lost": 8,
        "gf": 28,
-       "ga": 33,
-       "gd": -5,
+       "ga": 37,
+       "gd": -9,
        "points": 18,
        "form": [
         "L",
         "L",
         "L",
-        "W",
+        "L",
         "W"
        ]
       },
@@ -610,10 +610,10 @@
      "away": "AREMA FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
      "venue": "Segiri",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 4,
+     "score_away": 0
     },
     {
      "date": "2026-12-26",
