@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:47:16+07:00",
+ "generated_at": "2026-12-26T21:08:28+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -39,20 +39,20 @@
        "pos": 2,
        "club": "PERSIJA JAKARTA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
-       "played": 16,
+       "played": 17,
        "won": 11,
-       "drawn": 2,
+       "drawn": 3,
        "lost": 3,
-       "gf": 33,
-       "ga": 12,
+       "gf": 35,
+       "ga": 14,
        "gd": 21,
-       "points": 35,
+       "points": 36,
        "form": [
+        "D",
         "W",
         "W",
         "W",
-        "L",
-        "D"
+        "L"
        ]
       },
       {
@@ -197,6 +197,26 @@
       },
       {
        "pos": 10,
+       "club": "PSM MAKASSAR",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
+       "played": 17,
+       "won": 5,
+       "drawn": 7,
+       "lost": 5,
+       "gf": 21,
+       "ga": 26,
+       "gd": -5,
+       "points": 22,
+       "form": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 11,
        "club": "JAVA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
        "played": 17,
@@ -217,27 +237,28 @@
        "deduction": -2
       },
       {
-       "pos": 11,
-       "club": "PSM MAKASSAR",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
-       "played": 16,
-       "won": 4,
-       "drawn": 7,
-       "lost": 5,
-       "gf": 19,
-       "ga": 25,
-       "gd": -6,
-       "points": 19,
+       "pos": 12,
+       "club": "ISENMULANG KALTENG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
+       "played": 17,
+       "won": 6,
+       "drawn": 4,
+       "lost": 7,
+       "gf": 16,
+       "ga": 26,
+       "gd": -10,
+       "points": 20,
        "form": [
+        "W",
         "D",
         "L",
         "W",
-        "W",
-        "D"
-       ]
+        "W"
+       ],
+       "deduction": -2
       },
       {
-       "pos": 12,
+       "pos": 13,
        "club": "PSIM YOGYAKARTA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/27.png",
        "played": 16,
@@ -257,7 +278,7 @@
        ]
       },
       {
-       "pos": 13,
+       "pos": 14,
        "club": "AREMA FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
        "played": 16,
@@ -277,42 +298,21 @@
        ]
       },
       {
-       "pos": 14,
-       "club": "ISENMULANG KALTENG FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
-       "played": 16,
-       "won": 5,
-       "drawn": 4,
-       "lost": 7,
-       "gf": 15,
-       "ga": 26,
-       "gd": -11,
-       "points": 17,
-       "form": [
-        "D",
-        "L",
-        "W",
-        "W",
-        "L"
-       ],
-       "deduction": -2
-      },
-      {
        "pos": 15,
        "club": "GARUDAYAKSA FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1814914856.png",
-       "played": 16,
+       "played": 17,
        "won": 5,
        "drawn": 2,
-       "lost": 9,
+       "lost": 10,
        "gf": 18,
-       "ga": 36,
-       "gd": -18,
+       "ga": 37,
+       "gd": -19,
        "points": 17,
        "form": [
         "L",
-        "W",
         "L",
+        "W",
         "L",
         "L"
        ]
@@ -341,33 +341,33 @@
        "pos": 17,
        "club": "PSS SLEMAN",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/23.png",
-       "played": 16,
+       "played": 17,
        "won": 3,
-       "drawn": 3,
+       "drawn": 4,
        "lost": 10,
-       "gf": 25,
-       "ga": 36,
+       "gf": 27,
+       "ga": 38,
        "gd": -11,
-       "points": 12,
+       "points": 13,
        "form": [
+        "D",
         "D",
         "W",
         "L",
-        "L",
-        "W"
+        "L"
        ]
       },
       {
        "pos": 18,
        "club": "PERSIJAP JEPARA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/21.png",
-       "played": 16,
+       "played": 17,
        "won": 0,
        "drawn": 2,
-       "lost": 14,
-       "gf": 11,
-       "ga": 38,
-       "gd": -27,
+       "lost": 15,
+       "gf": 12,
+       "ga": 40,
+       "gd": -28,
        "points": 2,
        "form": [
         "L",
@@ -532,10 +532,10 @@
      "away": "PSM MAKASSAR",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/50.png",
      "venue": "Gelora Bumi Kartini",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 1,
+     "score_away": 2
     },
     {
      "date": "2026-12-26",
@@ -545,10 +545,10 @@
      "away": "PERSIJA JAKARTA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
      "venue": "Maguwoharjo",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 2
     },
     {
      "date": "2026-12-26",
@@ -558,10 +558,10 @@
      "away": "ISENMULANG KALTENG FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
      "venue": "Pakansari",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 1
     },
     {
      "date": "2026-12-27",
