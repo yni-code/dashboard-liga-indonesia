@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:32:12+07:00",
+ "generated_at": "2026-12-26T17:36:52+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -17,6 +17,26 @@
      "standings": [
       {
        "pos": 1,
+       "club": "DEWA UNITED BANTEN FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
+       "played": 17,
+       "won": 11,
+       "drawn": 4,
+       "lost": 2,
+       "gf": 37,
+       "ga": 16,
+       "gd": 21,
+       "points": 37,
+       "form": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
        "club": "PERSIJA JAKARTA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/12.png",
        "played": 16,
@@ -32,26 +52,6 @@
         "W",
         "W",
         "L",
-        "D"
-       ]
-      },
-      {
-       "pos": 2,
-       "club": "DEWA UNITED BANTEN FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
-       "played": 16,
-       "won": 10,
-       "drawn": 4,
-       "lost": 2,
-       "gf": 32,
-       "ga": 16,
-       "gd": 16,
-       "points": 34,
-       "form": [
-        "D",
-        "W",
-        "W",
-        "W",
         "D"
        ]
       },
@@ -199,19 +199,19 @@
        "pos": 10,
        "club": "JAVA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
-       "played": 16,
+       "played": 17,
        "won": 6,
        "drawn": 6,
-       "lost": 4,
+       "lost": 5,
        "gf": 25,
-       "ga": 20,
-       "gd": 5,
+       "ga": 25,
+       "gd": 0,
        "points": 22,
        "form": [
+        "L",
         "D",
         "L",
         "L",
-        "W",
         "W"
        ],
        "deduction": -2
@@ -506,10 +506,10 @@
      "away": "DEWA UNITED BANTEN FC",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
      "venue": "Jatidiri",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 5
     },
     {
      "date": "2026-12-26",
@@ -749,6 +749,15 @@
    "top_scorers": [
     {
      "pos": 1,
+     "name": "DENILSON JR",
+     "slug": "denilson_pereira_junior",
+     "club": "DEWA UNITED BANTEN FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/95/209/PE26044622.jpg",
+     "goals": 13
+    },
+    {
+     "pos": 2,
      "name": "JEREMEJEFF",
      "slug": "alexander_thomas_jeremejeff",
      "club": "PERSIJA JAKARTA",
@@ -757,22 +766,13 @@
      "goals": 12
     },
     {
-     "pos": 2,
+     "pos": 3,
      "name": "CARECA",
      "slug": "raianderson_da_costa_morais",
      "club": "AREMA FC",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
      "photo": "https://assets.ileague.id/uploads/images/player/95/32/PE26190610.jpg",
      "goals": 11
-    },
-    {
-     "pos": 3,
-     "name": "DENILSON JR",
-     "slug": "denilson_pereira_junior",
-     "club": "DEWA UNITED BANTEN FC",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/95/209/PE26044622.jpg",
-     "goals": 10
     },
     {
      "pos": 4,
