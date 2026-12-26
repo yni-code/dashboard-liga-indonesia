@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:04:22+07:00",
+ "generated_at": "2026-12-26T07:07:00+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -68,11 +68,11 @@
        "gd": 12,
        "points": 32,
        "form": [
-        "D",
         "W",
         "D",
         "W",
-        "L"
+        "L",
+        "W"
        ]
       },
       {
@@ -88,11 +88,11 @@
        "gd": 13,
        "points": 29,
        "form": [
-        "D",
         "W",
         "W",
         "W",
-        "L"
+        "L",
+        "W"
        ]
       },
       {
@@ -128,10 +128,10 @@
        "gd": 5,
        "points": 25,
        "form": [
-        "D",
         "L",
         "L",
         "W",
+        "D",
         "D"
        ]
       },
@@ -148,11 +148,11 @@
        "gd": 1,
        "points": 24,
        "form": [
-        "D",
         "W",
         "D",
         "W",
-        "D"
+        "D",
+        "L"
        ]
       },
       {
@@ -795,6 +795,12 @@
    ],
    "news": [
     {
+     "title": "STY Bidik Akhir Manis Persija di Putaran Pertama",
+     "date": "26 Desember 2026",
+     "time": "04:48",
+     "url": "https://ileague.id/news/detail/sty-bidik-akhir-manis-persija-di-putaran-pertama"
+    },
+    {
      "title": "Persebaya Bidik Happy Ending Lawan Bali United",
      "date": "26 Desember 2026",
      "time": "04:31",
@@ -817,12 +823,6 @@
      "date": "25 Desember 2026",
      "time": "11:07",
      "url": "https://ileague.id/news/detail/borneo-fc-taklukkan-arema-fc-joaquin-gomez-puji-kerja-keras-pemain"
-    },
-    {
-     "title": "Mauricio Souza Minta Maaf kepada Aremania",
-     "date": "25 Desember 2026",
-     "time": "10:55",
-     "url": "https://ileague.id/news/detail/mauricio-souza-minta-maaf-kepada-aremania"
     }
    ]
   },
