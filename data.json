@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:36:52+07:00",
+ "generated_at": "2026-12-26T17:47:33+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -77,6 +77,26 @@
       },
       {
        "pos": 4,
+       "club": "BALI UNITED FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
+       "played": 17,
+       "won": 9,
+       "drawn": 3,
+       "lost": 5,
+       "gf": 40,
+       "ga": 20,
+       "gd": 20,
+       "points": 30,
+       "form": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "L"
+       ]
+      },
+      {
+       "pos": 5,
        "club": "PERSIB BANDUNG",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
        "played": 15,
@@ -93,26 +113,6 @@
         "W",
         "W",
         "L"
-       ]
-      },
-      {
-       "pos": 5,
-       "club": "BALI UNITED FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
-       "played": 16,
-       "won": 8,
-       "drawn": 3,
-       "lost": 5,
-       "gf": 36,
-       "ga": 20,
-       "gd": 16,
-       "points": 27,
-       "form": [
-        "D",
-        "W",
-        "L",
-        "L",
-        "D"
        ]
       },
       {
@@ -321,13 +321,13 @@
        "pos": 16,
        "club": "PERSEBAYA SURABAYA",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
-       "played": 16,
+       "played": 17,
        "won": 3,
        "drawn": 5,
-       "lost": 8,
+       "lost": 9,
        "gf": 12,
-       "ga": 20,
-       "gd": -8,
+       "ga": 24,
+       "gd": -12,
        "points": 14,
        "form": [
         "L",
@@ -519,10 +519,10 @@
      "away": "PERSEBAYA SURABAYA",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
      "venue": "Kapten I Wayan Dipta",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 4,
+     "score_away": 0
     },
     {
      "date": "2026-12-26",
@@ -776,21 +776,21 @@
     },
     {
      "pos": 4,
+     "name": "IRFAN JAYA",
+     "slug": "irfan_jaya",
+     "club": "BALI UNITED FC",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/95/71/PE1615474548.jpg",
+     "goals": 9
+    },
+    {
+     "pos": 5,
      "name": "RAMALINGOM",
      "slug": "alexandre_francois_ramalingom",
      "club": "PERSITA",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
      "photo": "https://assets.ileague.id/uploads/images/player/95/15/PE26130944.jpg",
      "goals": 9
-    },
-    {
-     "pos": 5,
-     "name": "BALŠA",
-     "slug": "balŠa_sekulic",
-     "club": "PERSIB BANDUNG",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/95/11/PE26011898.jpg",
-     "goals": 8
     }
    ],
    "news": [
