@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:01:11+07:00",
+ "generated_at": "2026-12-27T21:11:39+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -3799,6 +3799,26 @@
       },
       {
        "pos": 4,
+       "club": "GARUDAYAKSA FC WOMEN",
+       "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851431.png",
+       "played": 12,
+       "won": 2,
+       "drawn": 5,
+       "lost": 5,
+       "gf": 9,
+       "ga": 16,
+       "gd": -7,
+       "points": 11,
+       "form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "D"
+       ]
+      },
+      {
+       "pos": 5,
        "club": "PERSIKAD WOMEN",
        "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
        "played": 12,
@@ -3819,43 +3839,23 @@
        "deduction": -3
       },
       {
-       "pos": 5,
-       "club": "GARUDAYAKSA FC WOMEN",
-       "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851431.png",
-       "played": 11,
-       "won": 1,
-       "drawn": 5,
-       "lost": 5,
-       "gf": 6,
-       "ga": 16,
-       "gd": -10,
-       "points": 8,
-       "form": [
-        "L",
-        "W",
-        "L",
-        "D",
-        "D"
-       ]
-      },
-      {
        "pos": 6,
        "club": "PERSITA WOMEN",
        "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851433.png",
-       "played": 11,
+       "played": 12,
        "won": 1,
        "drawn": 1,
-       "lost": 9,
+       "lost": 10,
        "gf": 6,
-       "ga": 27,
-       "gd": -21,
+       "ga": 30,
+       "gd": -24,
        "points": 4,
        "form": [
         "L",
         "L",
         "L",
         "L",
-        "D"
+        "L"
        ]
       }
      ]
@@ -3935,10 +3935,10 @@
      "away": "GARUDAYAKSA FC WOMEN",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851431.png",
      "venue": "Indomilk Arena",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 3
     },
     {
      "date": "2027-01-03",
