@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:42:32+07:00",
+ "generated_at": "2026-12-27T18:24:20+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -117,6 +117,26 @@
       },
       {
        "pos": 6,
+       "club": "BHAYANGKARA LAMPUNG FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
+       "played": 17,
+       "won": 6,
+       "drawn": 9,
+       "lost": 2,
+       "gf": 19,
+       "ga": 16,
+       "gd": 3,
+       "points": 27,
+       "form": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 7,
        "club": "MADURA UNITED FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
        "played": 16,
@@ -131,26 +151,6 @@
         "D",
         "L",
         "L",
-        "W",
-        "D"
-       ]
-      },
-      {
-       "pos": 7,
-       "club": "BHAYANGKARA LAMPUNG FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
-       "played": 16,
-       "won": 5,
-       "drawn": 9,
-       "lost": 2,
-       "gf": 17,
-       "ga": 16,
-       "gd": 1,
-       "points": 24,
-       "form": [
-        "D",
-        "W",
-        "D",
         "W",
         "D"
        ]
@@ -179,20 +179,20 @@
        "pos": 9,
        "club": "PERSIK KEDIRI",
        "logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
-       "played": 16,
+       "played": 17,
        "won": 7,
        "drawn": 2,
-       "lost": 7,
+       "lost": 8,
        "gf": 26,
-       "ga": 25,
-       "gd": 1,
+       "ga": 27,
+       "gd": -1,
        "points": 23,
        "form": [
-        "W",
-        "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "W",
+        "W",
+        "L"
        ]
       },
       {
@@ -571,10 +571,10 @@
      "away": "PERSIK KEDIRI",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
      "venue": "PKOR Sumpah Pemuda",
-     "status": "scheduled",
-     "time": "15:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 0
     },
     {
      "date": "2026-12-27",
