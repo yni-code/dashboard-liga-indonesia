@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:29:28+07:00",
+ "generated_at": "2026-12-27T09:43:23+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -3741,36 +3741,36 @@
        "pos": 1,
        "club": "DEWA UNITED FC WOMEN",
        "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851430.png",
-       "played": 11,
-       "won": 9,
+       "played": 12,
+       "won": 10,
        "drawn": 1,
        "lost": 1,
-       "gf": 26,
+       "gf": 27,
        "ga": 4,
-       "gd": 22,
-       "points": 28,
+       "gd": 23,
+       "points": 31,
        "form": [
         "W",
         "W",
         "W",
-        "D",
-        "L"
+        "W",
+        "D"
        ]
       },
       {
        "pos": 2,
        "club": "PERSIJA JAKARTA WOMEN",
        "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
-       "played": 11,
+       "played": 12,
        "won": 7,
        "drawn": 2,
-       "lost": 2,
+       "lost": 3,
        "gf": 17,
-       "ga": 8,
-       "gd": 9,
+       "ga": 9,
+       "gd": 8,
        "points": 23,
        "form": [
-        "W",
+        "L",
         "W",
         "W",
         "W",
@@ -3909,10 +3909,10 @@
      "away": "DEWA UNITED FC WOMEN",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851430.png",
      "venue": "Indomilk Arena",
-     "status": "scheduled",
-     "time": "07:30",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 0,
+     "score_away": 1
     },
     {
      "date": "2026-12-27",
