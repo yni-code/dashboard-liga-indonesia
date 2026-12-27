@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:00:35+07:00",
+ "generated_at": "2026-12-27T17:11:06+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -311,8 +311,8 @@
        "points": 17,
        "form": [
         "L",
-        "W",
         "L",
+        "W",
         "L",
         "L"
        ]
@@ -351,10 +351,10 @@
        "points": 13,
        "form": [
         "D",
+        "D",
         "W",
         "L",
-        "L",
-        "W"
+        "L"
        ]
       },
       {
@@ -3781,19 +3781,19 @@
        "pos": 3,
        "club": "FC BEKASI CITY WOMEN",
        "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851434.png",
-       "played": 11,
+       "played": 12,
        "won": 5,
-       "drawn": 2,
+       "drawn": 3,
        "lost": 4,
-       "gf": 15,
-       "ga": 13,
+       "gf": 17,
+       "ga": 15,
        "gd": 2,
-       "points": 17,
+       "points": 18,
        "form": [
+        "D",
         "W",
         "L",
         "W",
-        "L",
         "L"
        ]
       },
@@ -3801,19 +3801,19 @@
        "pos": 4,
        "club": "PERSIKAD WOMEN",
        "logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
-       "played": 11,
+       "played": 12,
        "won": 4,
-       "drawn": 1,
+       "drawn": 2,
        "lost": 6,
-       "gf": 15,
-       "ga": 17,
+       "gf": 17,
+       "ga": 19,
        "gd": -2,
-       "points": 10,
+       "points": 11,
        "form": [
+        "D",
         "L",
         "L",
         "L",
-        "W",
         "W"
        ],
        "deduction": -3
@@ -3922,10 +3922,10 @@
      "away": "FC BEKASI CITY WOMEN",
      "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851434.png",
      "venue": "Indomilk Arena",
-     "status": "scheduled",
-     "time": "15:00",
-     "score_home": null,
-     "score_away": null
+     "status": "finished",
+     "time": null,
+     "score_home": 2,
+     "score_away": 2
     },
     {
      "date": "2026-12-27",
@@ -3988,7 +3988,7 @@
      "club": "PERSIKAD WOMEN",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
      "photo": "https://assets.ileague.id/uploads/images/player/97/1819851432/PE26206944.jpg",
-     "goals": 9
+     "goals": 10
     },
     {
      "pos": 2,
@@ -4010,20 +4010,20 @@
     },
     {
      "pos": 4,
+     "name": "NAO",
+     "slug": "nao_tsukamato",
+     "club": "FC BEKASI CITY WOMEN",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851434.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/97/1819851434/PE26179126.jpg",
+     "goals": 6
+    },
+    {
+     "pos": 5,
      "name": "MILLS",
      "slug": "christi-anne_k-shanta_mills",
      "club": "PERSIJA JAKARTA WOMEN",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
      "photo": "https://assets.ileague.id/uploads/images/player/97/1819851429/PE26238804.jpg",
-     "goals": 5
-    },
-    {
-     "pos": 5,
-     "name": "SHEVA IMUT",
-     "slug": "sheva_imut_furyzcha",
-     "club": "DEWA UNITED FC WOMEN",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851430.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/97/1819851430/PE26170930.jpg",
      "goals": 5
     }
    ],
