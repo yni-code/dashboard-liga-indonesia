@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:00:53+07:00",
+ "generated_at": "2026-12-28T21:11:29+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1874,7 +1874,179 @@
        "ga": 46,
        "gd": -42,
        "points": 0,
-       "form": []
+       "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup B",
+     "standings": [
+      {
+       "pos": 1,
+       "club": "GRESIK UNITED FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/69.png",
+       "played": 10,
+       "won": 6,
+       "drawn": 4,
+       "lost": 0,
+       "gf": 15,
+       "ga": 5,
+       "gd": 10,
+       "points": 22,
+       "form": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PERSIKA KARANGANYAR",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2517773.png",
+       "played": 10,
+       "won": 4,
+       "drawn": 4,
+       "lost": 2,
+       "gf": 14,
+       "ga": 11,
+       "gd": 3,
+       "points": 16,
+       "form": [
+        "D",
+        "D",
+        "L",
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PUTRA SANG FAJAR FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/2518516.png",
+       "played": 10,
+       "won": 5,
+       "drawn": 1,
+       "lost": 4,
+       "gf": 11,
+       "ga": 10,
+       "gd": 1,
+       "points": 16,
+       "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+       ]
+      },
+      {
+       "pos": 4,
+       "club": "PERSIBA BANTUL",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/68.png",
+       "played": 10,
+       "won": 4,
+       "drawn": 2,
+       "lost": 4,
+       "gf": 16,
+       "ga": 14,
+       "gd": 2,
+       "points": 14,
+       "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "L"
+       ]
+      },
+      {
+       "pos": 5,
+       "club": "PERSIBO BOJONEGORO",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/29.png",
+       "played": 10,
+       "won": 3,
+       "drawn": 3,
+       "lost": 4,
+       "gf": 8,
+       "ga": 9,
+       "gd": -1,
+       "points": 12,
+       "form": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 6,
+       "club": "PERSINGA NGAWI",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/208.png",
+       "played": 10,
+       "won": 3,
+       "drawn": 3,
+       "lost": 4,
+       "gf": 11,
+       "ga": 11,
+       "gd": 0,
+       "points": 12,
+       "form": [
+        "W",
+        "W",
+        "D",
+        "L",
+        "D"
+       ]
+      },
+      {
+       "pos": 7,
+       "club": "PERSIBANGGA PURBALINGGA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
+       "played": 10,
+       "won": 2,
+       "drawn": 3,
+       "lost": 5,
+       "gf": 12,
+       "ga": 18,
+       "gd": -6,
+       "points": 9,
+       "form": [
+        "D",
+        "L",
+        "D",
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 8,
+       "club": "PERSIPA",
+       "logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/1813607788.png",
+       "played": 10,
+       "won": 1,
+       "drawn": 4,
+       "lost": 5,
+       "gf": 7,
+       "ga": 16,
+       "gd": -9,
+       "points": 4,
+       "form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "D"
+       ],
+       "deduction": -3
       }
      ]
     },
@@ -2507,7 +2679,7 @@
      "pos": 4,
      "name": "USAMA",
      "slug": "usama_ahmad_raihan",
-     "club": null,
+     "club": "PERSIBANGGA PURBALINGGA",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/101/h/50/200.png",
      "photo": "https://assets.ileague.id/uploads/images/player/101/200/PE26168708.jpg",
      "goals": 6
@@ -3581,8 +3753,8 @@
         "W",
         "W",
         "W",
-        "D",
-        "L"
+        "W",
+        "D"
        ]
       },
       {
@@ -3598,7 +3770,7 @@
        "gd": 8,
        "points": 23,
        "form": [
-        "W",
+        "L",
         "W",
         "W",
         "W",
@@ -3618,10 +3790,10 @@
        "gd": 2,
        "points": 18,
        "form": [
+        "D",
         "W",
         "L",
         "W",
-        "L",
         "L"
        ]
       },
@@ -3638,10 +3810,10 @@
        "gd": -7,
        "points": 11,
        "form": [
+        "W",
         "L",
         "W",
         "L",
-        "D",
         "D"
        ]
       },
