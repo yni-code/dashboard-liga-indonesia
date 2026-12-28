@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:02:24+07:00",
+ "generated_at": "2026-12-28T13:26:50+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -3988,7 +3988,7 @@
      "club": "PERSIKAD WOMEN",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
      "photo": "https://assets.ileague.id/uploads/images/player/97/1819851432/PE26206944.jpg",
-     "goals": 10
+     "goals": 9
     },
     {
      "pos": 2,
@@ -4010,20 +4010,20 @@
     },
     {
      "pos": 4,
-     "name": "NAO",
-     "slug": "nao_tsukamato",
-     "club": "FC BEKASI CITY WOMEN",
-     "club_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851434.png",
-     "photo": "https://assets.ileague.id/uploads/images/player/97/1819851434/PE26179126.jpg",
-     "goals": 6
-    },
-    {
-     "pos": 5,
      "name": "MILLS",
      "slug": "christi-anne_k-shanta_mills",
      "club": "PERSIJA JAKARTA WOMEN",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
      "photo": "https://assets.ileague.id/uploads/images/player/97/1819851429/PE26238804.jpg",
+     "goals": 5
+    },
+    {
+     "pos": 5,
+     "name": "SHEVA IMUT",
+     "slug": "sheva_imut_furyzcha",
+     "club": "DEWA UNITED FC WOMEN",
+     "club_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851430.png",
+     "photo": "https://assets.ileague.id/uploads/images/player/97/1819851430/PE26170930.jpg",
      "goals": 5
     }
    ],
