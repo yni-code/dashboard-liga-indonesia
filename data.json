@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:32:59+07:00",
+ "generated_at": "2026-12-30T01:43:23+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -3022,6 +3022,62 @@
      "standings": [
       {
        "pos": 1,
+       "club": "GARUDAYAKSA FC",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/1814914856.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 1,
+       "lost": 0,
+       "gf": 3,
+       "ga": 1,
+       "gd": 2,
+       "points": 4,
+       "form": [
+        "D",
+        "W"
+       ]
+      },
+      {
+       "pos": 2,
+       "club": "PSS SLEMAN",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/23.png",
+       "played": 2,
+       "won": 1,
+       "drawn": 0,
+       "lost": 1,
+       "gf": 6,
+       "ga": 2,
+       "gd": 4,
+       "points": 3,
+       "form": [
+        "L",
+        "W"
+       ]
+      },
+      {
+       "pos": 3,
+       "club": "PSGC Ciamis",
+       "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/204.png",
+       "played": 2,
+       "won": 0,
+       "drawn": 1,
+       "lost": 1,
+       "gf": 1,
+       "ga": 7,
+       "gd": -6,
+       "points": 1,
+       "form": [
+        "D",
+        "L"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grup G",
+     "standings": [
+      {
+       "pos": 1,
        "club": "KENDAL TORNADO FC",
        "logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/2408179.png",
        "played": 2,
@@ -3074,7 +3130,7 @@
      ]
     },
     {
-     "name": "Grup G",
+     "name": "Grup H",
      "standings": [
       {
        "pos": 1,
@@ -3130,7 +3186,7 @@
      ]
     },
     {
-     "name": "Grup H",
+     "name": "Grup I",
      "standings": [
       {
        "pos": 1,
@@ -3186,7 +3242,7 @@
      ]
     },
     {
-     "name": "Grup I",
+     "name": "Grup J",
      "standings": [
       {
        "pos": 1,
@@ -3242,7 +3298,7 @@
      ]
     },
     {
-     "name": "Grup J",
+     "name": "Grup K",
      "standings": [
       {
        "pos": 1,
@@ -3296,7 +3352,7 @@
      ]
     },
     {
-     "name": "Grup K",
+     "name": "Grup L",
      "standings": [
       {
        "pos": 1,
@@ -3620,7 +3676,7 @@
      "pos": 4,
      "name": "G. TOCANTINS",
      "slug": "gustavo_henrique_barbosa_freire",
-     "club": null,
+     "club": "PSS SLEMAN",
      "club_logo": "https://assets.ileague.id/uploads/images/logo/102/h/50/23.png",
      "photo": "https://assets.ileague.id/uploads/images/player/102/23/PE22223115.jpg",
      "goals": 4
