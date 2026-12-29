@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:59:31+07:00",
+ "generated_at": "2026-12-29T13:31:10+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -384,32 +384,6 @@
     {
      "date": "2026-12-26",
      "week": 17,
-     "home": "JAVA UNITED FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1819851379.png",
-     "away": "DEWA UNITED BANTEN FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/209.png",
-     "venue": "Jatidiri",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 5
-    },
-    {
-     "date": "2026-12-26",
-     "week": 17,
-     "home": "BALI UNITED FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/71.png",
-     "away": "PERSEBAYA SURABAYA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/280.png",
-     "venue": "Kapten I Wayan Dipta",
-     "status": "finished",
-     "time": null,
-     "score_home": 4,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-26",
-     "week": 17,
      "home": "PERSIJAP JEPARA",
      "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/21.png",
      "away": "PSM MAKASSAR",
@@ -432,71 +406,6 @@
      "time": null,
      "score_home": 2,
      "score_away": 2
-    },
-    {
-     "date": "2026-12-26",
-     "week": 17,
-     "home": "GARUDAYAKSA FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/1814914856.png",
-     "away": "ISENMULANG KALTENG FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/2409755.png",
-     "venue": "Pakansari",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 1
-    },
-    {
-     "date": "2026-12-27",
-     "week": 17,
-     "home": "BHAYANGKARA LAMPUNG FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/30.png",
-     "away": "PERSIK KEDIRI",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/37.png",
-     "venue": "PKOR Sumpah Pemuda",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-27",
-     "week": 17,
-     "home": "PERSIB BANDUNG",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/11.png",
-     "away": "PSIM YOGYAKARTA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/27.png",
-     "venue": "Gelora Bandung Lautan Api",
-     "status": "finished",
-     "time": null,
-     "score_home": 0,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-28",
-     "week": 17,
-     "home": "AREMA FC",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/32.png",
-     "away": "PERSITA",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/15.png",
-     "venue": "Kanjuruhan",
-     "status": "finished",
-     "time": null,
-     "score_home": 1,
-     "score_away": 0
-    },
-    {
-     "date": "2026-12-28",
-     "week": 17,
-     "home": "BORNEO FC SAMARINDA",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/192.png",
-     "away": "MADURA UNITED FC",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/95/h/50/40.png",
-     "venue": "Segiri",
-     "status": "finished",
-     "time": null,
-     "score_home": 2,
-     "score_away": 0
     },
     {
      "date": "2027-01-14",
@@ -1698,6 +1607,12 @@
    ],
    "news": [
     {
+     "title": "Lucas Fernandez Siap Berikan Kontribusi Gol untuk Laskar Rencong",
+     "date": "29 Desember 2026",
+     "time": "13:01",
+     "url": "https://ileague.id/news/detail/lucas-fernandez-siap-berikan-kontribusi-gol-untuk-laskar-rencong"
+    },
+    {
      "title": "Persiraja Resmi Perkenalkan Marcos Arthur, Bek Tengah Baru Asal Brasil",
      "date": "27 Desember 2026",
      "time": "05:00",
@@ -1720,12 +1635,6 @@
      "date": "20 Desember 2026",
      "time": "23:35",
      "url": "https://ileague.id/news/detail/catatan-4-kemenangan-beruntun-terhenti-sumsel-united-fokus-ke-laga-berikutnya"
-    },
-    {
-     "title": "Menang Besar Lawan Deltras FC, Kendal Tornado FC Tak Mau Jemawa",
-     "date": "20 Desember 2026",
-     "time": "05:42",
-     "url": "https://ileague.id/news/detail/menang-besar-lawan-deltras-fc-kendal-tornado-fc-tak-mau-jemawa"
     }
    ]
   },
