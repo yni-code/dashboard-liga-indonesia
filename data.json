@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:08:26+07:00",
+ "generated_at": "2026-12-30T14:39:34+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -3900,45 +3900,6 @@
      "time": null,
      "score_home": 0,
      "score_away": 3
-    },
-    {
-     "date": "2027-01-03",
-     "week": 13,
-     "home": "FC BEKASI CITY WOMEN",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851434.png",
-     "away": "PERSIJA JAKARTA WOMEN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851429.png",
-     "venue": "Indomilk Arena",
-     "status": "scheduled",
-     "time": "07:30",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2027-01-03",
-     "week": 13,
-     "home": "DEWA UNITED FC WOMEN",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851430.png",
-     "away": "GARUDAYAKSA FC WOMEN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851431.png",
-     "venue": "Indomilk Arena",
-     "status": "scheduled",
-     "time": "15:00",
-     "score_home": null,
-     "score_away": null
-    },
-    {
-     "date": "2027-01-03",
-     "week": 13,
-     "home": "PERSITA WOMEN",
-     "home_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851433.png",
-     "away": "PERSIKAD WOMEN",
-     "away_logo": "https://assets.ileague.id/uploads/images/logo/97/h/50/1819851432.png",
-     "venue": "Indomilk Arena",
-     "status": "scheduled",
-     "time": "19:00",
-     "score_home": null,
-     "score_away": null
     },
     {
      "date": "2027-01-10",
