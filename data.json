@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:53:59+07:00",
+ "generated_at": "2026-12-31T10:11:13+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -1045,216 +1045,6 @@
        "deduction": -2
       }
      ]
-    },
-    {
-     "name": "Grup B",
-     "standings": [
-      {
-       "pos": 1,
-       "club": "KENDAL TORNADO FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
-       "played": 14,
-       "won": 9,
-       "drawn": 5,
-       "lost": 0,
-       "gf": 38,
-       "ga": 10,
-       "gd": 28,
-       "points": 31,
-       "form": [
-        "W",
-        "W",
-        "D",
-        "W",
-        "W"
-       ],
-       "deduction": -1
-      },
-      {
-       "pos": 2,
-       "club": "PS BARITO PUTERA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/133.png",
-       "played": 14,
-       "won": 8,
-       "drawn": 3,
-       "lost": 3,
-       "gf": 29,
-       "ga": 14,
-       "gd": 15,
-       "points": 27,
-       "form": [
-        "W",
-        "D",
-        "L",
-        "W",
-        "W"
-       ]
-      },
-      {
-       "pos": 3,
-       "club": "RANS Nusantara FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
-       "played": 14,
-       "won": 7,
-       "drawn": 4,
-       "lost": 3,
-       "gf": 30,
-       "ga": 23,
-       "gd": 7,
-       "points": 25,
-       "form": [
-        "W",
-        "L",
-        "W",
-        "L",
-        "W"
-       ]
-      },
-      {
-       "pos": 4,
-       "club": "PERSELA LAMONGAN",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
-       "played": 14,
-       "won": 7,
-       "drawn": 4,
-       "lost": 3,
-       "gf": 27,
-       "ga": 16,
-       "gd": 11,
-       "points": 24,
-       "form": [
-        "D",
-        "L",
-        "D",
-        "W",
-        "W"
-       ],
-       "deduction": -1
-      },
-      {
-       "pos": 5,
-       "club": "PERSIPURA JAYAPURA",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/58.png",
-       "played": 14,
-       "won": 7,
-       "drawn": 3,
-       "lost": 4,
-       "gf": 29,
-       "ga": 17,
-       "gd": 12,
-       "points": 23,
-       "form": [
-        "W",
-        "W",
-        "D",
-        "W",
-        "L"
-       ],
-       "deduction": -1
-      },
-      {
-       "pos": 6,
-       "club": "DE RED FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2409314.png",
-       "played": 14,
-       "won": 5,
-       "drawn": 5,
-       "lost": 4,
-       "gf": 21,
-       "ga": 14,
-       "gd": 7,
-       "points": 20,
-       "form": [
-        "D",
-        "W",
-        "W",
-        "L",
-        "D"
-       ]
-      },
-      {
-       "pos": 7,
-       "club": "DELTRAS FC",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/35.png",
-       "played": 14,
-       "won": 4,
-       "drawn": 5,
-       "lost": 5,
-       "gf": 20,
-       "ga": 24,
-       "gd": -4,
-       "points": 17,
-       "form": [
-        "L",
-        "L",
-        "D",
-        "D",
-        "L"
-       ]
-      },
-      {
-       "pos": 8,
-       "club": "PERSIS SOLO",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/67.png",
-       "played": 14,
-       "won": 2,
-       "drawn": 7,
-       "lost": 5,
-       "gf": 22,
-       "ga": 22,
-       "gd": 0,
-       "points": 13,
-       "form": [
-        "L",
-        "D",
-        "W",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "pos": 9,
-       "club": "PERSIBA BALIKPAPAN",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/41.png",
-       "played": 14,
-       "won": 3,
-       "drawn": 0,
-       "lost": 11,
-       "gf": 14,
-       "ga": 26,
-       "gd": -12,
-       "points": 5,
-       "form": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "L"
-       ],
-       "deduction": -4
-      },
-      {
-       "pos": 10,
-       "club": "PSBS BIAK",
-       "logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/181.png",
-       "played": 14,
-       "won": 0,
-       "drawn": 0,
-       "lost": 14,
-       "gf": 3,
-       "ga": 67,
-       "gd": -64,
-       "points": -4,
-       "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-       ],
-       "deduction": -4
-      }
-     ]
     }
    ],
    "matches": [
@@ -1663,7 +1453,7 @@
      "pos": 2,
      "name": "HOEL",
      "slug": "jan_martin_hoel_andersen",
-     "club": "RANS Nusantara FC",
+     "club": null,
      "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/217.png",
      "photo": "https://assets.ileague.id/uploads/images/player/96/217/PE26105545.jpg",
      "goals": 15
@@ -1672,7 +1462,7 @@
      "pos": 3,
      "name": "J CABRAL",
      "slug": "jacinto_junior_conceicao_cabral",
-     "club": "PERSELA LAMONGAN",
+     "club": null,
      "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/31.png",
      "photo": "https://assets.ileague.id/uploads/images/player/96/31/PE24314583.jpg",
      "goals": 12
@@ -1681,7 +1471,7 @@
      "pos": 4,
      "name": "PATRICK CRUZ",
      "slug": "patrick_dos_santos_cruz",
-     "club": "KENDAL TORNADO FC",
+     "club": null,
      "club_logo": "https://assets.ileague.id/uploads/images/logo/96/h/50/2408179.png",
      "photo": "https://assets.ileague.id/uploads/images/player/96/2408179/PE1811772156.jpg",
      "goals": 12
