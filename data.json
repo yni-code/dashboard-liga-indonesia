@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:26:11+07:00",
+ "generated_at": "2027-01-01T19:39:00+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -795,6 +795,12 @@
    ],
    "news": [
     {
+     "title": "Yusaku Yamadera Rayakan Tahun Baru di Jepang",
+     "date": "1 Januari 2027",
+     "time": "19:26",
+     "url": "https://ileague.id/news/detail/yusaku-yamadera-rayakan-tahun-baru-di-jepang"
+    },
+    {
      "title": "PSIM Maksimalkan Paruh Musim untuk Evaluasi dan Pantau Kondisi Pemain",
      "date": "30 Desember 2026",
      "time": "10:31",
@@ -817,12 +823,6 @@
      "date": "29 Desember 2026",
      "time": "12:33",
      "url": "https://ileague.id/news/detail/marc-klok-ajak-persib-tegakkan-kepala-usai-catat-hasil-imbang-beruntun"
-    },
-    {
-     "title": "Imbang Lawan PSIM, Persib Tutup Putaran Pertama di Peringkat 4",
-     "date": "28 Desember 2026",
-     "time": "05:52",
-     "url": "https://ileague.id/news/detail/imbang-lawan-psim-persib-tutup-putaran-pertama-di-peringkat-4"
     }
    ]
   },
