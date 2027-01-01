@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:07:45+07:00",
+ "generated_at": "2027-01-01T11:18:12+07:00",
  "source": "ileague.id",
  "leagues": [
   {
@@ -851,7 +851,13 @@
        "ga": 13,
        "gd": 12,
        "points": 32,
-       "form": []
+       "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "D"
+       ]
       },
       {
        "pos": 2,
